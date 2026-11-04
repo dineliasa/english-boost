@@ -1,0 +1,88 @@
+/*
+ * Semantic Tokens: beschreiben die Absicht. Nur diese werden in Komponenten benutzt
+ * (über die Tailwind-Klassen aus index.css).
+ * Kontraste werden in tests/unit/contrast.test.ts automatisch gegen WCAG AA geprüft.
+ */
+:root {
+  /* Flächen */
+  --color-surface-page: var(--color-neutral-25);
+  --color-surface-card: var(--color-neutral-0);
+  --color-surface-muted: var(--color-neutral-50);
+  --color-surface-inverse: var(--color-navy-900);
+  --color-surface-accent: var(--color-lime-400);
+  --color-surface-accent-subtle: var(--color-lime-100);
+  --color-surface-brand-subtle: var(--color-navy-50);
+
+  /* Text */
+  --color-text-default: var(--color-navy-900);
+  --color-text-muted: var(--color-neutral-500);
+  --color-text-on-inverse: var(--color-neutral-0);
+  --color-text-on-inverse-muted: var(--color-navy-200);
+  --color-text-on-accent: var(--color-navy-950);
+  --color-text-accent-strong: var(--color-lime-800);
+
+  /* Aktionen */
+  --color-action-primary: var(--color-navy-900);
+  --color-action-primary-hover: var(--color-navy-700);
+  --color-action-accent: var(--color-lime-400);
+  --color-action-accent-hover: var(--color-lime-500);
+  --color-action-secondary: var(--color-neutral-0);
+  --color-action-secondary-hover: var(--color-neutral-50);
+
+  /* Linien */
+  --color-border-default: var(--color-neutral-100);
+  --color-border-strong: var(--color-neutral-300);
+  --color-border-brand: var(--color-navy-900);
+
+  /* Fokus: immer sichtbar, doppelt (hell + dunkel), funktioniert auf allen Flächen */
+  --color-focus-ring: var(--color-navy-900);
+  --color-focus-ring-inner: var(--color-lime-400);
+
+  /* Rückmeldung */
+  --color-feedback-correct: var(--color-green-700);
+  --color-feedback-correct-surface: var(--color-green-50);
+  --color-feedback-wrong: var(--color-red-700);
+  --color-feedback-wrong-surface: var(--color-red-50);
+  --color-feedback-almost: var(--color-amber-700);
+  --color-feedback-almost-surface: var(--color-amber-50);
+
+  /* Lernlinie (Konzept: Lernweg als U-Bahn-Linie) */
+  --color-line-track: var(--color-navy-900);
+  --color-line-track-todo: var(--color-neutral-300);
+  --color-line-station: var(--color-neutral-0);
+  --color-line-station-done: var(--color-lime-400);
+
+  /* Größen */
+  --size-touch-min: 44px;
+  --size-nav-bottom: 64px;
+  --size-content-max: 720px;
+
+  /* Abstände */
+  --space-page-x: var(--space-4);
+  --space-section: var(--space-8);
+  --space-card: var(--space-5);
+
+  /* Radien */
+  --radius-control: var(--radius-md);
+  --radius-card: var(--radius-lg);
+  --radius-sheet: var(--radius-xl);
+  --radius-pill: var(--radius-full);
+
+  /* Schriftgrößen */
+  --font-size-nav: var(--font-size-50);
+  --font-size-caption: var(--font-size-100);
+  --font-size-small: var(--font-size-200);
+  --font-size-body: var(--font-size-300);
+  --font-size-title: var(--font-size-400);
+  --font-size-heading: var(--font-size-500);
+  --font-size-display: var(--font-size-600);
+  --font-size-lesson: var(--font-size-500); /* Englische Lerninhalte: größer */
+}
+
+@media (min-width: 768px) {
+  :root {
+    --space-page-x: var(--space-8);
+    --space-card: var(--space-6);
+    --font-size-display: var(--font-size-700);
+  }
+}

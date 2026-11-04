@@ -1,0 +1,79 @@
+/*
+ * Primitive Tokens: Rohwerte. Nur hier stehen Hex-Werte.
+ * Komponenten verwenden diese Werte NIE direkt, sondern nur semantic.css.
+ */
+:root {
+  /* Navy: Hauptfarbe, Text, Linien */
+  --color-navy-950: #0b1533;
+  --color-navy-900: #0e1a3a;
+  --color-navy-800: #1a2a55;
+  --color-navy-700: #2a3d70;
+  --color-navy-500: #56679a;
+  --color-navy-200: #c9cfe0;
+  --color-navy-100: #e6e9f2;
+  --color-navy-50: #f1f3f8;
+
+  /* Lime: Akzent. Nur als Fläche mit Navy-Text, nie als Textfarbe auf Weiß. */
+  --color-lime-300: #dbfa7a;
+  --color-lime-400: #c6f432;
+  --color-lime-500: #b0dd1c;
+  --color-lime-100: #f3fdd3;
+  --color-lime-800: #3f5600;
+
+  /* Neutral: warme helle Flächen */
+  --color-neutral-0: #ffffff;
+  --color-neutral-25: #f7f7f4;
+  --color-neutral-50: #f0f0eb;
+  --color-neutral-100: #e6e6df;
+  --color-neutral-300: #c9c9bf;
+  --color-neutral-500: #686c78;
+  --color-neutral-700: #3d4250;
+  --color-neutral-900: #151821;
+
+  /* Status */
+  --color-green-50: #e7f6ed;
+  --color-green-700: #17723e;
+  --color-red-50: #fdecea;
+  --color-red-700: #b42318;
+  --color-amber-50: #fff4de;
+  --color-amber-700: #8a4b00;
+
+  /* Abstände (4er-Raster) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Radien */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-full: 999px;
+
+  /* Schrift */
+  --font-family-sans: 'Inter Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-size-50: 0.6875rem;  /* 11px, nur Tab-Leiste */
+  --font-size-100: 0.8125rem; /* 13px */
+  --font-size-200: 0.9375rem; /* 15px */
+  --font-size-300: 1.0625rem; /* 17px, iOS-Standard */
+  --font-size-400: 1.25rem;   /* 20px */
+  --font-size-500: 1.5rem;    /* 24px */
+  --font-size-600: 2rem;      /* 32px */
+  --font-size-700: 2.5rem;    /* 40px */
+
+  /* Schatten */
+  --shadow-1: 0 1px 2px rgb(14 26 58 / 0.06), 0 1px 1px rgb(14 26 58 / 0.04);
+  --shadow-2: 0 8px 24px -8px rgb(14 26 58 / 0.18);
+
+  /* Bewegung */
+  --duration-fast: 120ms;
+  --duration-base: 200ms;
+  --easing-standard: cubic-bezier(0.2, 0, 0, 1);
+}

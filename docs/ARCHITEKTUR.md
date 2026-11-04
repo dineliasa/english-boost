@@ -1,0 +1,100 @@
+# Architektur
+
+## Überblick
+
+```
+Browser (iPhone/iPad/PC)
+├─ App (React, statisch ausgeliefert)
+│  ├─ Lerninhalte: statische JSON-Bibliothek (src/content/data), im Offline-Cache
+│  ├─ Lernlogik: reine Funktionen (src/engine), deterministisch, getestet
+│  └─ Lernstand: IndexedDB über Dexie (src/db), nur auf diesem Gerät
+└─ Service Worker: speichert App und Inhalte für Offline-Nutzung
+```
+
+Kein Server, keine Datenbank im Netz, keine KI. Die Website wird nur ausgeliefert
+(GitHub Pages), danach läuft alles im Gerät.
+
+## Stack
+
+| Teil | Wahl | Grund |
+|---|---|---|
+| Build | Vite | schnell, statischer Export ohne Server |
+| UI | React, TypeScript, Tailwind, shadcn-Stil (Radix) | wie im Brief, ohne Next.js-Server |
+| Routing | React Router, Hash-Routing (`#/vokabeln`) | läuft auf GitHub Pages und offline ohne Server-Regeln |
+| Speicher | IndexedDB mit Dexie | großer, dauerhafter Browserspeicher, gut testbar |
+| Validierung | Zod | Inhalte und Backups werden gegen Schemas geprüft |
+| PWA | vite-plugin-pwa (Workbox) | Offline-Cache, Manifest, Installation |
+| Tests | Vitest, fake-indexeddb, Playwright | Logik, Datenbank, Oberfläche |
+
+**Abweichung vom Brief:** Next.js, PostgreSQL, Prisma, Docker und OpenAI entfallen.
+Grund: Entscheidung „kostenlos, ohne Konto, ohne KI, offline“ (siehe ENTSCHEIDUNGEN.md).
+
+## Verzeichnisse
+
+```
+src/
+├─ app/            Router, Navigation
+├─ components/
+│  ├─ ui/          Grundbausteine (Button, Card, Progress, Badge)
+│  ├─ layout/      AppShell, Logo, PageHeader
+│  └─ learning/    Lern-Bausteine (Lernlinie, später Fragekarte, Feedback …)
+├─ content/        Schema + Aufgabenbibliothek (data/*.json)
+├─ db/             Dexie-Datenbank
+├─ engine/         Bewertung, Einstufung, Wiederholung, Empfehlung
+├─ pages/          Seiten
+└─ styles/         Tokens
+tests/
+├─ unit/           Logik, Kontraste
+└─ content/        Qualitätsprüfung der Bibliothek
+```
+
+## Datenmodell
+
+Brief-Entitäten und wo sie liegen:
+
+| Entität | Umsetzung |
+|---|---|
+| StudentProfile | Tabelle `profile` (nur Anzeigename, Klasse, aktuelle Unit, Tagesziel) |
+| ParentAccount | Tabelle `parent`: Eltern-PIN als PBKDF2-Hash |
+| LearningSession | Tabelle `sessions` |
+| ExerciseAttempt | Tabelle `attempts`, mit `engineVersion` |
+| VocabularyProgress | Tabelle `vocabProgress` (Leitner-Box, Fälligkeit) |
+| WritingSubmission | Tabelle `writing`, Originaltext unveränderlich |
+| Placement-Ergebnis | Tabelle `placements` (Testergebnis mit Begründung pro Bereich) |
+| Competency, Topic, Exercise, VocabularyItem, GrammarModule, ReadingText | statische Bibliothek `src/content` |
+| LearningRecommendation, WeeklyProgress | **werden berechnet**, nicht gespeichert |
+| Fehlermeldungen zu Aufgaben | Tabelle `reports` |
+
+Abgeleitete Werte werden nicht doppelt gespeichert. Fortschritt, Mastery,
+Empfehlung und Wochenübersicht entstehen jedes Mal neu aus `attempts` und `vocabProgress`.
+
+## Bewertung (src/engine/answer.ts)
+
+1. Normalisieren: Leerzeichen, Apostrophe (’ → '), Satzzeichen am Ende, Groß-/Kleinschreibung.
+2. Kurz- und Langform gleichwertig: `didn't` = `did not`. Mehrdeutige Formen (`'s`, `'d`) bleiben unaufgelöst.
+3. Jede hinterlegte Lösung zählt. Mehrere korrekte Formen (z. B. `cleverer` / `more clever`) werden alle hinterlegt, die Buchform wird angezeigt.
+4. Ein Tippfehler bei Wörtern ab 4 Buchstaben: „Fast richtig“. Zählt als falsch, Feedback ist freundlicher.
+
+Jeder Versuch speichert `engineVersion`. Wird die Logik geändert, bleibt nachvollziehbar, nach welcher Version bewertet wurde.
+
+## Datensicherheit und Backup
+
+- Daten liegen nur auf dem Gerät. Die App fordert dauerhaften Speicher an (`navigator.storage.persist()`).
+- Safari löscht Daten von Websites, die 7 Tage nicht benutzt wurden. Laut WebKit gilt das nicht
+  für Apps auf dem Home-Bildschirm. Deshalb: immer über das Icon starten.
+- Backup: Im Elternbereich lässt sich der Lernstand als Datei exportieren und wieder importieren (Phase 8).
+- Keine echten Schülerdaten in Tests oder Demo-Daten.
+
+## Phasen
+
+| Phase | Inhalt | Status |
+|---|---|---|
+| 1 | Analyse, Architektur, Datenmodell, Designsystem | erledigt |
+| 2 | Profil, Dashboard | offen |
+| 3 | Einstufungstest mit Kompetenzprofil | offen |
+| 4 | Vokabeln mit Leitner-System | offen |
+| 5 | Grammatik-Module | offen |
+| 6 | Lesen, Hören, Schreiben | offen |
+| 7 | Lernlogik, Empfehlung, Fortschritt | offen |
+| 8 | Elternbereich, PIN, Backup | offen |
+| 9 | PWA-Feinschliff, E2E-Tests, Barrierefreiheit, Veröffentlichung | offen |
