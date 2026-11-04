@@ -55,3 +55,15 @@ Steigerung von Adjektiven, Vergleich (than, as … as), Adverbien der Art und We
 ## 012 Einstufungstest im Fokusmodus
 **Entscheidung:** Während des Tests keine Navigation, nur „Pause“.
 **Grund:** Weniger Ablenkung. Pause ist sicher, weil jede Antwort sofort gespeichert wird.
+
+## 013 Vokabeln: Freitext nur Deutsch → Englisch
+**Entscheidung:** Englisch → Deutsch wird nur per Auswahl abgefragt, freies Schreiben nur Deutsch → Englisch.
+**Grund:** Deutsche Übersetzungen haben zu viele richtige Varianten. Eine faire automatische Prüfung ist nur auf Englisch möglich.
+
+## 014 Tagesgrenze für neue Wörter
+**Entscheidung:** Höchstens 15 neue Wörter pro Tag über „Lernen starten“. Wiederholungen sind unbegrenzt, Themen frei wählbar.
+**Grund:** Zu viele neue Wörter auf einmal führen zu einem Berg an Wiederholungen in den Folgetagen.
+
+## 015 Tippfehler bei Vokabeln
+**Entscheidung:** Ein Tippfehler zählt als Fehler, schiebt das Wort aber nicht zurück in Box 1.
+**Grund:** Die Bedeutung war bekannt. Rechtschreibung wird morgen erneut geprüft.

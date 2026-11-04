@@ -1,5 +1,5 @@
 import { Check, Flag, RotateCcw, X } from 'lucide-react'
-import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react'
+import { useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react'
 import type { Exercise } from '@/content/schema'
 import { checkChoice, checkOrder, checkText, type Verdict } from '@/engine/answer'
 import { db, newId } from '@/db/db'
@@ -19,13 +19,19 @@ interface Props {
   onAnswered: (r: AnswerResult) => void | Promise<void>
   onNext: () => void
   nextLabel?: string
+  /** Sprache der Aufgabe (Standard: Englisch, bei Übersetzungen Deutsch) */
+  promptLang?: 'en' | 'de'
+  /** Zusatz neben der Aufgabe, z. B. Vorlese-Button */
+  promptAddon?: ReactNode
+  /** Zusatz in der Rückmeldung, z. B. Beispielsatz */
+  feedbackAddon?: ReactNode
 }
 
 /**
  * Zeigt genau eine Aufgabe: Eingabe → „Antwort prüfen“ → Rückmeldung mit Erklärung → „Weiter“.
  * Unterstützt Auswahl, Texteingabe und Satzbau. Bewertung ausschließlich über src/engine/answer.
  */
-export function ExercisePlayer({ exercise, onAnswered, onNext, nextLabel = 'Weiter' }: Props) {
+export function ExercisePlayer({ exercise, onAnswered, onNext, nextLabel = 'Weiter', promptLang, promptAddon, feedbackAddon }: Props) {
   const startedAt = useRef(Date.now())
   const [result, setResult] = useState<{ verdict: Verdict; solution: string; given: string } | null>(null)
   const [busy, setBusy] = useState(false)
@@ -99,7 +105,8 @@ export function ExercisePlayer({ exercise, onAnswered, onNext, nextLabel = 'Weit
         {exercise.type === 'order' ? (
           <p className="mt-2 text-title font-semibold">{exercise.prompt}</p>
         ) : (
-          <p lang={exercise.competency === 'translation' ? 'de' : 'en'} className="mt-2 text-lesson font-semibold leading-snug">
+          <div className="mt-2 flex items-start justify-between gap-3">
+          <p lang={promptLang ?? (exercise.competency === 'translation' ? 'de' : 'en')} className="text-lesson font-semibold leading-snug">
             {parts.map((p, i) => (
               <span key={i}>
                 {p}
@@ -111,6 +118,8 @@ export function ExercisePlayer({ exercise, onAnswered, onNext, nextLabel = 'Weit
               </span>
             ))}
           </p>
+          {promptAddon}
+          </div>
         )}
       </div>
 
@@ -230,7 +239,7 @@ export function ExercisePlayer({ exercise, onAnswered, onNext, nextLabel = 'Weit
       {/* Rückmeldung und Weiter-Button bleiben unten immer gemeinsam sichtbar */}
       <div className="sticky bottom-0 -mx-page-x mt-auto flex flex-col gap-3 border-t border-line bg-page px-page-x pb-[calc(env(safe-area-inset-bottom)+16px)] pt-3">
         <div aria-live="polite" className="empty:hidden">
-          {result && <Feedback verdict={result.verdict} solution={result.solution} explanation={exercise.explanation} bookHint={bookHint} showSolution={exercise.type !== 'choice' && result.verdict !== 'correct'} />}
+          {result && <Feedback verdict={result.verdict} solution={result.solution} explanation={exercise.explanation} bookHint={bookHint} showSolution={exercise.type !== 'choice' && result.verdict !== 'correct'} addon={feedbackAddon} />}
         </div>
         {!result ? (
           <Button type="submit" size="lg" block disabled={!ready || busy}>
@@ -249,7 +258,7 @@ export function ExercisePlayer({ exercise, onAnswered, onNext, nextLabel = 'Weit
   )
 }
 
-function Feedback({ verdict, solution, explanation, bookHint, showSolution }: { verdict: Verdict; solution: string; explanation: string; bookHint: string | null; showSolution: boolean }) {
+function Feedback({ verdict, solution, explanation, bookHint, showSolution, addon }: { verdict: Verdict; solution: string; explanation: string; bookHint: string | null; showSolution: boolean; addon?: ReactNode }) {
   const styles = {
     correct: { box: 'bg-correct-surface text-correct', title: 'Richtig!' },
     almost: { box: 'bg-almost-surface text-almost', title: 'Fast! Achte auf die Schreibung.' },
@@ -269,6 +278,7 @@ function Feedback({ verdict, solution, explanation, bookHint, showSolution }: { 
           In deinem Buch steht: <strong lang="en">{bookHint}</strong>
         </p>
       )}
+      {addon}
     </div>
   )
 }

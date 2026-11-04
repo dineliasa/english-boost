@@ -7,8 +7,8 @@ Englisch lernen für Klasse 5 bis 8. Erst einmal für die 6. Klasse, passend zu 
 - Funktioniert nach dem ersten Öffnen auch offline.
 - Alle Lerndaten bleiben auf dem Gerät.
 
-> Stand: **Phase 3**. Einrichtung, Startseite und Einstufungstest mit Kompetenzprofil funktionieren.
-> Vokabeln, Grammatik, Lesen, Hören und Schreiben folgen in den nächsten Phasen.
+> Stand: **Phase 4**. Einrichtung, Startseite, Einstufungstest und Vokabeltrainer funktionieren.
+> Grammatik, Lesen, Hören und Schreiben folgen in den nächsten Phasen.
 
 ## Auf dem iPhone installieren
 
@@ -59,6 +59,10 @@ Hauptverzeichnis, vor dem Build `BASE_PATH=/unterordner/` setzen.
 | Einrichtung | Start | Aufgabe | Ergebnis |
 |---|---|---|---|
 | ![](docs/screenshots/iphone-01-willkommen.png) | ![](docs/screenshots/iphone-21-start-mit-daten.png) | ![](docs/screenshots/iphone-11-feedback-order.png) | ![](docs/screenshots/iphone-20-ergebnis.png) |
+
+| Vokabeln | Vokabel-Karte | Wortliste |
+|---|---|---|
+| ![](docs/screenshots/iphone-30-vokabeln.png) | ![](docs/screenshots/iphone-32-vokabel-feedback.png) | ![](docs/screenshots/iphone-33-vokabel-thema.png) |
 
 ## Dokumentation
 

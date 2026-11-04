@@ -82,3 +82,20 @@ describe('Musterexpansion', () => {
     expect(expand('{a {b|c}|d} e').sort()).toEqual(['a b e', 'a c e', 'd e'])
   })
 })
+
+describe('Vokabeln', () => {
+  it('englische Wörter sind eindeutig', () => {
+    const en = lib.vocabulary.map((v) => v.en.toLowerCase())
+    expect(en.filter((x, i) => en.indexOf(x) !== i)).toEqual([])
+  })
+  it('jedes Thema existiert und Beispielsätze sind vollständige Sätze', () => {
+    for (const v of lib.vocabulary) {
+      expect(Object.keys(TOPICS), v.id).toContain(v.topic)
+      expect(v.example, v.id).toMatch(/^[A-Z“"].*[.!?]$/)
+    }
+  })
+  it('jede Vokabel besteht ihre eigene Prüfung in allen Schreibweisen', async () => {
+    const { checkVocabEnglish } = await import('@/engine/vocab')
+    for (const v of lib.vocabulary) for (const a of [v.en, ...v.enAlternatives]) expect(checkVocabEnglish(a, v).verdict, `${v.id}: ${a}`).toBe('correct')
+  })
+})

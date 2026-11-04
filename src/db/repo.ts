@@ -1,4 +1,6 @@
-import type { Exercise } from '@/content/schema'
+import type { Exercise, VocabularyItem } from '@/content/schema'
+import type { Verdict } from '@/engine/answer'
+import { review, type VocabMode } from '@/engine/vocab'
 import { buildProfile, type PlacementAnswer } from '@/engine/placement'
 import { ENGINE_VERSION } from '@/engine/version'
 import { db, newId, type ExerciseAttempt, type PlacementResult, type SessionKind, type StudentProfile } from './db'
@@ -103,4 +105,42 @@ export async function abandonSession(sessionId: string): Promise<void> {
 
 export async function latestPlacement(): Promise<PlacementResult | undefined> {
   return db.placements.orderBy('createdAt').last()
+}
+
+export interface VocabAttemptInput {
+  sessionId: string
+  item: VocabularyItem
+  mode: VocabMode
+  answer: string
+  verdict: Verdict
+  durationMs: number
+  /** Nur die erste Antwort pro Wort und Lerneinheit verändert die Leitner-Box */
+  updateBox: boolean
+}
+
+/** Speichert eine Vokabel-Antwort und aktualisiert den Lernstand in einem Schritt. */
+export async function recordVocabAttempt(input: VocabAttemptInput): Promise<void> {
+  const { item, verdict } = input
+  const now = Date.now()
+  await db.transaction('rw', db.attempts, db.vocabProgress, async () => {
+    await db.attempts.add({
+      id: newId(),
+      sessionId: input.sessionId,
+      exerciseId: `vocab:${item.id}:${input.mode}`,
+      competency: 'vocabulary',
+      topic: item.topic,
+      exerciseType: input.mode === 'de-en-text' ? 'vocab-text' : 'vocab-choice',
+      difficulty: item.difficulty,
+      answer: input.answer.slice(0, 200),
+      correct: verdict === 'correct',
+      nearMiss: verdict === 'almost',
+      durationMs: Math.max(0, Math.round(input.durationMs)),
+      engineVersion: ENGINE_VERSION,
+      createdAt: now,
+    })
+    if (input.updateBox) {
+      const prev = await db.vocabProgress.get(item.id)
+      await db.vocabProgress.put(review(item.id, prev, verdict, now))
+    }
+  })
 }

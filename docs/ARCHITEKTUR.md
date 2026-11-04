@@ -90,6 +90,21 @@ Jeder Versuch speichert `engineVersion`. Wird die Logik geändert, bleibt nachvo
   und das Ergebnis lässt sich jederzeit neu nachrechnen.
 - Pool: 105 Aufgaben (mindestens 4 pro Bereich und Stufe, automatisch geprüft).
 
+## Vokabeltrainer (src/engine/vocab.ts)
+
+- 219 Wörter in 7 Themen, sortiert nach Green-Line-Units. Eigene Beispielsätze, britisches Englisch.
+- Leitner-System mit 5 Boxen. Wiederholung nach 1, 2, 4, 8, 16 Tagen.
+- Richtig: eine Box höher. Falsch: Box 1 und sofort wieder fällig. Tippfehler: Box bleibt, morgen wieder.
+- Schwierige Wörter (ab 3 Versuchen mindestens 40 % falsch) kommen doppelt so oft.
+- Abfrage wird schwerer, je sicherer ein Wort sitzt:
+  Box 1 Englisch → Deutsch (Auswahl), Box 2 Deutsch → Englisch (Auswahl), ab Box 3 Deutsch → Englisch (selbst schreiben).
+- Antworten ohne „to“ und Artikel sind richtig, britische und amerikanische Schreibweisen auch.
+- Falsche Antwortmöglichkeiten kommen aus demselben Thema, nie mit gleicher Bedeutung (automatisch für alle Wörter geprüft).
+- Eine Einheit: zuerst fällige Wörter (schwierige vorne), dann höchstens 5 neue. Höchstens 15 neue pro Tag,
+  außer das Kind wählt ein Thema bewusst aus. Falsche Wörter kommen am Ende der Einheit noch einmal,
+  nur die erste Antwort zählt für die Box.
+- Aussprache über die Sprachausgabe des Geräts. Ohne englische Stimme wird kein Vorlese-Button gezeigt.
+
 ## Lernzeit
 
 Summe der Antwortzeiten, pro Antwort höchstens 2 Minuten. So zählt eine liegengelassene Frage nicht als Lernzeit.
@@ -109,7 +124,7 @@ Summe der Antwortzeiten, pro Antwort höchstens 2 Minuten. So zählt eine liegen
 | 1 | Analyse, Architektur, Datenmodell, Designsystem | erledigt |
 | 2 | Profil, Dashboard | erledigt |
 | 3 | Einstufungstest mit Kompetenzprofil | erledigt |
-| 4 | Vokabeln mit Leitner-System | offen |
+| 4 | Vokabeln mit Leitner-System | erledigt |
 | 5 | Grammatik-Module | offen |
 | 6 | Lesen, Hören, Schreiben | offen |
 | 7 | Lernlogik, Empfehlung, Fortschritt | offen |

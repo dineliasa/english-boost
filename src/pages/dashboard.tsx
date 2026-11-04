@@ -1,5 +1,5 @@
 import { useLiveQuery } from 'dexie-react-hooks'
-import { ArrowRight, Settings, Target } from 'lucide-react'
+import { ArrowRight, Languages, Settings, Target } from 'lucide-react'
 import { Link } from 'react-router'
 import { AREA_ROUTE, SESSION_LABEL } from '@/app/areas'
 import { LevelMeter } from '@/components/level-meter'
@@ -14,6 +14,9 @@ import { buildProfile, LEVEL_LABEL, TOTAL_QUESTIONS, type PlacementArea } from '
 import { minutesToday, summarizeSessions } from '@/engine/stats'
 import { formatDateTime, formatToday } from '@/lib/format'
 import { useProfile } from '@/lib/hooks'
+import { library } from '@/content/library'
+import { buildSession } from '@/engine/vocab'
+import { useVocabProgress } from '@/lib/vocab-data'
 
 export function DashboardPage() {
   const profile = useProfile()
@@ -25,7 +28,10 @@ export function DashboardPage() {
     return { attempts, sessions, placement, placementProfile, active, activeCount }
   }, [])
 
-  if (!profile || !data) return null
+  const vocabProgress = useVocabProgress()
+  if (!profile || !data || !vocabProgress) return null
+  const vocabToday = buildSession(library.vocabulary, vocabProgress, { now: Date.now(), currentUnit: profile.currentUnit })
+  const vocabDue = vocabToday.filter((v) => vocabProgress.has(v.id)).length
   const minutes = minutesToday(data.attempts)
   const goal = profile.dailyGoalMinutes
   const recent = summarizeSessions(data.sessions, data.attempts)
@@ -63,6 +69,27 @@ export function DashboardPage() {
               ? `Tagesziel geschafft. ${minutes} Minuten heute.`
               : `Noch ${goal - minutes} ${goal - minutes === 1 ? 'Minute' : 'Minuten'} bis zum Tagesziel.`}
         </p>
+      </Card>
+
+      <Card className="flex items-center gap-4">
+        <span className="grid size-12 shrink-0 place-items-center rounded-control bg-accent text-fg-on-accent">
+          <Languages className="size-6" aria-hidden />
+        </span>
+        <div className="min-w-0 flex-1">
+          <p className="font-semibold">Vokabeln</p>
+          <p className="text-small text-fg-muted">
+            {vocabToday.length === 0
+              ? 'Heute alles erledigt.'
+              : vocabDue > 0
+                ? `${vocabDue} zum Wiederholen, ${vocabToday.length - vocabDue} neu`
+                : `${vocabToday.length} neue Wörter`}
+          </p>
+        </div>
+        {vocabToday.length > 0 && (
+          <Button asChild variant="secondary">
+            <Link to="/vokabeln/lernen">Lernen</Link>
+          </Button>
+        )}
       </Card>
 
       {data.placement && data.placementProfile && (

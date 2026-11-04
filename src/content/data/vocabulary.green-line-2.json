@@ -1,0 +1,3138 @@
+[
+  {
+    "id": "v.house",
+    "en": "house",
+    "de": [
+      "Haus"
+    ],
+    "enAlternatives": [],
+    "example": "Our house has got a red door.",
+    "topic": "vocab.everyday",
+    "unit": 0,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.kitchen",
+    "en": "kitchen",
+    "de": [
+      "Küche"
+    ],
+    "enAlternatives": [],
+    "example": "Mum is cooking in the kitchen.",
+    "topic": "vocab.everyday",
+    "unit": 0,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.bedroom",
+    "en": "bedroom",
+    "de": [
+      "Schlafzimmer"
+    ],
+    "enAlternatives": [],
+    "example": "My bedroom is small but cosy.",
+    "topic": "vocab.everyday",
+    "unit": 0,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.breakfast",
+    "en": "breakfast",
+    "de": [
+      "Frühstück"
+    ],
+    "enAlternatives": [],
+    "example": "I have toast for breakfast.",
+    "topic": "vocab.everyday",
+    "unit": 0,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.dinner",
+    "en": "dinner",
+    "de": [
+      "Abendessen"
+    ],
+    "enAlternatives": [
+      "supper"
+    ],
+    "example": "We have dinner at seven o’clock.",
+    "topic": "vocab.everyday",
+    "unit": 0,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.lunch",
+    "en": "lunch",
+    "de": [
+      "Mittagessen"
+    ],
+    "enAlternatives": [],
+    "example": "We have lunch at school.",
+    "topic": "vocab.everyday",
+    "unit": 0,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.shop",
+    "en": "shop",
+    "de": [
+      "Laden",
+      "Geschäft"
+    ],
+    "enAlternatives": [
+      "store"
+    ],
+    "example": "The shop opens at nine.",
+    "topic": "vocab.everyday",
+    "unit": 0,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.money",
+    "en": "money",
+    "de": [
+      "Geld"
+    ],
+    "enAlternatives": [],
+    "example": "I haven’t got much money.",
+    "topic": "vocab.everyday",
+    "unit": 0,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.buy",
+    "en": "to buy",
+    "de": [
+      "kaufen"
+    ],
+    "enAlternatives": [],
+    "example": "I want to buy a new T-shirt.",
+    "topic": "vocab.everyday",
+    "unit": 0,
+    "difficulty": 1,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.sell",
+    "en": "to sell",
+    "de": [
+      "verkaufen"
+    ],
+    "enAlternatives": [],
+    "example": "They sell old books at the market.",
+    "topic": "vocab.everyday",
+    "unit": 0,
+    "difficulty": 2,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.cheap",
+    "en": "cheap",
+    "de": [
+      "billig",
+      "günstig"
+    ],
+    "enAlternatives": [],
+    "example": "This bag was really cheap.",
+    "topic": "vocab.everyday",
+    "unit": 0,
+    "difficulty": 2,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.expensive",
+    "en": "expensive",
+    "de": [
+      "teuer"
+    ],
+    "enAlternatives": [],
+    "example": "The tickets are too expensive.",
+    "topic": "vocab.everyday",
+    "unit": 0,
+    "difficulty": 2,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.borrow",
+    "en": "to borrow",
+    "de": [
+      "sich etwas ausleihen",
+      "sich etwas leihen"
+    ],
+    "enAlternatives": [],
+    "example": "Can I borrow your pen?",
+    "topic": "vocab.everyday",
+    "unit": 0,
+    "difficulty": 3,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.lend",
+    "en": "to lend",
+    "de": [
+      "jemandem etwas leihen",
+      "verleihen"
+    ],
+    "enAlternatives": [],
+    "example": "Can you lend me five pounds?",
+    "topic": "vocab.everyday",
+    "unit": 0,
+    "difficulty": 3,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.forget",
+    "en": "to forget",
+    "de": [
+      "vergessen"
+    ],
+    "enAlternatives": [],
+    "example": "Don’t forget your homework!",
+    "topic": "vocab.everyday",
+    "unit": 0,
+    "difficulty": 2,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.remember",
+    "en": "to remember",
+    "de": [
+      "sich erinnern",
+      "daran denken"
+    ],
+    "enAlternatives": [],
+    "example": "I can’t remember his name.",
+    "topic": "vocab.everyday",
+    "unit": 0,
+    "difficulty": 3,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.always",
+    "en": "always",
+    "de": [
+      "immer"
+    ],
+    "enAlternatives": [],
+    "example": "I always walk to school.",
+    "topic": "vocab.everyday",
+    "unit": 0,
+    "difficulty": 1,
+    "partOfSpeech": "adverb"
+  },
+  {
+    "id": "v.never",
+    "en": "never",
+    "de": [
+      "nie",
+      "niemals"
+    ],
+    "enAlternatives": [],
+    "example": "My dad never drinks coffee.",
+    "topic": "vocab.everyday",
+    "unit": 0,
+    "difficulty": 1,
+    "partOfSpeech": "adverb"
+  },
+  {
+    "id": "v.sometimes",
+    "en": "sometimes",
+    "de": [
+      "manchmal"
+    ],
+    "enAlternatives": [],
+    "example": "Sometimes we play cards.",
+    "topic": "vocab.everyday",
+    "unit": 0,
+    "difficulty": 1,
+    "partOfSpeech": "adverb"
+  },
+  {
+    "id": "v.often",
+    "en": "often",
+    "de": [
+      "oft"
+    ],
+    "enAlternatives": [
+      "frequently"
+    ],
+    "example": "We often go to the park.",
+    "topic": "vocab.everyday",
+    "unit": 0,
+    "difficulty": 1,
+    "partOfSpeech": "adverb"
+  },
+  {
+    "id": "v.tired",
+    "en": "tired",
+    "de": [
+      "müde"
+    ],
+    "enAlternatives": [
+      "sleepy"
+    ],
+    "example": "I’m tired after the long day.",
+    "topic": "vocab.everyday",
+    "unit": 0,
+    "difficulty": 1,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.hungry",
+    "en": "hungry",
+    "de": [
+      "hungrig"
+    ],
+    "enAlternatives": [],
+    "example": "Are you hungry?",
+    "topic": "vocab.everyday",
+    "unit": 0,
+    "difficulty": 1,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.weather",
+    "en": "weather",
+    "de": [
+      "Wetter"
+    ],
+    "enAlternatives": [],
+    "example": "The weather is great today.",
+    "topic": "vocab.everyday",
+    "unit": 0,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.rainy",
+    "en": "rainy",
+    "de": [
+      "regnerisch"
+    ],
+    "enAlternatives": [
+      "wet"
+    ],
+    "example": "It’s a rainy day, so we’re staying inside.",
+    "topic": "vocab.everyday",
+    "unit": 0,
+    "difficulty": 2,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.wait-for",
+    "en": "to wait for",
+    "de": [
+      "warten auf"
+    ],
+    "enAlternatives": [],
+    "example": "We waited for the bus for twenty minutes.",
+    "topic": "vocab.everyday",
+    "unit": 0,
+    "difficulty": 3,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.quiet",
+    "en": "quiet",
+    "de": [
+      "ruhig",
+      "leise"
+    ],
+    "enAlternatives": [],
+    "example": "Please be quiet, the baby is sleeping.",
+    "topic": "vocab.everyday",
+    "unit": 0,
+    "difficulty": 2,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.loud",
+    "en": "loud",
+    "de": [
+      "laut"
+    ],
+    "enAlternatives": [
+      "noisy"
+    ],
+    "example": "The music is too loud.",
+    "topic": "vocab.everyday",
+    "unit": 0,
+    "difficulty": 2,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.be-scared-of",
+    "en": "to be scared of",
+    "de": [
+      "Angst haben vor"
+    ],
+    "enAlternatives": [
+      "to be afraid of",
+      "to be frightened of"
+    ],
+    "example": "I’m scared of big dogs.",
+    "topic": "vocab.everyday",
+    "unit": 0,
+    "difficulty": 3,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.be-allowed-to",
+    "en": "to be allowed to",
+    "de": [
+      "dürfen"
+    ],
+    "enAlternatives": [
+      "may"
+    ],
+    "example": "I’m not allowed to watch TV after nine.",
+    "topic": "vocab.everyday",
+    "unit": 0,
+    "difficulty": 4,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.have-to",
+    "en": "to have to",
+    "de": [
+      "müssen"
+    ],
+    "enAlternatives": [
+      "must",
+      "to have got to"
+    ],
+    "example": "I have to tidy my room.",
+    "topic": "vocab.everyday",
+    "unit": 0,
+    "difficulty": 2,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.parents",
+    "en": "parents",
+    "de": [
+      "Eltern"
+    ],
+    "enAlternatives": [],
+    "example": "My parents both work in Bremen.",
+    "topic": "vocab.family-friends",
+    "unit": 1,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.grandparents",
+    "en": "grandparents",
+    "de": [
+      "Großeltern"
+    ],
+    "enAlternatives": [],
+    "example": "My grandparents live in a small village.",
+    "topic": "vocab.family-friends",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.cousin",
+    "en": "cousin",
+    "de": [
+      "Cousin",
+      "Cousine"
+    ],
+    "enAlternatives": [],
+    "example": "My cousin is the same age as me.",
+    "topic": "vocab.family-friends",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.aunt",
+    "en": "aunt",
+    "de": [
+      "Tante"
+    ],
+    "enAlternatives": [
+      "auntie"
+    ],
+    "example": "My aunt has got three cats.",
+    "topic": "vocab.family-friends",
+    "unit": 1,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.uncle",
+    "en": "uncle",
+    "de": [
+      "Onkel"
+    ],
+    "enAlternatives": [],
+    "example": "My uncle can play the guitar.",
+    "topic": "vocab.family-friends",
+    "unit": 1,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.best-friend",
+    "en": "best friend",
+    "de": [
+      "bester Freund",
+      "beste Freundin"
+    ],
+    "enAlternatives": [],
+    "example": "Ella is my best friend.",
+    "topic": "vocab.family-friends",
+    "unit": 1,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.share",
+    "en": "to share",
+    "de": [
+      "teilen"
+    ],
+    "enAlternatives": [],
+    "example": "My brother and I share a bedroom.",
+    "topic": "vocab.family-friends",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.help",
+    "en": "to help",
+    "de": [
+      "helfen"
+    ],
+    "enAlternatives": [],
+    "example": "Can you help me, please?",
+    "topic": "vocab.family-friends",
+    "unit": 1,
+    "difficulty": 1,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.look-after",
+    "en": "to look after",
+    "de": [
+      "aufpassen auf",
+      "sich kümmern um"
+    ],
+    "enAlternatives": [
+      "to take care of"
+    ],
+    "example": "I look after my little brother on Fridays.",
+    "topic": "vocab.family-friends",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.get-on-well-with",
+    "en": "to get on well with",
+    "de": [
+      "sich gut verstehen mit"
+    ],
+    "enAlternatives": [
+      "to get on with",
+      "to get along with",
+      "to get along well with"
+    ],
+    "example": "I get on well with my sister.",
+    "topic": "vocab.family-friends",
+    "unit": 1,
+    "difficulty": 4,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.argue",
+    "en": "to argue",
+    "de": [
+      "sich streiten"
+    ],
+    "enAlternatives": [
+      "to quarrel",
+      "to fight"
+    ],
+    "example": "My brothers often argue about the computer.",
+    "topic": "vocab.family-friends",
+    "unit": 1,
+    "difficulty": 4,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.angry",
+    "en": "angry",
+    "de": [
+      "wütend",
+      "sauer"
+    ],
+    "enAlternatives": [
+      "mad",
+      "cross"
+    ],
+    "example": "Dad was angry about the mess in the kitchen.",
+    "topic": "vocab.family-friends",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.happy",
+    "en": "happy",
+    "de": [
+      "glücklich",
+      "froh"
+    ],
+    "enAlternatives": [
+      "glad"
+    ],
+    "example": "I’m happy that you’re here.",
+    "topic": "vocab.family-friends",
+    "unit": 1,
+    "difficulty": 1,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.sad",
+    "en": "sad",
+    "de": [
+      "traurig"
+    ],
+    "enAlternatives": [
+      "unhappy"
+    ],
+    "example": "She was sad when her best friend moved away.",
+    "topic": "vocab.family-friends",
+    "unit": 1,
+    "difficulty": 1,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.worried",
+    "en": "worried",
+    "de": [
+      "besorgt"
+    ],
+    "enAlternatives": [],
+    "example": "Mum was worried because I was late.",
+    "topic": "vocab.family-friends",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.nervous",
+    "en": "nervous",
+    "de": [
+      "nervös",
+      "aufgeregt"
+    ],
+    "enAlternatives": [
+      "excited"
+    ],
+    "example": "I’m always nervous before a test.",
+    "topic": "vocab.family-friends",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.proud",
+    "en": "proud",
+    "de": [
+      "stolz"
+    ],
+    "enAlternatives": [],
+    "example": "My parents are proud of me.",
+    "topic": "vocab.family-friends",
+    "unit": 1,
+    "difficulty": 4,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.friendly",
+    "en": "friendly",
+    "de": [
+      "freundlich"
+    ],
+    "enAlternatives": [
+      "kind",
+      "nice"
+    ],
+    "example": "Our new neighbours are very friendly.",
+    "topic": "vocab.family-friends",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.funny",
+    "en": "funny",
+    "de": [
+      "lustig",
+      "witzig"
+    ],
+    "enAlternatives": [],
+    "example": "Tom always tells funny stories.",
+    "topic": "vocab.family-friends",
+    "unit": 1,
+    "difficulty": 1,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.kind",
+    "en": "kind",
+    "de": [
+      "nett"
+    ],
+    "enAlternatives": [
+      "nice",
+      "friendly"
+    ],
+    "example": "That’s very kind of you.",
+    "topic": "vocab.family-friends",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.shy",
+    "en": "shy",
+    "de": [
+      "schüchtern"
+    ],
+    "enAlternatives": [],
+    "example": "My little sister is very shy.",
+    "topic": "vocab.family-friends",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.charity",
+    "en": "charity",
+    "de": [
+      "Wohltätigkeitsorganisation"
+    ],
+    "enAlternatives": [],
+    "example": "We collected money for a charity.",
+    "topic": "vocab.family-friends",
+    "unit": 1,
+    "difficulty": 4,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.raise-money",
+    "en": "to raise money",
+    "de": [
+      "Geld sammeln (für einen guten Zweck)"
+    ],
+    "enAlternatives": [
+      "to collect money"
+    ],
+    "example": "Our class wants to raise money for the animal shelter.",
+    "topic": "vocab.family-friends",
+    "unit": 1,
+    "difficulty": 5,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.be-good-at",
+    "en": "to be good at",
+    "de": [
+      "gut sein in"
+    ],
+    "enAlternatives": [],
+    "example": "I’m good at maths.",
+    "topic": "vocab.family-friends",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.be-interested-in",
+    "en": "to be interested in",
+    "de": [
+      "sich interessieren für"
+    ],
+    "enAlternatives": [],
+    "example": "Are you interested in history?",
+    "topic": "vocab.family-friends",
+    "unit": 1,
+    "difficulty": 4,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.neighbour",
+    "en": "neighbour",
+    "de": [
+      "Nachbar",
+      "Nachbarin"
+    ],
+    "enAlternatives": [
+      "neighbor"
+    ],
+    "example": "Our neighbour has got a big dog.",
+    "topic": "vocab.family-friends",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.birthday",
+    "en": "birthday",
+    "de": [
+      "Geburtstag"
+    ],
+    "enAlternatives": [],
+    "example": "When is your birthday?",
+    "topic": "vocab.family-friends",
+    "unit": 1,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.present",
+    "en": "present",
+    "de": [
+      "Geschenk"
+    ],
+    "enAlternatives": [
+      "gift"
+    ],
+    "example": "I got a book as a birthday present.",
+    "topic": "vocab.family-friends",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.invite",
+    "en": "to invite",
+    "de": [
+      "einladen"
+    ],
+    "enAlternatives": [],
+    "example": "I want to invite ten friends to my party.",
+    "topic": "vocab.family-friends",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.apologise",
+    "en": "to apologise",
+    "de": [
+      "sich entschuldigen"
+    ],
+    "enAlternatives": [
+      "to apologize",
+      "to say sorry"
+    ],
+    "example": "You should apologise to your sister.",
+    "topic": "vocab.family-friends",
+    "unit": 1,
+    "difficulty": 5,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.hobby",
+    "en": "hobby",
+    "de": [
+      "Hobby"
+    ],
+    "enAlternatives": [],
+    "example": "My hobby is drawing.",
+    "topic": "vocab.free-time",
+    "unit": 1,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.play-the-guitar",
+    "en": "to play the guitar",
+    "de": [
+      "Gitarre spielen"
+    ],
+    "enAlternatives": [
+      "to play guitar"
+    ],
+    "example": "My cousin plays the guitar in a band.",
+    "topic": "vocab.free-time",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.go-swimming",
+    "en": "to go swimming",
+    "de": [
+      "schwimmen gehen"
+    ],
+    "enAlternatives": [],
+    "example": "We go swimming on Saturdays.",
+    "topic": "vocab.free-time",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.ride-a-bike",
+    "en": "to ride a bike",
+    "de": [
+      "Fahrrad fahren"
+    ],
+    "enAlternatives": [
+      "to ride a bicycle",
+      "to cycle"
+    ],
+    "example": "I ride my bike to school.",
+    "topic": "vocab.free-time",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.meet",
+    "en": "to meet",
+    "de": [
+      "sich treffen"
+    ],
+    "enAlternatives": [],
+    "example": "I meet my friends in the park.",
+    "topic": "vocab.free-time",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.collect",
+    "en": "to collect",
+    "de": [
+      "sammeln"
+    ],
+    "enAlternatives": [],
+    "example": "My brother collects football cards.",
+    "topic": "vocab.free-time",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.draw",
+    "en": "to draw",
+    "de": [
+      "zeichnen"
+    ],
+    "enAlternatives": [],
+    "example": "Can you draw a horse?",
+    "topic": "vocab.free-time",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.paint",
+    "en": "to paint",
+    "de": [
+      "malen"
+    ],
+    "enAlternatives": [],
+    "example": "We painted pictures in our art lesson.",
+    "topic": "vocab.free-time",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.dance",
+    "en": "to dance",
+    "de": [
+      "tanzen"
+    ],
+    "enAlternatives": [],
+    "example": "My sister loves to dance.",
+    "topic": "vocab.free-time",
+    "unit": 1,
+    "difficulty": 1,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.sing",
+    "en": "to sing",
+    "de": [
+      "singen"
+    ],
+    "enAlternatives": [],
+    "example": "We sang songs at the party.",
+    "topic": "vocab.free-time",
+    "unit": 1,
+    "difficulty": 1,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.game",
+    "en": "game",
+    "de": [
+      "Spiel"
+    ],
+    "enAlternatives": [
+      "match"
+    ],
+    "example": "Let’s play a game!",
+    "topic": "vocab.free-time",
+    "unit": 1,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.board-game",
+    "en": "board game",
+    "de": [
+      "Brettspiel"
+    ],
+    "enAlternatives": [],
+    "example": "We play board games on rainy days.",
+    "topic": "vocab.free-time",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.club",
+    "en": "club",
+    "de": [
+      "Verein",
+      "Club",
+      "AG"
+    ],
+    "enAlternatives": [],
+    "example": "I’m in the chess club at school.",
+    "topic": "vocab.free-time",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.practise",
+    "en": "to practise",
+    "de": [
+      "üben"
+    ],
+    "enAlternatives": [
+      "to practice"
+    ],
+    "example": "I practise the piano every day.",
+    "topic": "vocab.free-time",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.cinema",
+    "en": "cinema",
+    "de": [
+      "Kino"
+    ],
+    "enAlternatives": [
+      "movies",
+      "movie theater"
+    ],
+    "example": "Let’s go to the cinema tonight.",
+    "topic": "vocab.free-time",
+    "unit": 1,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.film",
+    "en": "film",
+    "de": [
+      "Film"
+    ],
+    "enAlternatives": [
+      "movie"
+    ],
+    "example": "The film was really exciting.",
+    "topic": "vocab.free-time",
+    "unit": 1,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.exciting",
+    "en": "exciting",
+    "de": [
+      "spannend",
+      "aufregend"
+    ],
+    "enAlternatives": [],
+    "example": "The football match was very exciting.",
+    "topic": "vocab.free-time",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.boring",
+    "en": "boring",
+    "de": [
+      "langweilig"
+    ],
+    "enAlternatives": [],
+    "example": "The book was a bit boring.",
+    "topic": "vocab.free-time",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.relax",
+    "en": "to relax",
+    "de": [
+      "sich entspannen"
+    ],
+    "enAlternatives": [
+      "to chill"
+    ],
+    "example": "I relax on the sofa after school.",
+    "topic": "vocab.free-time",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.holiday",
+    "en": "holiday",
+    "de": [
+      "Urlaub",
+      "Ferien"
+    ],
+    "enAlternatives": [
+      "holidays",
+      "vacation"
+    ],
+    "example": "We went to Spain on holiday.",
+    "topic": "vocab.free-time",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.weekend",
+    "en": "weekend",
+    "de": [
+      "Wochenende"
+    ],
+    "enAlternatives": [],
+    "example": "What are you doing at the weekend?",
+    "topic": "vocab.free-time",
+    "unit": 1,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.take-photos",
+    "en": "to take photos",
+    "de": [
+      "Fotos machen"
+    ],
+    "enAlternatives": [
+      "to take pictures",
+      "to take photographs"
+    ],
+    "example": "I took lots of photos at the beach.",
+    "topic": "vocab.free-time",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.go-shopping",
+    "en": "to go shopping",
+    "de": [
+      "einkaufen gehen"
+    ],
+    "enAlternatives": [],
+    "example": "Let’s go shopping on Saturday.",
+    "topic": "vocab.free-time",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.free-time",
+    "en": "free time",
+    "de": [
+      "Freizeit"
+    ],
+    "enAlternatives": [
+      "spare time",
+      "leisure time"
+    ],
+    "example": "What do you do in your free time?",
+    "topic": "vocab.free-time",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.join",
+    "en": "to join",
+    "de": [
+      "beitreten",
+      "mitmachen bei"
+    ],
+    "enAlternatives": [],
+    "example": "I want to join the drama club.",
+    "topic": "vocab.free-time",
+    "unit": 1,
+    "difficulty": 4,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.instrument",
+    "en": "instrument",
+    "de": [
+      "Instrument"
+    ],
+    "enAlternatives": [],
+    "example": "Do you play an instrument?",
+    "topic": "vocab.free-time",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.fun",
+    "en": "fun",
+    "de": [
+      "Spaß"
+    ],
+    "enAlternatives": [],
+    "example": "The party was great fun.",
+    "topic": "vocab.free-time",
+    "unit": 1,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.enjoy",
+    "en": "to enjoy",
+    "de": [
+      "genießen"
+    ],
+    "enAlternatives": [],
+    "example": "I really enjoyed the trip.",
+    "topic": "vocab.free-time",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.flea-market",
+    "en": "flea market",
+    "de": [
+      "Flohmarkt"
+    ],
+    "enAlternatives": [],
+    "example": "We sold old toys at the flea market.",
+    "topic": "vocab.free-time",
+    "unit": 1,
+    "difficulty": 4,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.bake",
+    "en": "to bake",
+    "de": [
+      "backen"
+    ],
+    "enAlternatives": [],
+    "example": "Grandma bakes the best cakes.",
+    "topic": "vocab.free-time",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.subject",
+    "en": "subject",
+    "de": [
+      "Fach",
+      "Schulfach"
+    ],
+    "enAlternatives": [],
+    "example": "My favourite subject is art.",
+    "topic": "vocab.school",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.timetable",
+    "en": "timetable",
+    "de": [
+      "Stundenplan"
+    ],
+    "enAlternatives": [
+      "schedule"
+    ],
+    "example": "Look at the timetable. What’s our next lesson?",
+    "topic": "vocab.school",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.lesson",
+    "en": "lesson",
+    "de": [
+      "Unterrichtsstunde",
+      "Stunde"
+    ],
+    "enAlternatives": [
+      "class",
+      "period"
+    ],
+    "example": "The first lesson starts at eight o’clock.",
+    "topic": "vocab.school",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.break",
+    "en": "break",
+    "de": [
+      "Pause"
+    ],
+    "enAlternatives": [
+      "recess"
+    ],
+    "example": "We play football in the break.",
+    "topic": "vocab.school",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.homework",
+    "en": "homework",
+    "de": [
+      "Hausaufgaben"
+    ],
+    "enAlternatives": [],
+    "example": "I always do my homework after lunch.",
+    "topic": "vocab.school",
+    "unit": 2,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.exercise-book",
+    "en": "exercise book",
+    "de": [
+      "Heft"
+    ],
+    "enAlternatives": [
+      "notebook"
+    ],
+    "example": "Write the new words in your exercise book.",
+    "topic": "vocab.school",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.pencil-case",
+    "en": "pencil case",
+    "de": [
+      "Federmäppchen",
+      "Mäppchen"
+    ],
+    "enAlternatives": [],
+    "example": "My pencil case is in my school bag.",
+    "topic": "vocab.school",
+    "unit": 2,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.rubber",
+    "en": "rubber",
+    "de": [
+      "Radiergummi"
+    ],
+    "enAlternatives": [
+      "eraser"
+    ],
+    "example": "Can I borrow your rubber?",
+    "topic": "vocab.school",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.ruler",
+    "en": "ruler",
+    "de": [
+      "Lineal"
+    ],
+    "enAlternatives": [],
+    "example": "You need a ruler for this exercise.",
+    "topic": "vocab.school",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.classroom",
+    "en": "classroom",
+    "de": [
+      "Klassenzimmer"
+    ],
+    "enAlternatives": [],
+    "example": "Our classroom is on the second floor.",
+    "topic": "vocab.school",
+    "unit": 2,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.teacher",
+    "en": "teacher",
+    "de": [
+      "Lehrer",
+      "Lehrerin"
+    ],
+    "enAlternatives": [],
+    "example": "Our English teacher is from Scotland.",
+    "topic": "vocab.school",
+    "unit": 2,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.headteacher",
+    "en": "headteacher",
+    "de": [
+      "Schulleiter",
+      "Schulleiterin"
+    ],
+    "enAlternatives": [
+      "head teacher",
+      "headmaster",
+      "headmistress",
+      "principal"
+    ],
+    "example": "The headteacher spoke to all the pupils.",
+    "topic": "vocab.school",
+    "unit": 2,
+    "difficulty": 4,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.uniform",
+    "en": "uniform",
+    "de": [
+      "Schuluniform",
+      "Uniform"
+    ],
+    "enAlternatives": [
+      "school uniform"
+    ],
+    "example": "Many British pupils wear a uniform.",
+    "topic": "vocab.school",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.pupil",
+    "en": "pupil",
+    "de": [
+      "Schüler",
+      "Schülerin"
+    ],
+    "enAlternatives": [
+      "student"
+    ],
+    "example": "There are 28 pupils in my class.",
+    "topic": "vocab.school",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.maths",
+    "en": "maths",
+    "de": [
+      "Mathe",
+      "Mathematik"
+    ],
+    "enAlternatives": [
+      "math",
+      "mathematics"
+    ],
+    "example": "We have maths on Monday and Thursday.",
+    "topic": "vocab.school",
+    "unit": 2,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.science",
+    "en": "science",
+    "de": [
+      "Naturwissenschaften"
+    ],
+    "enAlternatives": [
+      "sciences"
+    ],
+    "example": "In science we did an experiment with water.",
+    "topic": "vocab.school",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.history",
+    "en": "history",
+    "de": [
+      "Geschichte (Schulfach)"
+    ],
+    "enAlternatives": [],
+    "example": "In history we learn about the Romans.",
+    "topic": "vocab.school",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.geography",
+    "en": "geography",
+    "de": [
+      "Erdkunde",
+      "Geografie"
+    ],
+    "enAlternatives": [],
+    "example": "In geography we learnt about rivers.",
+    "topic": "vocab.school",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.art",
+    "en": "art",
+    "de": [
+      "Kunst"
+    ],
+    "enAlternatives": [],
+    "example": "We painted pictures of animals in art.",
+    "topic": "vocab.school",
+    "unit": 2,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.pe",
+    "en": "PE",
+    "de": [
+      "Sport (Schulfach)"
+    ],
+    "enAlternatives": [
+      "P.E.",
+      "physical education"
+    ],
+    "example": "We play basketball in PE.",
+    "topic": "vocab.school",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.learn",
+    "en": "to learn",
+    "de": [
+      "lernen"
+    ],
+    "enAlternatives": [
+      "to study"
+    ],
+    "example": "I want to learn Spanish.",
+    "topic": "vocab.school",
+    "unit": 2,
+    "difficulty": 1,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.explain",
+    "en": "to explain",
+    "de": [
+      "erklären"
+    ],
+    "enAlternatives": [],
+    "example": "Can you explain the task again, please?",
+    "topic": "vocab.school",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.test",
+    "en": "test",
+    "de": [
+      "Test",
+      "Klassenarbeit"
+    ],
+    "enAlternatives": [
+      "exam"
+    ],
+    "example": "We’ve got an English test on Friday.",
+    "topic": "vocab.school",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.mark",
+    "en": "mark",
+    "de": [
+      "Note"
+    ],
+    "enAlternatives": [
+      "grade"
+    ],
+    "example": "I got a good mark in my English test.",
+    "topic": "vocab.school",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.be-late",
+    "en": "to be late",
+    "de": [
+      "zu spät kommen",
+      "sich verspäten"
+    ],
+    "enAlternatives": [],
+    "example": "Hurry up, or we’ll be late!",
+    "topic": "vocab.school",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.hand-in",
+    "en": "to hand in",
+    "de": [
+      "abgeben"
+    ],
+    "enAlternatives": [
+      "to give in",
+      "to turn in"
+    ],
+    "example": "Please hand in your homework on Friday.",
+    "topic": "vocab.school",
+    "unit": 2,
+    "difficulty": 4,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.canteen",
+    "en": "canteen",
+    "de": [
+      "Mensa",
+      "Kantine"
+    ],
+    "enAlternatives": [
+      "cafeteria",
+      "dining hall"
+    ],
+    "example": "We eat lunch in the canteen.",
+    "topic": "vocab.school",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.playground",
+    "en": "playground",
+    "de": [
+      "Schulhof"
+    ],
+    "enAlternatives": [
+      "schoolyard"
+    ],
+    "example": "The pupils are playing in the playground.",
+    "topic": "vocab.school",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.answer",
+    "en": "to answer",
+    "de": [
+      "antworten",
+      "beantworten"
+    ],
+    "enAlternatives": [
+      "to reply"
+    ],
+    "example": "Can you answer the question?",
+    "topic": "vocab.school",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.question",
+    "en": "question",
+    "de": [
+      "Frage"
+    ],
+    "enAlternatives": [],
+    "example": "Can I ask a question?",
+    "topic": "vocab.school",
+    "unit": 2,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.dictionary",
+    "en": "dictionary",
+    "de": [
+      "Wörterbuch"
+    ],
+    "enAlternatives": [],
+    "example": "Look for the word in a dictionary.",
+    "topic": "vocab.school",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.look-up",
+    "en": "to look up",
+    "de": [
+      "nachschlagen"
+    ],
+    "enAlternatives": [],
+    "example": "I looked up the word online.",
+    "topic": "vocab.school",
+    "unit": 2,
+    "difficulty": 4,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.easy",
+    "en": "easy",
+    "de": [
+      "leicht",
+      "einfach"
+    ],
+    "enAlternatives": [
+      "simple"
+    ],
+    "example": "The first exercise was easy.",
+    "topic": "vocab.school",
+    "unit": 2,
+    "difficulty": 1,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.difficult",
+    "en": "difficult",
+    "de": [
+      "schwierig",
+      "schwer"
+    ],
+    "enAlternatives": [
+      "hard"
+    ],
+    "example": "This question is really difficult.",
+    "topic": "vocab.school",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.city",
+    "en": "city",
+    "de": [
+      "Großstadt",
+      "Stadt"
+    ],
+    "enAlternatives": [
+      "town"
+    ],
+    "example": "London is a very big city.",
+    "topic": "vocab.london-city",
+    "unit": 3,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.capital",
+    "en": "capital",
+    "de": [
+      "Hauptstadt"
+    ],
+    "enAlternatives": [],
+    "example": "London is the capital of the UK.",
+    "topic": "vocab.london-city",
+    "unit": 3,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.sights",
+    "en": "sights",
+    "de": [
+      "Sehenswürdigkeiten"
+    ],
+    "enAlternatives": [
+      "attractions"
+    ],
+    "example": "We saw all the famous sights.",
+    "topic": "vocab.london-city",
+    "unit": 3,
+    "difficulty": 4,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.tourist",
+    "en": "tourist",
+    "de": [
+      "Tourist",
+      "Touristin"
+    ],
+    "enAlternatives": [],
+    "example": "There are lots of tourists in London in summer.",
+    "topic": "vocab.london-city",
+    "unit": 3,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.the-underground",
+    "en": "the Underground",
+    "de": [
+      "U-Bahn"
+    ],
+    "enAlternatives": [
+      "the Tube",
+      "tube",
+      "subway",
+      "metro"
+    ],
+    "example": "We took the Underground to Westminster.",
+    "topic": "vocab.london-city",
+    "unit": 3,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.station",
+    "en": "station",
+    "de": [
+      "Bahnhof",
+      "Station"
+    ],
+    "enAlternatives": [],
+    "example": "Let’s meet at the station.",
+    "topic": "vocab.london-city",
+    "unit": 3,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.ticket",
+    "en": "ticket",
+    "de": [
+      "Fahrkarte",
+      "Eintrittskarte",
+      "Ticket"
+    ],
+    "enAlternatives": [],
+    "example": "I bought a ticket for the bus.",
+    "topic": "vocab.london-city",
+    "unit": 3,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.map",
+    "en": "map",
+    "de": [
+      "Stadtplan",
+      "Landkarte",
+      "Karte"
+    ],
+    "enAlternatives": [],
+    "example": "Can you show me the museum on the map?",
+    "topic": "vocab.london-city",
+    "unit": 3,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.street",
+    "en": "street",
+    "de": [
+      "Straße"
+    ],
+    "enAlternatives": [
+      "road"
+    ],
+    "example": "I live in a quiet street.",
+    "topic": "vocab.london-city",
+    "unit": 3,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.bridge",
+    "en": "bridge",
+    "de": [
+      "Brücke"
+    ],
+    "enAlternatives": [],
+    "example": "Tower Bridge is a famous bridge in London.",
+    "topic": "vocab.london-city",
+    "unit": 3,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.river",
+    "en": "river",
+    "de": [
+      "Fluss"
+    ],
+    "enAlternatives": [],
+    "example": "The Thames is the river that goes through London.",
+    "topic": "vocab.london-city",
+    "unit": 3,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.museum",
+    "en": "museum",
+    "de": [
+      "Museum"
+    ],
+    "enAlternatives": [],
+    "example": "The museum is free on Sundays.",
+    "topic": "vocab.london-city",
+    "unit": 3,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.market",
+    "en": "market",
+    "de": [
+      "Markt"
+    ],
+    "enAlternatives": [],
+    "example": "We bought fruit at the market.",
+    "topic": "vocab.london-city",
+    "unit": 3,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.visit",
+    "en": "to visit",
+    "de": [
+      "besuchen",
+      "besichtigen"
+    ],
+    "enAlternatives": [],
+    "example": "We visited the Science Museum.",
+    "topic": "vocab.london-city",
+    "unit": 3,
+    "difficulty": 2,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.get-lost",
+    "en": "to get lost",
+    "de": [
+      "sich verlaufen"
+    ],
+    "enAlternatives": [],
+    "example": "We got lost in the big city.",
+    "topic": "vocab.london-city",
+    "unit": 3,
+    "difficulty": 4,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.left",
+    "en": "left",
+    "de": [
+      "links"
+    ],
+    "enAlternatives": [],
+    "example": "Turn left at the station.",
+    "topic": "vocab.london-city",
+    "unit": 3,
+    "difficulty": 2,
+    "partOfSpeech": "adverb"
+  },
+  {
+    "id": "v.right",
+    "en": "right",
+    "de": [
+      "rechts"
+    ],
+    "enAlternatives": [],
+    "example": "Turn right at the corner.",
+    "topic": "vocab.london-city",
+    "unit": 3,
+    "difficulty": 2,
+    "partOfSpeech": "adverb"
+  },
+  {
+    "id": "v.straight-on",
+    "en": "straight on",
+    "de": [
+      "geradeaus"
+    ],
+    "enAlternatives": [
+      "straight ahead"
+    ],
+    "example": "Go straight on and then turn left.",
+    "topic": "vocab.london-city",
+    "unit": 3,
+    "difficulty": 3,
+    "partOfSpeech": "adverb"
+  },
+  {
+    "id": "v.crossroads",
+    "en": "crossroads",
+    "de": [
+      "Kreuzung"
+    ],
+    "enAlternatives": [
+      "junction",
+      "intersection"
+    ],
+    "example": "Turn left at the crossroads.",
+    "topic": "vocab.london-city",
+    "unit": 3,
+    "difficulty": 4,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.traffic-lights",
+    "en": "traffic lights",
+    "de": [
+      "Ampel"
+    ],
+    "enAlternatives": [
+      "traffic light"
+    ],
+    "example": "Wait at the traffic lights.",
+    "topic": "vocab.london-city",
+    "unit": 3,
+    "difficulty": 4,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.corner",
+    "en": "corner",
+    "de": [
+      "Ecke"
+    ],
+    "enAlternatives": [],
+    "example": "The shop is on the corner.",
+    "topic": "vocab.london-city",
+    "unit": 3,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.cross",
+    "en": "to cross",
+    "de": [
+      "überqueren"
+    ],
+    "enAlternatives": [],
+    "example": "Cross the road at the traffic lights.",
+    "topic": "vocab.london-city",
+    "unit": 3,
+    "difficulty": 4,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.near",
+    "en": "near",
+    "de": [
+      "in der Nähe von",
+      "nahe"
+    ],
+    "enAlternatives": [
+      "close to"
+    ],
+    "example": "Our flat is near the park.",
+    "topic": "vocab.london-city",
+    "unit": 3,
+    "difficulty": 3,
+    "partOfSpeech": "other"
+  },
+  {
+    "id": "v.opposite",
+    "en": "opposite",
+    "de": [
+      "gegenüber"
+    ],
+    "enAlternatives": [],
+    "example": "The bank is opposite the cinema.",
+    "topic": "vocab.london-city",
+    "unit": 3,
+    "difficulty": 4,
+    "partOfSpeech": "other"
+  },
+  {
+    "id": "v.between",
+    "en": "between",
+    "de": [
+      "zwischen"
+    ],
+    "enAlternatives": [],
+    "example": "The café is between the bank and the park.",
+    "topic": "vocab.london-city",
+    "unit": 3,
+    "difficulty": 3,
+    "partOfSpeech": "other"
+  },
+  {
+    "id": "v.amazing",
+    "en": "amazing",
+    "de": [
+      "toll",
+      "erstaunlich"
+    ],
+    "enAlternatives": [
+      "great",
+      "fantastic",
+      "awesome",
+      "wonderful"
+    ],
+    "example": "The view from the London Eye is amazing.",
+    "topic": "vocab.london-city",
+    "unit": 3,
+    "difficulty": 3,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.famous",
+    "en": "famous",
+    "de": [
+      "berühmt"
+    ],
+    "enAlternatives": [
+      "well-known"
+    ],
+    "example": "Big Ben is very famous.",
+    "topic": "vocab.london-city",
+    "unit": 3,
+    "difficulty": 2,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.crowded",
+    "en": "crowded",
+    "de": [
+      "überfüllt"
+    ],
+    "enAlternatives": [],
+    "example": "The bus was very crowded.",
+    "topic": "vocab.london-city",
+    "unit": 3,
+    "difficulty": 5,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.double-decker",
+    "en": "double-decker",
+    "de": [
+      "Doppeldeckerbus"
+    ],
+    "enAlternatives": [
+      "double-decker bus",
+      "double decker",
+      "double decker bus"
+    ],
+    "example": "We sat on the top of a red double-decker.",
+    "topic": "vocab.london-city",
+    "unit": 3,
+    "difficulty": 4,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.souvenir",
+    "en": "souvenir",
+    "de": [
+      "Andenken",
+      "Souvenir"
+    ],
+    "enAlternatives": [],
+    "example": "I bought a souvenir for my grandma.",
+    "topic": "vocab.london-city",
+    "unit": 3,
+    "difficulty": 4,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.plan",
+    "en": "to plan",
+    "de": [
+      "planen"
+    ],
+    "enAlternatives": [],
+    "example": "We planned our trip to London.",
+    "topic": "vocab.london-city",
+    "unit": 3,
+    "difficulty": 2,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.trip",
+    "en": "trip",
+    "de": [
+      "Ausflug",
+      "Reise"
+    ],
+    "enAlternatives": [
+      "excursion",
+      "outing",
+      "journey"
+    ],
+    "example": "Our class went on a trip to the zoo.",
+    "topic": "vocab.london-city",
+    "unit": 3,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.sightseeing",
+    "en": "sightseeing",
+    "de": [
+      "Besichtigungen"
+    ],
+    "enAlternatives": [],
+    "example": "We went sightseeing in London.",
+    "topic": "vocab.london-city",
+    "unit": 3,
+    "difficulty": 4,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.tower",
+    "en": "tower",
+    "de": [
+      "Turm"
+    ],
+    "enAlternatives": [],
+    "example": "You can see the whole city from the tower.",
+    "topic": "vocab.london-city",
+    "unit": 3,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.palace",
+    "en": "palace",
+    "de": [
+      "Palast"
+    ],
+    "enAlternatives": [],
+    "example": "Buckingham Palace is in London.",
+    "topic": "vocab.london-city",
+    "unit": 3,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.sport",
+    "en": "sport",
+    "de": [
+      "Sport"
+    ],
+    "enAlternatives": [
+      "sports"
+    ],
+    "example": "Which sport do you like best?",
+    "topic": "vocab.sport-health",
+    "unit": 4,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.team",
+    "en": "team",
+    "de": [
+      "Mannschaft",
+      "Team"
+    ],
+    "enAlternatives": [],
+    "example": "Our team won the match.",
+    "topic": "vocab.sport-health",
+    "unit": 4,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.match",
+    "en": "match",
+    "de": [
+      "Spiel (Wettkampf)"
+    ],
+    "enAlternatives": [
+      "game"
+    ],
+    "example": "We won the match three to one.",
+    "topic": "vocab.sport-health",
+    "unit": 4,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.win",
+    "en": "to win",
+    "de": [
+      "gewinnen"
+    ],
+    "enAlternatives": [],
+    "example": "I hope we win on Saturday.",
+    "topic": "vocab.sport-health",
+    "unit": 4,
+    "difficulty": 2,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.lose",
+    "en": "to lose",
+    "de": [
+      "verlieren"
+    ],
+    "enAlternatives": [],
+    "example": "We lost the game, but it was fun.",
+    "topic": "vocab.sport-health",
+    "unit": 4,
+    "difficulty": 2,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.score-a-goal",
+    "en": "to score a goal",
+    "de": [
+      "ein Tor schießen"
+    ],
+    "enAlternatives": [
+      "to score"
+    ],
+    "example": "Lena scored two goals.",
+    "topic": "vocab.sport-health",
+    "unit": 4,
+    "difficulty": 4,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.player",
+    "en": "player",
+    "de": [
+      "Spieler",
+      "Spielerin"
+    ],
+    "enAlternatives": [],
+    "example": "She is the best player in our team.",
+    "topic": "vocab.sport-health",
+    "unit": 4,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.coach",
+    "en": "coach",
+    "de": [
+      "Trainer",
+      "Trainerin"
+    ],
+    "enAlternatives": [
+      "trainer"
+    ],
+    "example": "Our coach is very strict.",
+    "topic": "vocab.sport-health",
+    "unit": 4,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.train",
+    "en": "to train",
+    "de": [
+      "trainieren"
+    ],
+    "enAlternatives": [
+      "to exercise",
+      "to practise",
+      "to practice"
+    ],
+    "example": "We train three times a week.",
+    "topic": "vocab.sport-health",
+    "unit": 4,
+    "difficulty": 2,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.race",
+    "en": "race",
+    "de": [
+      "Rennen",
+      "Wettlauf"
+    ],
+    "enAlternatives": [],
+    "example": "Who won the race?",
+    "topic": "vocab.sport-health",
+    "unit": 4,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.competition",
+    "en": "competition",
+    "de": [
+      "Wettbewerb"
+    ],
+    "enAlternatives": [
+      "contest"
+    ],
+    "example": "She won a swimming competition.",
+    "topic": "vocab.sport-health",
+    "unit": 4,
+    "difficulty": 4,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.fit",
+    "en": "fit",
+    "de": [
+      "fit"
+    ],
+    "enAlternatives": [],
+    "example": "Swimming keeps you fit.",
+    "topic": "vocab.sport-health",
+    "unit": 4,
+    "difficulty": 2,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.healthy",
+    "en": "healthy",
+    "de": [
+      "gesund"
+    ],
+    "enAlternatives": [],
+    "example": "Fruit and vegetables are healthy.",
+    "topic": "vocab.sport-health",
+    "unit": 4,
+    "difficulty": 2,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.unhealthy",
+    "en": "unhealthy",
+    "de": [
+      "ungesund"
+    ],
+    "enAlternatives": [],
+    "example": "Too much sugar is unhealthy.",
+    "topic": "vocab.sport-health",
+    "unit": 4,
+    "difficulty": 3,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.get-hurt",
+    "en": "to get hurt",
+    "de": [
+      "sich verletzen"
+    ],
+    "enAlternatives": [
+      "to hurt yourself",
+      "to get injured",
+      "to injure yourself"
+    ],
+    "example": "Be careful, or you’ll get hurt.",
+    "topic": "vocab.sport-health",
+    "unit": 4,
+    "difficulty": 4,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.hurt",
+    "en": "to hurt",
+    "de": [
+      "wehtun"
+    ],
+    "enAlternatives": [],
+    "example": "My leg hurts.",
+    "topic": "vocab.sport-health",
+    "unit": 4,
+    "difficulty": 3,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.ill",
+    "en": "ill",
+    "de": [
+      "krank"
+    ],
+    "enAlternatives": [
+      "sick"
+    ],
+    "example": "I can’t come, I’m ill.",
+    "topic": "vocab.sport-health",
+    "unit": 4,
+    "difficulty": 2,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.doctor",
+    "en": "doctor",
+    "de": [
+      "Arzt",
+      "Ärztin"
+    ],
+    "enAlternatives": [],
+    "example": "You should go to the doctor.",
+    "topic": "vocab.sport-health",
+    "unit": 4,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.headache",
+    "en": "headache",
+    "de": [
+      "Kopfschmerzen"
+    ],
+    "enAlternatives": [
+      "headaches"
+    ],
+    "example": "I’ve got a headache.",
+    "topic": "vocab.sport-health",
+    "unit": 4,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.feel",
+    "en": "to feel",
+    "de": [
+      "sich fühlen"
+    ],
+    "enAlternatives": [],
+    "example": "How do you feel today?",
+    "topic": "vocab.sport-health",
+    "unit": 4,
+    "difficulty": 2,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.helmet",
+    "en": "helmet",
+    "de": [
+      "Helm"
+    ],
+    "enAlternatives": [],
+    "example": "Always wear a helmet when you ride your bike.",
+    "topic": "vocab.sport-health",
+    "unit": 4,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.trainers",
+    "en": "trainers",
+    "de": [
+      "Turnschuhe"
+    ],
+    "enAlternatives": [
+      "sneakers",
+      "running shoes"
+    ],
+    "example": "I need new trainers for PE.",
+    "topic": "vocab.sport-health",
+    "unit": 4,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.exercise",
+    "en": "to exercise",
+    "de": [
+      "sich bewegen"
+    ],
+    "enAlternatives": [
+      "to work out",
+      "to do exercise"
+    ],
+    "example": "You should exercise every day.",
+    "topic": "vocab.sport-health",
+    "unit": 4,
+    "difficulty": 4,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.fruit",
+    "en": "fruit",
+    "de": [
+      "Obst"
+    ],
+    "enAlternatives": [],
+    "example": "I eat a lot of fruit.",
+    "topic": "vocab.sport-health",
+    "unit": 4,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.vegetables",
+    "en": "vegetables",
+    "de": [
+      "Gemüse"
+    ],
+    "enAlternatives": [
+      "veg",
+      "veggies"
+    ],
+    "example": "Carrots and peas are vegetables.",
+    "topic": "vocab.sport-health",
+    "unit": 4,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.sugar",
+    "en": "sugar",
+    "de": [
+      "Zucker"
+    ],
+    "enAlternatives": [],
+    "example": "There is a lot of sugar in cola.",
+    "topic": "vocab.sport-health",
+    "unit": 4,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.be-good-for-you",
+    "en": "to be good for you",
+    "de": [
+      "gesund sein"
+    ],
+    "enAlternatives": [],
+    "example": "Sleep is good for you.",
+    "topic": "vocab.sport-health",
+    "unit": 4,
+    "difficulty": 3,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.give-up",
+    "en": "to give up",
+    "de": [
+      "aufgeben"
+    ],
+    "enAlternatives": [
+      "to quit"
+    ],
+    "example": "Don’t give up! You can do it!",
+    "topic": "vocab.sport-health",
+    "unit": 4,
+    "difficulty": 4,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.cancelled",
+    "en": "cancelled",
+    "de": [
+      "abgesagt"
+    ],
+    "enAlternatives": [
+      "canceled"
+    ],
+    "example": "The match was cancelled because of the rain.",
+    "topic": "vocab.sport-health",
+    "unit": 4,
+    "difficulty": 5,
+    "partOfSpeech": "other"
+  },
+  {
+    "id": "v.sleep",
+    "en": "sleep",
+    "de": [
+      "Schlaf"
+    ],
+    "enAlternatives": [],
+    "example": "Children need a lot of sleep.",
+    "topic": "vocab.sport-health",
+    "unit": 4,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.mobile-phone",
+    "en": "mobile phone",
+    "de": [
+      "Handy"
+    ],
+    "enAlternatives": [
+      "mobile",
+      "phone",
+      "smartphone",
+      "cell phone"
+    ],
+    "example": "I’m not allowed to use my mobile phone at school.",
+    "topic": "vocab.media-communication",
+    "unit": 5,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.message",
+    "en": "message",
+    "de": [
+      "Nachricht"
+    ],
+    "enAlternatives": [
+      "text message",
+      "text"
+    ],
+    "example": "I sent my friend a message.",
+    "topic": "vocab.media-communication",
+    "unit": 5,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.send",
+    "en": "to send",
+    "de": [
+      "schicken",
+      "senden"
+    ],
+    "enAlternatives": [],
+    "example": "Can you send me the photo?",
+    "topic": "vocab.media-communication",
+    "unit": 5,
+    "difficulty": 2,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.call",
+    "en": "to call",
+    "de": [
+      "anrufen"
+    ],
+    "enAlternatives": [
+      "to phone",
+      "to ring"
+    ],
+    "example": "I’ll call you later.",
+    "topic": "vocab.media-communication",
+    "unit": 5,
+    "difficulty": 2,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.email",
+    "en": "email",
+    "de": [
+      "E-Mail"
+    ],
+    "enAlternatives": [
+      "e-mail",
+      "mail"
+    ],
+    "example": "I wrote an email to my cousin.",
+    "topic": "vocab.media-communication",
+    "unit": 5,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.letter",
+    "en": "letter",
+    "de": [
+      "Brief"
+    ],
+    "enAlternatives": [],
+    "example": "Grandpa still writes letters.",
+    "topic": "vocab.media-communication",
+    "unit": 5,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.write",
+    "en": "to write",
+    "de": [
+      "schreiben"
+    ],
+    "enAlternatives": [],
+    "example": "Write your name at the top.",
+    "topic": "vocab.media-communication",
+    "unit": 5,
+    "difficulty": 1,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.screen",
+    "en": "screen",
+    "de": [
+      "Bildschirm"
+    ],
+    "enAlternatives": [
+      "monitor"
+    ],
+    "example": "Don’t sit too close to the screen.",
+    "topic": "vocab.media-communication",
+    "unit": 5,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.website",
+    "en": "website",
+    "de": [
+      "Website",
+      "Internetseite"
+    ],
+    "enAlternatives": [
+      "web site",
+      "webpage",
+      "web page"
+    ],
+    "example": "The museum has a great website.",
+    "topic": "vocab.media-communication",
+    "unit": 5,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.download",
+    "en": "to download",
+    "de": [
+      "herunterladen"
+    ],
+    "enAlternatives": [],
+    "example": "You can download the app for free.",
+    "topic": "vocab.media-communication",
+    "unit": 5,
+    "difficulty": 4,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.stay-in-touch",
+    "en": "to stay in touch",
+    "de": [
+      "in Kontakt bleiben"
+    ],
+    "enAlternatives": [
+      "to keep in touch"
+    ],
+    "example": "Let’s stay in touch after the holidays.",
+    "topic": "vocab.media-communication",
+    "unit": 5,
+    "difficulty": 4,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.post",
+    "en": "to post",
+    "de": [
+      "posten"
+    ],
+    "enAlternatives": [],
+    "example": "She posted a photo of her cat.",
+    "topic": "vocab.media-communication",
+    "unit": 5,
+    "difficulty": 4,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.online",
+    "en": "online",
+    "de": [
+      "online"
+    ],
+    "enAlternatives": [],
+    "example": "We did a quiz online.",
+    "topic": "vocab.media-communication",
+    "unit": 5,
+    "difficulty": 2,
+    "partOfSpeech": "adverb"
+  },
+  {
+    "id": "v.password",
+    "en": "password",
+    "de": [
+      "Passwort"
+    ],
+    "enAlternatives": [],
+    "example": "Never tell anybody your password.",
+    "topic": "vocab.media-communication",
+    "unit": 5,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.switch-off",
+    "en": "to switch off",
+    "de": [
+      "ausschalten"
+    ],
+    "enAlternatives": [
+      "to turn off"
+    ],
+    "example": "Please switch off your phone in class.",
+    "topic": "vocab.media-communication",
+    "unit": 5,
+    "difficulty": 4,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.switch-on",
+    "en": "to switch on",
+    "de": [
+      "einschalten"
+    ],
+    "enAlternatives": [
+      "to turn on"
+    ],
+    "example": "Can you switch on the light?",
+    "topic": "vocab.media-communication",
+    "unit": 5,
+    "difficulty": 4,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.news",
+    "en": "news",
+    "de": [
+      "Nachrichten (Neuigkeiten)"
+    ],
+    "enAlternatives": [],
+    "example": "Have you heard the news?",
+    "topic": "vocab.media-communication",
+    "unit": 5,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.advert",
+    "en": "advert",
+    "de": [
+      "Werbung",
+      "Anzeige"
+    ],
+    "enAlternatives": [
+      "ad",
+      "advertisement",
+      "commercial"
+    ],
+    "example": "I hate the adverts on TV.",
+    "topic": "vocab.media-communication",
+    "unit": 5,
+    "difficulty": 4,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.chat",
+    "en": "to chat",
+    "de": [
+      "chatten",
+      "plaudern"
+    ],
+    "enAlternatives": [],
+    "example": "We chatted for hours.",
+    "topic": "vocab.media-communication",
+    "unit": 5,
+    "difficulty": 2,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.social-media",
+    "en": "social media",
+    "de": [
+      "soziale Medien"
+    ],
+    "enAlternatives": [],
+    "example": "Many teenagers use social media every day.",
+    "topic": "vocab.media-communication",
+    "unit": 5,
+    "difficulty": 4,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.reply",
+    "en": "to reply",
+    "de": [
+      "antworten (auf eine Nachricht)"
+    ],
+    "enAlternatives": [
+      "to answer"
+    ],
+    "example": "Please reply to my email.",
+    "topic": "vocab.media-communication",
+    "unit": 5,
+    "difficulty": 4,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.address",
+    "en": "address",
+    "de": [
+      "Adresse"
+    ],
+    "enAlternatives": [],
+    "example": "What’s your address?",
+    "topic": "vocab.media-communication",
+    "unit": 5,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.receive",
+    "en": "to receive",
+    "de": [
+      "bekommen",
+      "erhalten"
+    ],
+    "enAlternatives": [
+      "to get"
+    ],
+    "example": "Did you receive my letter?",
+    "topic": "vocab.media-communication",
+    "unit": 5,
+    "difficulty": 5,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.print",
+    "en": "to print",
+    "de": [
+      "drucken"
+    ],
+    "enAlternatives": [],
+    "example": "Can you print the tickets?",
+    "topic": "vocab.media-communication",
+    "unit": 5,
+    "difficulty": 3,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.type",
+    "en": "to type",
+    "de": [
+      "tippen"
+    ],
+    "enAlternatives": [],
+    "example": "I can type very fast.",
+    "topic": "vocab.media-communication",
+    "unit": 5,
+    "difficulty": 3,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.keyboard",
+    "en": "keyboard",
+    "de": [
+      "Tastatur"
+    ],
+    "enAlternatives": [],
+    "example": "The keyboard on my laptop is broken.",
+    "topic": "vocab.media-communication",
+    "unit": 5,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.account",
+    "en": "account",
+    "de": [
+      "Konto"
+    ],
+    "enAlternatives": [],
+    "example": "You need an account to play this game online.",
+    "topic": "vocab.media-communication",
+    "unit": 5,
+    "difficulty": 4,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.dangerous",
+    "en": "dangerous",
+    "de": [
+      "gefährlich"
+    ],
+    "enAlternatives": [],
+    "example": "It’s dangerous to cross the road here.",
+    "topic": "vocab.media-communication",
+    "unit": 5,
+    "difficulty": 3,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.safe",
+    "en": "safe",
+    "de": [
+      "sicher (geschützt)"
+    ],
+    "enAlternatives": [],
+    "example": "Is it safe to swim here?",
+    "topic": "vocab.media-communication",
+    "unit": 5,
+    "difficulty": 3,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.be-careful",
+    "en": "to be careful",
+    "de": [
+      "vorsichtig sein"
+    ],
+    "enAlternatives": [],
+    "example": "Be careful with your password!",
+    "topic": "vocab.media-communication",
+    "unit": 5,
+    "difficulty": 3,
+    "partOfSpeech": "phrase"
+  }
+]

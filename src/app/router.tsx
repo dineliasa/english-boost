@@ -8,6 +8,9 @@ import { PlacementRunPage } from '@/pages/placement/run'
 import { Placeholder } from '@/pages/placeholder'
 import { ProfilePage } from '@/pages/profile'
 import { WelcomePage } from '@/pages/welcome'
+import { VocabularyOverviewPage } from '@/pages/vocabulary/overview'
+import { VocabularySessionPage } from '@/pages/vocabulary/session'
+import { VocabularyTopicPage } from '@/pages/vocabulary/topic'
 import { RequireProfile } from './require-profile'
 
 /**
@@ -21,12 +24,14 @@ export const router = createHashRouter([
     children: [
       // Fokusmodus ohne Navigation
       { path: 'einstufung/test', element: <PlacementRunPage /> },
+      { path: 'vokabeln/lernen', element: <VocabularySessionPage /> },
       {
         element: <AppShell />,
         children: [
           { index: true, element: <DashboardPage /> },
           { path: 'profil', element: <ProfilePage /> },
-          { path: 'vokabeln', element: <Placeholder title="Vokabeln" phase={4} /> },
+          { path: 'vokabeln', element: <VocabularyOverviewPage /> },
+          { path: 'vokabeln/thema/:topic', element: <VocabularyTopicPage /> },
           { path: 'grammatik', element: <Placeholder title="Grammatik" phase={5} /> },
           { path: 'ueben', element: <Placeholder title="Üben" phase={6} /> },
           { path: 'ueben/lesen', element: <Placeholder title="Lesen & Hören" phase={6} /> },

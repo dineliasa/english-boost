@@ -67,6 +67,8 @@ export interface VocabularyProgress {
   correctCount: number
   wrongCount: number
   lastSeenAt: number
+  /** Wann das Wort zum ersten Mal gelernt wurde (für die Tagesgrenze neuer Wörter) */
+  introducedAt?: number
 }
 
 export interface WritingSubmission {
