@@ -6,7 +6,8 @@
  *    Groß-/Kleinschreibung (wenn nicht ausdrücklich verlangt).
  * 2. Kurz- und Langformen sind gleichwertig: "don't" = "do not", "I'm" = "I am".
  *    Nur eindeutige Formen. "'s" und "'d" werden NICHT aufgelöst (is/has, had/would).
- * 3. Ein einzelner Tippfehler (Levenshtein-Distanz 1) bei Antworten ab 4 Buchstaben
+ * 3. Kommas werden ignoriert ("If it rains, we …" = "If it rains we …").
+ * 4. Ein einzelner Tippfehler (Levenshtein-Distanz 1) bei Antworten ab 4 Buchstaben
  *    ist "fast richtig": zählt als falsch, Feedback ist aber freundlicher.
  */
 
@@ -40,7 +41,9 @@ export function normalize(input: string, caseSensitive = false): string {
     .replace(/\s+/g, ' ')
     .trim()
     .replace(/[.!?…]+$/u, '')
-    .replace(/\s+([,;:])/g, '$1')
+    .replace(/,/g, ' ')
+    .replace(/\s+([;:])/g, '$1')
+    .replace(/\s+/g, ' ')
     .trim()
   if (!caseSensitive) s = s.toLowerCase()
   return s
@@ -103,9 +106,13 @@ export function checkChoice(selectedIndex: number, correctIndex: number): Verdic
   return selectedIndex === correctIndex ? 'correct' : 'wrong'
 }
 
-/** Satzbau-Aufgabe: gelegte Reihenfolge gegen Lösung und Alternativen */
+/**
+ * Satzbau-Aufgabe: gelegte Reihenfolge gegen Lösung und Alternativen.
+ * Groß-/Kleinschreibung zählt nicht, weil Bausteine ihre Schreibung behalten
+ * ("My" bleibt groß, auch wenn es nicht am Satzanfang steht).
+ */
 export function checkOrder(given: readonly string[], solution: readonly string[], alternatives: readonly string[] = []): Verdict {
   const sentence = given.join(' ')
-  const ok = [solution.join(' '), ...alternatives].some((s) => canonical(s, true) === canonical(sentence, true))
+  const ok = [solution.join(' '), ...alternatives].some((s) => canonical(s) === canonical(sentence))
   return ok ? 'correct' : 'wrong'
 }

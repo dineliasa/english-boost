@@ -39,3 +39,19 @@ Steigerung von Adjektiven, Vergleich (than, as … as), Adverbien der Art und We
 ## 008 Kein CEFR-Niveau
 **Entscheidung:** Einstufung in „Stufe 1–5“ pro Bereich, bezogen auf Inhalte Klasse 5–8. Keine A1/A2-Angabe.
 **Grund:** Ohne validierten Test wäre ein GER-Niveau eine unbegründete Behauptung.
+
+## 009 Empfehlungen nur aus bereits behandeltem Stoff
+**Entscheidung:** Themen aus späteren Units (laut Profil) werden nicht empfohlen, sondern als „noch nicht im Unterricht“ markiert.
+**Grund:** Ein Kind soll nicht für Stoff „Schwäche“ hören, den es noch gar nicht hatte.
+
+## 010 Rückmeldung unten fest
+**Entscheidung:** Nach „Antwort prüfen“ stehen Rückmeldung, Erklärung und „Weiter“ gemeinsam in der unteren Leiste.
+**Grund:** Auf dem iPhone verschwand die Erklärung sonst unter dem Button.
+
+## 011 Lösungsmuster in der Bibliothek
+**Entscheidung:** Antworten dürfen Muster enthalten: `{TV|television}`, `{at |}home`. Sie werden beim Laden ausgeschrieben.
+**Grund:** Alle korrekten Varianten lassen sich vollständig und lesbar hinterlegen. Der Content-Test prüft jede Variante.
+
+## 012 Einstufungstest im Fokusmodus
+**Entscheidung:** Während des Tests keine Navigation, nur „Pause“.
+**Grund:** Weniger Ablenkung. Pause ist sicher, weil jede Antwort sofort gespeichert wird.

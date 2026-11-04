@@ -1,0 +1,1899 @@
+[
+  {
+    "id": "pl.voc.1a",
+    "type": "choice",
+    "competency": "vocabulary",
+    "topic": "vocab.school",
+    "difficulty": 1,
+    "instruction": "Was bedeutet das Wort?",
+    "prompt": "school bag",
+    "options": [
+      "Schultasche",
+      "Schulbus",
+      "Schulhof",
+      "Stundenplan"
+    ],
+    "correctIndex": 0,
+    "explanation": "school bag = Schultasche.",
+    "status": "confirmed"
+  },
+  {
+    "id": "pl.voc.1b",
+    "type": "choice",
+    "competency": "vocabulary",
+    "topic": "vocab.family-friends",
+    "difficulty": 1,
+    "instruction": "Wie heißt das auf Englisch?",
+    "prompt": "Freund",
+    "options": [
+      "friend",
+      "family",
+      "free",
+      "fruit"
+    ],
+    "correctIndex": 0,
+    "explanation": "Freund = friend.",
+    "status": "confirmed"
+  },
+  {
+    "id": "pl.voc.1c",
+    "type": "choice",
+    "competency": "vocabulary",
+    "topic": "vocab.everyday",
+    "difficulty": 1,
+    "instruction": "Was bedeutet das Wort?",
+    "prompt": "kitchen",
+    "options": [
+      "Küche",
+      "Kirche",
+      "Kissen",
+      "Kino"
+    ],
+    "correctIndex": 0,
+    "explanation": "kitchen = Küche. Achtung: Kirche heißt church.",
+    "status": "confirmed"
+  },
+  {
+    "id": "pl.voc.1d",
+    "type": "text",
+    "competency": "vocabulary",
+    "topic": "vocab.everyday",
+    "difficulty": 1,
+    "instruction": "Schreib das englische Wort.",
+    "prompt": "Hund",
+    "answers": [
+      "dog"
+    ],
+    "explanation": "Hund = dog.",
+    "status": "confirmed"
+  },
+  {
+    "id": "pl.voc.2a",
+    "type": "choice",
+    "competency": "vocabulary",
+    "topic": "vocab.school",
+    "difficulty": 2,
+    "instruction": "Was bedeutet das Wort?",
+    "prompt": "timetable",
+    "options": [
+      "Stundenplan",
+      "Tischtennis",
+      "Uhrzeit",
+      "Wandtafel"
+    ],
+    "correctIndex": 0,
+    "explanation": "timetable = Stundenplan.",
+    "status": "confirmed"
+  },
+  {
+    "id": "pl.voc.2b",
+    "type": "choice",
+    "competency": "vocabulary",
+    "topic": "vocab.school",
+    "difficulty": 2,
+    "instruction": "Wie heißt das auf Englisch?",
+    "prompt": "Hausaufgaben",
+    "options": [
+      "homework",
+      "housework",
+      "home",
+      "workbook"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hausaufgaben = homework. housework ist die Hausarbeit, also Putzen und Aufräumen.",
+    "status": "confirmed"
+  },
+  {
+    "id": "pl.voc.2c",
+    "type": "choice",
+    "competency": "vocabulary",
+    "topic": "vocab.free-time",
+    "difficulty": 2,
+    "instruction": "Was bedeutet das Wort?",
+    "prompt": "weekend",
+    "options": [
+      "Wochenende",
+      "Wochentag",
+      "Woche",
+      "Werktag"
+    ],
+    "correctIndex": 0,
+    "explanation": "weekend = Wochenende.",
+    "status": "confirmed"
+  },
+  {
+    "id": "pl.voc.2d",
+    "type": "text",
+    "competency": "vocabulary",
+    "topic": "vocab.free-time",
+    "difficulty": 2,
+    "instruction": "Schreib das englische Wort.",
+    "prompt": "Fahrrad",
+    "answers": [
+      "bike",
+      "bicycle"
+    ],
+    "explanation": "Fahrrad = bike oder bicycle.",
+    "status": "confirmed",
+    "bookForm": "bike"
+  },
+  {
+    "id": "pl.voc.3a",
+    "type": "choice",
+    "competency": "vocabulary",
+    "topic": "vocab.everyday",
+    "difficulty": 3,
+    "instruction": "Was bedeutet das Wort?",
+    "prompt": "to borrow",
+    "options": [
+      "sich etwas ausleihen",
+      "jemandem etwas schenken",
+      "etwas verkaufen",
+      "etwas verlieren"
+    ],
+    "correctIndex": 0,
+    "explanation": "to borrow = sich etwas (aus)leihen. Jemandem etwas leihen heißt to lend.",
+    "status": "confirmed"
+  },
+  {
+    "id": "pl.voc.3b",
+    "type": "choice",
+    "competency": "vocabulary",
+    "topic": "vocab.london-city",
+    "difficulty": 3,
+    "instruction": "Was ist in London mit „the Underground“ gemeint?",
+    "prompt": "the Underground",
+    "options": [
+      "die U-Bahn",
+      "eine Unterführung",
+      "ein Busbahnhof",
+      "eine Tiefgarage"
+    ],
+    "correctIndex": 0,
+    "explanation": "the Underground (auch: the Tube) ist die Londoner U-Bahn.",
+    "status": "confirmed"
+  },
+  {
+    "id": "pl.voc.3c",
+    "type": "choice",
+    "competency": "vocabulary",
+    "topic": "vocab.london-city",
+    "difficulty": 3,
+    "instruction": "Wie heißt das auf Englisch?",
+    "prompt": "Eintrittskarte",
+    "options": [
+      "ticket",
+      "entry",
+      "card",
+      "receipt"
+    ],
+    "correctIndex": 0,
+    "explanation": "Eintrittskarte = ticket. entry heißt Eintritt, receipt ist ein Kassenbon.",
+    "status": "confirmed"
+  },
+  {
+    "id": "pl.voc.3d",
+    "type": "text",
+    "competency": "vocabulary",
+    "topic": "vocab.sport-health",
+    "difficulty": 3,
+    "instruction": "Schreib das englische Wort.",
+    "prompt": "gewinnen (ein Spiel)",
+    "answers": [
+      "win",
+      "to win"
+    ],
+    "explanation": "gewinnen = to win (won, won).",
+    "status": "confirmed",
+    "bookForm": "win"
+  },
+  {
+    "id": "pl.voc.4a",
+    "type": "choice",
+    "competency": "vocabulary",
+    "topic": "vocab.everyday",
+    "difficulty": 4,
+    "instruction": "Was bedeutet das Wort?",
+    "prompt": "to be scared of something",
+    "options": [
+      "vor etwas Angst haben",
+      "etwas teilen",
+      "sich um etwas kümmern",
+      "sich auf etwas freuen"
+    ],
+    "correctIndex": 0,
+    "explanation": "to be scared of = Angst haben vor. Beispiel: I’m scared of spiders.",
+    "status": "confirmed"
+  },
+  {
+    "id": "pl.voc.4b",
+    "type": "choice",
+    "competency": "vocabulary",
+    "topic": "vocab.sport-health",
+    "difficulty": 4,
+    "instruction": "Was bedeutet das Wort?",
+    "prompt": "healthy",
+    "options": [
+      "gesund",
+      "glücklich",
+      "hilfsbereit",
+      "schwer"
+    ],
+    "correctIndex": 0,
+    "explanation": "healthy = gesund. Das Gegenteil ist unhealthy.",
+    "status": "confirmed"
+  },
+  {
+    "id": "pl.voc.4c",
+    "type": "choice",
+    "competency": "vocabulary",
+    "topic": "vocab.family-friends",
+    "difficulty": 4,
+    "instruction": "Welches Wort passt in die Lücke?",
+    "prompt": "My parents are out tonight, so I have to ___ my little sister.",
+    "options": [
+      "look after",
+      "look like",
+      "wait",
+      "listen"
+    ],
+    "correctIndex": 0,
+    "explanation": "to look after somebody = auf jemanden aufpassen.",
+    "status": "confirmed"
+  },
+  {
+    "id": "pl.voc.4d",
+    "type": "text",
+    "competency": "vocabulary",
+    "topic": "vocab.media-communication",
+    "difficulty": 4,
+    "instruction": "Schreib das englische Wort.",
+    "prompt": "Nachricht (zum Beispiel auf dem Handy)",
+    "answers": [
+      "message",
+      "text message",
+      "text"
+    ],
+    "explanation": "Nachricht = message. Eine SMS heißt auch text oder text message.",
+    "status": "confirmed",
+    "bookForm": "message"
+  },
+  {
+    "id": "pl.voc.5a",
+    "type": "choice",
+    "competency": "vocabulary",
+    "topic": "vocab.media-communication",
+    "difficulty": 5,
+    "instruction": "Was bedeutet das Wort?",
+    "prompt": "to stay in touch",
+    "options": [
+      "in Kontakt bleiben",
+      "zu Hause bleiben",
+      "etwas anfassen",
+      "sich verstecken"
+    ],
+    "correctIndex": 0,
+    "explanation": "to stay in touch = in Kontakt bleiben.",
+    "status": "confirmed"
+  },
+  {
+    "id": "pl.voc.5b",
+    "type": "choice",
+    "competency": "vocabulary",
+    "topic": "vocab.everyday",
+    "difficulty": 5,
+    "instruction": "Was bedeutet das Wort?",
+    "prompt": "to be allowed to do something",
+    "options": [
+      "etwas tun dürfen",
+      "etwas tun müssen",
+      "etwas gut können",
+      "etwas tun sollen"
+    ],
+    "correctIndex": 0,
+    "explanation": "to be allowed to = dürfen. Beispiel: I’m allowed to stay up late.",
+    "status": "confirmed"
+  },
+  {
+    "id": "pl.voc.5c",
+    "type": "choice",
+    "competency": "vocabulary",
+    "topic": "vocab.sport-health",
+    "difficulty": 5,
+    "instruction": "Wie heißt das auf Englisch?",
+    "prompt": "abgesagt (ein Spiel)",
+    "options": [
+      "cancelled",
+      "called",
+      "carried",
+      "collected"
+    ],
+    "correctIndex": 0,
+    "explanation": "abgesagt = cancelled. Im britischen Englisch mit zwei l.",
+    "status": "confirmed"
+  },
+  {
+    "id": "pl.voc.5d",
+    "type": "text",
+    "competency": "vocabulary",
+    "topic": "vocab.sport-health",
+    "difficulty": 5,
+    "instruction": "Schreib das englische Wort.",
+    "prompt": "Wettbewerb",
+    "answers": [
+      "competition",
+      "contest"
+    ],
+    "explanation": "Wettbewerb = competition oder contest.",
+    "status": "confirmed",
+    "bookForm": "competition"
+  },
+  {
+    "id": "pl.gr.1a",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.to-be",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form von „be“ ein.",
+    "prompt": "My sister ___ eleven.",
+    "answers": [
+      "is"
+    ],
+    "explanation": "Bei he/she/it heißt es „is“: My sister is eleven.",
+    "status": "confirmed",
+    "errorTag": "to-be.form"
+  },
+  {
+    "id": "pl.gr.1b",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.have-got",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Lösung.",
+    "prompt": "They ___ got a big garden.",
+    "options": [
+      "have",
+      "has",
+      "is",
+      "are"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bei I/you/we/they: have got. Nur bei he/she/it: has got.",
+    "status": "confirmed",
+    "errorTag": "have-got.form"
+  },
+  {
+    "id": "pl.gr.1c",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.pronouns",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Lösung.",
+    "prompt": "This is Tom. ___ is my friend.",
+    "options": [
+      "He",
+      "Him",
+      "His",
+      "She"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tom ist ein Junge und steht als Subjekt am Satzanfang: He.",
+    "status": "confirmed",
+    "errorTag": "pronouns.subject"
+  },
+  {
+    "id": "pl.gr.1d",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.articles-plural",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Lösung.",
+    "prompt": "I’ve got ___ apple.",
+    "options": [
+      "an",
+      "a",
+      "many"
+    ],
+    "correctIndex": 0,
+    "explanation": "Vor einem Vokal-Laut steht „an“: an apple.",
+    "status": "confirmed",
+    "errorTag": "articles.a-an"
+  },
+  {
+    "id": "pl.gr.2a",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.simple-present",
+    "difficulty": 2,
+    "instruction": "Setze das Verb im simple present ein: play",
+    "prompt": "My brother ___ football every Saturday.",
+    "answers": [
+      "plays"
+    ],
+    "explanation": "he/she/it, das „s“ muss mit: My brother plays.",
+    "status": "confirmed",
+    "errorTag": "simple-present.s"
+  },
+  {
+    "id": "pl.gr.2b",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.questions",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Lösung.",
+    "prompt": "___ she like pizza?",
+    "options": [
+      "Does",
+      "Do",
+      "Is",
+      "Has"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fragen im simple present bei he/she/it mit „does“: Does she like pizza?",
+    "status": "confirmed",
+    "errorTag": "simple-present.question"
+  },
+  {
+    "id": "pl.gr.2c",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-progressive",
+    "difficulty": 2,
+    "instruction": "Setze das Verb im present progressive ein: read",
+    "prompt": "Look! Dad ___ a book.",
+    "answers": [
+      "is reading",
+      "'s reading"
+    ],
+    "explanation": "Etwas passiert gerade (Look!): am/is/are + -ing. Dad is reading.",
+    "status": "confirmed",
+    "errorTag": "present-progressive.form"
+  },
+  {
+    "id": "pl.gr.2d",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.negations",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Lösung.",
+    "prompt": "Emma ___ like spiders.",
+    "options": [
+      "doesn’t",
+      "don’t",
+      "isn’t",
+      "not"
+    ],
+    "correctIndex": 0,
+    "explanation": "Verneinung im simple present bei he/she/it: doesn’t + Grundform.",
+    "status": "confirmed",
+    "errorTag": "simple-present.negation"
+  },
+  {
+    "id": "pl.gr.3a",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.simple-past",
+    "difficulty": 3,
+    "instruction": "Setze das Verb im simple past ein: visit",
+    "prompt": "Last summer we ___ my grandma in Wales.",
+    "answers": [
+      "visited"
+    ],
+    "explanation": "Regelmäßiges Verb: Grundform + -ed. visit → visited.",
+    "status": "confirmed",
+    "errorTag": "simple-past.regular"
+  },
+  {
+    "id": "pl.gr.3b",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.simple-past",
+    "difficulty": 3,
+    "instruction": "Setze das Verb im simple past ein: go",
+    "prompt": "Yesterday I ___ to the cinema.",
+    "answers": [
+      "went"
+    ],
+    "explanation": "go ist unregelmäßig: go, went, gone.",
+    "status": "confirmed",
+    "errorTag": "simple-past.irregular"
+  },
+  {
+    "id": "pl.gr.3c",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.simple-past-questions",
+    "difficulty": 3,
+    "instruction": "Wähle die richtige Lösung.",
+    "prompt": "___ you see the film yesterday?",
+    "options": [
+      "Did",
+      "Do",
+      "Were",
+      "Was"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fragen im simple past mit „did“. Danach kommt die Grundform: Did you see …?",
+    "status": "confirmed",
+    "errorTag": "simple-past.did-question"
+  },
+  {
+    "id": "pl.gr.3d",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.simple-past-questions",
+    "difficulty": 3,
+    "instruction": "Wähle die richtige Lösung.",
+    "prompt": "Did he ___ the bus to school?",
+    "options": [
+      "take",
+      "took",
+      "takes",
+      "taking"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nach „did“ steht immer die Grundform, weil did schon die Vergangenheit zeigt.",
+    "status": "confirmed",
+    "errorTag": "simple-past.did-infinitive"
+  },
+  {
+    "id": "pl.gr.3e",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.simple-past",
+    "difficulty": 3,
+    "instruction": "Setze „was“ oder „were“ ein.",
+    "prompt": "We ___ at home last night.",
+    "answers": [
+      "were"
+    ],
+    "explanation": "Bei we/you/they: were. Bei I/he/she/it: was.",
+    "status": "confirmed",
+    "errorTag": "simple-past.was-were"
+  },
+  {
+    "id": "pl.gr.4a",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.past-progressive",
+    "difficulty": 4,
+    "instruction": "Setze das Verb im past progressive ein: watch",
+    "prompt": "At 8 o’clock yesterday I ___ TV.",
+    "answers": [
+      "was watching"
+    ],
+    "explanation": "Zu einem Zeitpunkt in der Vergangenheit lief eine Handlung gerade: was/were + -ing.",
+    "status": "confirmed",
+    "errorTag": "past-progressive.form"
+  },
+  {
+    "id": "pl.gr.4b",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.past-progressive",
+    "difficulty": 4,
+    "instruction": "Wähle die richtige Lösung.",
+    "prompt": "When the phone rang, we ___ dinner.",
+    "options": [
+      "were having",
+      "was having",
+      "are having",
+      "have"
+    ],
+    "correctIndex": 0,
+    "explanation": "Die Handlung lief gerade (past progressive), als etwas Neues passierte (simple past). Bei we: were having.",
+    "status": "confirmed",
+    "errorTag": "past-progressive.when"
+  },
+  {
+    "id": "pl.gr.4c",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.comparison",
+    "difficulty": 4,
+    "instruction": "Wähle die richtige Lösung.",
+    "prompt": "London is ___ than Bremen.",
+    "options": [
+      "bigger",
+      "more big",
+      "biggest",
+      "big"
+    ],
+    "correctIndex": 0,
+    "explanation": "Einsilbige Adjektive: -er. Bei big wird das g verdoppelt: bigger.",
+    "status": "confirmed",
+    "errorTag": "comparison.er"
+  },
+  {
+    "id": "pl.gr.4d",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.adverbs",
+    "difficulty": 4,
+    "instruction": "Bilde das Adverb aus: careful",
+    "prompt": "Please drive ___.",
+    "answers": [
+      "carefully"
+    ],
+    "explanation": "Adjektiv auf -ful: das l bleibt und -ly kommt dazu: carefully.",
+    "status": "confirmed",
+    "errorTag": "adverbs.ly"
+  },
+  {
+    "id": "pl.gr.4e",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.going-to",
+    "difficulty": 4,
+    "instruction": "Wähle die richtige Lösung.",
+    "prompt": "Look at those clouds! It ___ rain.",
+    "options": [
+      "is going to",
+      "goes to",
+      "going",
+      "is go"
+    ],
+    "correctIndex": 0,
+    "explanation": "Man sieht schon, dass etwas passieren wird: going to. It is going to rain.",
+    "status": "provisional",
+    "errorTag": "going-to.form"
+  },
+  {
+    "id": "pl.gr.4f",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.relative-clauses",
+    "difficulty": 4,
+    "instruction": "Wähle die richtige Lösung.",
+    "prompt": "That’s the girl ___ won the race.",
+    "options": [
+      "who",
+      "which",
+      "what",
+      "whose"
+    ],
+    "correctIndex": 0,
+    "explanation": "Für Personen steht im Relativsatz „who“ (oder „that“).",
+    "status": "provisional",
+    "errorTag": "relative.who-which"
+  },
+  {
+    "id": "pl.gr.5a",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect",
+    "difficulty": 5,
+    "instruction": "Setze die richtige Form von „eat“ ein.",
+    "prompt": "I have never ___ sushi.",
+    "answers": [
+      "eaten"
+    ],
+    "explanation": "present perfect: have/has + 3. Form. eat, ate, eaten.",
+    "status": "provisional",
+    "errorTag": "present-perfect.participle"
+  },
+  {
+    "id": "pl.gr.5b",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect",
+    "difficulty": 5,
+    "instruction": "Wähle die richtige Lösung.",
+    "prompt": "___ you ever been to London?",
+    "options": [
+      "Have",
+      "Has",
+      "Did",
+      "Are"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mit ever fragt man nach Erfahrungen bis jetzt: present perfect. Bei you: Have.",
+    "status": "provisional",
+    "errorTag": "present-perfect.question"
+  },
+  {
+    "id": "pl.gr.5c",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.conditional-1",
+    "difficulty": 5,
+    "instruction": "Wähle die richtige Lösung.",
+    "prompt": "If it rains tomorrow, we ___ at home.",
+    "options": [
+      "will stay",
+      "stayed",
+      "are stay",
+      "staying"
+    ],
+    "correctIndex": 0,
+    "explanation": "if-Satz Typ 1: if + simple present, dann will + Grundform.",
+    "status": "provisional",
+    "errorTag": "conditional-1.will"
+  },
+  {
+    "id": "pl.gr.5d",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.some-any",
+    "difficulty": 5,
+    "instruction": "Wähle die richtige Lösung.",
+    "prompt": "There isn’t ___ in the fridge.",
+    "options": [
+      "anything",
+      "something",
+      "nothing"
+    ],
+    "correctIndex": 0,
+    "explanation": "In verneinten Sätzen steht any…: There isn’t anything. „isn’t nothing“ wäre eine doppelte Verneinung.",
+    "status": "provisional",
+    "errorTag": "some-any.negative"
+  },
+  {
+    "id": "pl.gr.5e",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.modals",
+    "difficulty": 5,
+    "instruction": "Wähle die richtige Lösung.",
+    "prompt": "You ___ wear a helmet. It’s the rule.",
+    "options": [
+      "must",
+      "mustn’t",
+      "needn’t"
+    ],
+    "correctIndex": 0,
+    "explanation": "must = müssen. mustn’t heißt „nicht dürfen“, needn’t heißt „nicht müssen“.",
+    "status": "provisional",
+    "errorTag": "modals.must"
+  },
+  {
+    "id": "pl.sb.1a",
+    "type": "order",
+    "competency": "sentence",
+    "topic": "sentence.statements",
+    "difficulty": 1,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Ich habe eine Katze.",
+    "tokens": [
+      "I",
+      "have",
+      "got",
+      "a",
+      "cat"
+    ],
+    "alternatives": [],
+    "explanation": "Englische Aussagesätze: Subjekt, Verb, Objekt.",
+    "status": "confirmed"
+  },
+  {
+    "id": "pl.sb.1b",
+    "type": "order",
+    "competency": "sentence",
+    "topic": "sentence.statements",
+    "difficulty": 1,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Ich heiße Ben.",
+    "tokens": [
+      "My",
+      "name",
+      "is",
+      "Ben"
+    ],
+    "alternatives": [
+      "Ben is my name"
+    ],
+    "explanation": "My name is Ben: Subjekt (my name), Verb (is), Rest.",
+    "status": "confirmed"
+  },
+  {
+    "id": "pl.sb.1c",
+    "type": "order",
+    "competency": "sentence",
+    "topic": "sentence.time-place",
+    "difficulty": 1,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Sie ist im Garten.",
+    "tokens": [
+      "She",
+      "is",
+      "in",
+      "the",
+      "garden"
+    ],
+    "alternatives": [],
+    "explanation": "Subjekt, Verb, Ortsangabe.",
+    "status": "confirmed"
+  },
+  {
+    "id": "pl.sb.1d",
+    "type": "order",
+    "competency": "sentence",
+    "topic": "sentence.questions",
+    "difficulty": 1,
+    "instruction": "Bilde eine Frage aus den Wörtern.",
+    "prompt": "Magst du Musik?",
+    "tokens": [
+      "Do",
+      "you",
+      "like",
+      "music"
+    ],
+    "alternatives": [],
+    "explanation": "Fragen mit do: Do + Subjekt + Verb.",
+    "status": "confirmed"
+  },
+  {
+    "id": "pl.sb.2a",
+    "type": "order",
+    "competency": "sentence",
+    "topic": "sentence.time-place",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Er spielt montags Tennis.",
+    "tokens": [
+      "He",
+      "plays",
+      "tennis",
+      "on",
+      "Mondays"
+    ],
+    "alternatives": [
+      "On Mondays he plays tennis"
+    ],
+    "explanation": "Zeitangaben stehen am Satzende oder am Anfang, nie zwischen Verb und Objekt.",
+    "status": "confirmed"
+  },
+  {
+    "id": "pl.sb.2b",
+    "type": "order",
+    "competency": "sentence",
+    "topic": "sentence.questions",
+    "difficulty": 2,
+    "instruction": "Bilde eine Frage aus den Wörtern.",
+    "prompt": "Wo wohnst du?",
+    "tokens": [
+      "Where",
+      "do",
+      "you",
+      "live"
+    ],
+    "alternatives": [],
+    "explanation": "Fragewort + do + Subjekt + Verb.",
+    "status": "confirmed"
+  },
+  {
+    "id": "pl.sb.2c",
+    "type": "order",
+    "competency": "sentence",
+    "topic": "sentence.statements",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Sie mag keinen Käse.",
+    "tokens": [
+      "She",
+      "doesn’t",
+      "like",
+      "cheese"
+    ],
+    "alternatives": [],
+    "explanation": "Verneinung: Subjekt + doesn’t + Verb.",
+    "status": "confirmed"
+  },
+  {
+    "id": "pl.sb.2d",
+    "type": "order",
+    "competency": "sentence",
+    "topic": "sentence.time-place",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Sie schauen jetzt einen Film.",
+    "tokens": [
+      "They",
+      "are",
+      "watching",
+      "a",
+      "film",
+      "now"
+    ],
+    "alternatives": [
+      "Now they are watching a film",
+      "They are now watching a film"
+    ],
+    "explanation": "Zeitangabe am Satzende oder am Anfang.",
+    "status": "confirmed"
+  },
+  {
+    "id": "pl.sb.3a",
+    "type": "order",
+    "competency": "sentence",
+    "topic": "sentence.time-place",
+    "difficulty": 3,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Gestern sind wir an den Strand gegangen.",
+    "tokens": [
+      "We",
+      "went",
+      "to",
+      "the",
+      "beach",
+      "yesterday"
+    ],
+    "alternatives": [
+      "Yesterday we went to the beach"
+    ],
+    "explanation": "Im Englischen: Subjekt, Verb, Ort, Zeit. Die Zeit darf auch ganz vorne stehen.",
+    "status": "confirmed"
+  },
+  {
+    "id": "pl.sb.3b",
+    "type": "order",
+    "competency": "sentence",
+    "topic": "sentence.questions",
+    "difficulty": 3,
+    "instruction": "Bilde eine Frage aus den Wörtern.",
+    "prompt": "Hat dir die Party gefallen?",
+    "tokens": [
+      "Did",
+      "you",
+      "enjoy",
+      "the",
+      "party"
+    ],
+    "alternatives": [],
+    "explanation": "Fragen im simple past: Did + Subjekt + Grundform.",
+    "status": "confirmed"
+  },
+  {
+    "id": "pl.sb.3c",
+    "type": "order",
+    "competency": "sentence",
+    "topic": "sentence.time-place",
+    "difficulty": 3,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Ich habe ihn in der Schule nicht gesehen.",
+    "tokens": [
+      "I",
+      "didn’t",
+      "see",
+      "him",
+      "at",
+      "school"
+    ],
+    "alternatives": [
+      "At school I didn’t see him"
+    ],
+    "explanation": "Verneinung im simple past: didn’t + Grundform.",
+    "status": "confirmed"
+  },
+  {
+    "id": "pl.sb.3d",
+    "type": "order",
+    "competency": "sentence",
+    "topic": "sentence.questions",
+    "difficulty": 3,
+    "instruction": "Bilde eine Frage aus den Wörtern.",
+    "prompt": "Was hast du in der Stadt gekauft?",
+    "tokens": [
+      "What",
+      "did",
+      "you",
+      "buy",
+      "in",
+      "town"
+    ],
+    "alternatives": [],
+    "explanation": "Fragewort + did + Subjekt + Grundform.",
+    "status": "confirmed"
+  },
+  {
+    "id": "pl.sb.4a",
+    "type": "order",
+    "competency": "sentence",
+    "topic": "sentence.complex",
+    "difficulty": 4,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Ich habe gerade gelesen, als das Telefon klingelte.",
+    "tokens": [
+      "I",
+      "was",
+      "reading",
+      "when",
+      "the",
+      "phone",
+      "rang"
+    ],
+    "alternatives": [
+      "When the phone rang I was reading"
+    ],
+    "explanation": "Laufende Handlung (past progressive) + when + neues Ereignis (simple past).",
+    "status": "confirmed"
+  },
+  {
+    "id": "pl.sb.4b",
+    "type": "order",
+    "competency": "sentence",
+    "topic": "sentence.complex",
+    "difficulty": 4,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Das ist das Buch, das ich gekauft habe.",
+    "tokens": [
+      "This",
+      "is",
+      "the",
+      "book",
+      "that",
+      "I",
+      "bought"
+    ],
+    "alternatives": [],
+    "explanation": "Relativsatz direkt nach dem Nomen: the book that I bought.",
+    "status": "provisional"
+  },
+  {
+    "id": "pl.sb.4c",
+    "type": "order",
+    "competency": "sentence",
+    "topic": "sentence.complex",
+    "difficulty": 4,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Lisa läuft schneller als ihr Bruder.",
+    "tokens": [
+      "Lisa",
+      "runs",
+      "faster",
+      "than",
+      "her",
+      "brother"
+    ],
+    "alternatives": [],
+    "explanation": "Vergleich: Steigerungsform + than.",
+    "status": "confirmed"
+  },
+  {
+    "id": "pl.sb.4d",
+    "type": "order",
+    "competency": "sentence",
+    "topic": "sentence.time-place",
+    "difficulty": 4,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Wir werden nächste Woche London besuchen.",
+    "tokens": [
+      "We",
+      "are",
+      "going",
+      "to",
+      "visit",
+      "London",
+      "next",
+      "week"
+    ],
+    "alternatives": [
+      "Next week we are going to visit London"
+    ],
+    "explanation": "going to + Grundform, Zeit am Ende oder am Anfang.",
+    "status": "provisional"
+  },
+  {
+    "id": "pl.sb.5a",
+    "type": "order",
+    "competency": "sentence",
+    "topic": "sentence.questions",
+    "difficulty": 5,
+    "instruction": "Bilde eine Frage aus den Wörtern.",
+    "prompt": "Warst du schon einmal in Schottland?",
+    "tokens": [
+      "Have",
+      "you",
+      "ever",
+      "been",
+      "to",
+      "Scotland"
+    ],
+    "alternatives": [],
+    "explanation": "Frage im present perfect: Have + Subjekt + ever + 3. Form.",
+    "status": "provisional"
+  },
+  {
+    "id": "pl.sb.5b",
+    "type": "order",
+    "competency": "sentence",
+    "topic": "sentence.complex",
+    "difficulty": 5,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Wenn es regnet, bleiben wir zu Hause.",
+    "tokens": [
+      "If",
+      "it",
+      "rains",
+      "we",
+      "will",
+      "stay",
+      "at",
+      "home"
+    ],
+    "alternatives": [
+      "We will stay at home if it rains"
+    ],
+    "explanation": "if-Satz vorne oder hinten. Steht er vorne, kommt meist ein Komma.",
+    "status": "provisional"
+  },
+  {
+    "id": "pl.sb.5c",
+    "type": "order",
+    "competency": "sentence",
+    "topic": "sentence.complex",
+    "difficulty": 5,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Der Mann, der nebenan wohnt, ist Lehrer.",
+    "tokens": [
+      "The",
+      "man",
+      "who",
+      "lives",
+      "next",
+      "door",
+      "is",
+      "a",
+      "teacher"
+    ],
+    "alternatives": [],
+    "explanation": "Der Relativsatz steht direkt hinter „the man“.",
+    "status": "provisional"
+  },
+  {
+    "id": "pl.sb.5d",
+    "type": "order",
+    "competency": "sentence",
+    "topic": "sentence.statements",
+    "difficulty": 5,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Sie spricht sehr gut Englisch.",
+    "tokens": [
+      "She",
+      "speaks",
+      "English",
+      "very",
+      "well"
+    ],
+    "alternatives": [],
+    "explanation": "Das Adverb (very well) steht hinter dem Objekt, nicht dazwischen.",
+    "status": "confirmed"
+  },
+  {
+    "id": "pl.sb.5e",
+    "type": "order",
+    "competency": "sentence",
+    "topic": "sentence.time-place",
+    "difficulty": 5,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Im Unterricht darfst du dein Handy nicht benutzen.",
+    "tokens": [
+      "You",
+      "mustn’t",
+      "use",
+      "your",
+      "phone",
+      "in",
+      "class"
+    ],
+    "alternatives": [
+      "In class you mustn’t use your phone"
+    ],
+    "explanation": "mustn’t = nicht dürfen. Ort am Ende oder am Anfang.",
+    "status": "provisional"
+  },
+  {
+    "id": "pl.re.1a",
+    "type": "choice",
+    "competency": "reading",
+    "topic": "reading.detail",
+    "difficulty": 1,
+    "instruction": "Lies den Text und beantworte die Frage.",
+    "prompt": "How old is Mia?",
+    "options": [
+      "eleven",
+      "ten",
+      "twelve",
+      "thirteen"
+    ],
+    "correctIndex": 0,
+    "explanation": "Im Text steht: „I’m eleven years old.“",
+    "status": "confirmed",
+    "context": "Hi, I’m Mia. I’m eleven years old and I live in Bristol with my mum, my dad and my little brother Sam. We have got a dog. His name is Max. I like music and swimming."
+  },
+  {
+    "id": "pl.re.1b",
+    "type": "choice",
+    "competency": "reading",
+    "topic": "reading.detail",
+    "difficulty": 1,
+    "instruction": "Lies den Text und beantworte die Frage.",
+    "prompt": "Where does Mia live?",
+    "options": [
+      "in Bristol",
+      "in London",
+      "in Bremen",
+      "in Wales"
+    ],
+    "correctIndex": 0,
+    "explanation": "„I live in Bristol“.",
+    "status": "confirmed",
+    "context": "Hi, I’m Mia. I’m eleven years old and I live in Bristol with my mum, my dad and my little brother Sam. We have got a dog. His name is Max. I like music and swimming."
+  },
+  {
+    "id": "pl.re.1c",
+    "type": "choice",
+    "competency": "reading",
+    "topic": "reading.detail",
+    "difficulty": 1,
+    "instruction": "Lies den Text und beantworte die Frage.",
+    "prompt": "Who is Max?",
+    "options": [
+      "the dog",
+      "her brother",
+      "her dad",
+      "her friend"
+    ],
+    "correctIndex": 0,
+    "explanation": "„We have got a dog. His name is Max.“ Ihr Bruder heißt Sam.",
+    "status": "confirmed",
+    "context": "Hi, I’m Mia. I’m eleven years old and I live in Bristol with my mum, my dad and my little brother Sam. We have got a dog. His name is Max. I like music and swimming."
+  },
+  {
+    "id": "pl.re.1d",
+    "type": "choice",
+    "competency": "reading",
+    "topic": "reading.detail",
+    "difficulty": 1,
+    "instruction": "Lies den Text und beantworte die Frage.",
+    "prompt": "What does Mia like?",
+    "options": [
+      "music and swimming",
+      "football and music",
+      "swimming and reading",
+      "dancing and art"
+    ],
+    "correctIndex": 0,
+    "explanation": "Der letzte Satz: „I like music and swimming.“",
+    "status": "confirmed",
+    "context": "Hi, I’m Mia. I’m eleven years old and I live in Bristol with my mum, my dad and my little brother Sam. We have got a dog. His name is Max. I like music and swimming."
+  },
+  {
+    "id": "pl.re.2a",
+    "type": "choice",
+    "competency": "reading",
+    "topic": "reading.detail",
+    "difficulty": 2,
+    "instruction": "Lies den Text und beantworte die Frage.",
+    "prompt": "When does Leon get up?",
+    "options": [
+      "at seven o’clock",
+      "at eight o’clock",
+      "at six o’clock",
+      "at half past seven"
+    ],
+    "correctIndex": 0,
+    "explanation": "„Every morning Leon gets up at seven o’clock.“",
+    "status": "confirmed",
+    "context": "Every morning Leon gets up at seven o’clock. He has breakfast with his sister and then he takes the bus to school. His favourite subject is art, but he doesn’t like maths. After school he often plays basketball with his friends in the park."
+  },
+  {
+    "id": "pl.re.2b",
+    "type": "choice",
+    "competency": "reading",
+    "topic": "reading.detail",
+    "difficulty": 2,
+    "instruction": "Lies den Text und beantworte die Frage.",
+    "prompt": "How does Leon get to school?",
+    "options": [
+      "by bus",
+      "by bike",
+      "on foot",
+      "by car"
+    ],
+    "correctIndex": 0,
+    "explanation": "„he takes the bus to school“.",
+    "status": "confirmed",
+    "context": "Every morning Leon gets up at seven o’clock. He has breakfast with his sister and then he takes the bus to school. His favourite subject is art, but he doesn’t like maths. After school he often plays basketball with his friends in the park."
+  },
+  {
+    "id": "pl.re.2c",
+    "type": "choice",
+    "competency": "reading",
+    "topic": "reading.detail",
+    "difficulty": 2,
+    "instruction": "Lies den Text. Welcher Satz stimmt?",
+    "prompt": "Which sentence is true?",
+    "options": [
+      "Leon doesn’t like maths.",
+      "Leon’s favourite subject is maths.",
+      "Leon plays basketball at school.",
+      "Leon has breakfast alone."
+    ],
+    "correctIndex": 0,
+    "explanation": "„he doesn’t like maths“. Sein Lieblingsfach ist art, Basketball spielt er im Park.",
+    "status": "confirmed",
+    "context": "Every morning Leon gets up at seven o’clock. He has breakfast with his sister and then he takes the bus to school. His favourite subject is art, but he doesn’t like maths. After school he often plays basketball with his friends in the park."
+  },
+  {
+    "id": "pl.re.2d",
+    "type": "choice",
+    "competency": "reading",
+    "topic": "reading.gist",
+    "difficulty": 2,
+    "instruction": "Lies den Text und beantworte die Frage.",
+    "prompt": "What does Leon often do after school?",
+    "options": [
+      "He plays basketball in the park.",
+      "He does his homework.",
+      "He watches TV.",
+      "He visits his grandma."
+    ],
+    "correctIndex": 0,
+    "explanation": "„After school he often plays basketball … in the park.“",
+    "status": "confirmed",
+    "context": "Every morning Leon gets up at seven o’clock. He has breakfast with his sister and then he takes the bus to school. His favourite subject is art, but he doesn’t like maths. After school he often plays basketball with his friends in the park."
+  },
+  {
+    "id": "pl.re.3a",
+    "type": "choice",
+    "competency": "reading",
+    "topic": "reading.gist",
+    "difficulty": 3,
+    "instruction": "Lies den Text und beantworte die Frage.",
+    "prompt": "Why did Ella go to the flea market?",
+    "options": [
+      "She wanted a present for her best friend.",
+      "She wanted to sell old books.",
+      "Jack needed a new T-shirt.",
+      "She wanted to eat hot dogs."
+    ],
+    "correctIndex": 0,
+    "explanation": "„Ella wanted to buy a present for her best friend’s birthday.“",
+    "status": "confirmed",
+    "context": "Last Saturday Ella and her cousin Jack went to a big flea market in their town. Ella wanted to buy a present for her best friend’s birthday. She looked at old books, jewellery and T-shirts. In the end she found a small green bag. It only cost three pounds! Jack didn’t buy anything, but he ate two hot dogs."
+  },
+  {
+    "id": "pl.re.3b",
+    "type": "choice",
+    "competency": "reading",
+    "topic": "reading.detail",
+    "difficulty": 3,
+    "instruction": "Lies den Text und beantworte die Frage.",
+    "prompt": "What did Ella buy?",
+    "options": [
+      "a green bag",
+      "an old book",
+      "a T-shirt",
+      "some jewellery"
+    ],
+    "correctIndex": 0,
+    "explanation": "„In the end she found a small green bag.“",
+    "status": "confirmed",
+    "context": "Last Saturday Ella and her cousin Jack went to a big flea market in their town. Ella wanted to buy a present for her best friend’s birthday. She looked at old books, jewellery and T-shirts. In the end she found a small green bag. It only cost three pounds! Jack didn’t buy anything, but he ate two hot dogs."
+  },
+  {
+    "id": "pl.re.3c",
+    "type": "choice",
+    "competency": "reading",
+    "topic": "reading.detail",
+    "difficulty": 3,
+    "instruction": "Lies den Text und beantworte die Frage.",
+    "prompt": "How much did the bag cost?",
+    "options": [
+      "three pounds",
+      "thirteen pounds",
+      "thirty pounds",
+      "two pounds"
+    ],
+    "correctIndex": 0,
+    "explanation": "„It only cost three pounds!“",
+    "status": "confirmed",
+    "context": "Last Saturday Ella and her cousin Jack went to a big flea market in their town. Ella wanted to buy a present for her best friend’s birthday. She looked at old books, jewellery and T-shirts. In the end she found a small green bag. It only cost three pounds! Jack didn’t buy anything, but he ate two hot dogs."
+  },
+  {
+    "id": "pl.re.3d",
+    "type": "choice",
+    "competency": "reading",
+    "topic": "reading.detail",
+    "difficulty": 3,
+    "instruction": "Lies den Text. Welcher Satz stimmt?",
+    "prompt": "Which sentence is true?",
+    "options": [
+      "Jack didn’t buy anything.",
+      "Jack bought a present.",
+      "Ella ate two hot dogs.",
+      "They went to the market on Sunday."
+    ],
+    "correctIndex": 0,
+    "explanation": "„Jack didn’t buy anything, but he ate two hot dogs.“",
+    "status": "confirmed",
+    "context": "Last Saturday Ella and her cousin Jack went to a big flea market in their town. Ella wanted to buy a present for her best friend’s birthday. She looked at old books, jewellery and T-shirts. In the end she found a small green bag. It only cost three pounds! Jack didn’t buy anything, but he ate two hot dogs."
+  },
+  {
+    "id": "pl.re.4a",
+    "type": "choice",
+    "competency": "reading",
+    "topic": "reading.detail",
+    "difficulty": 4,
+    "instruction": "Lies den Text und beantworte die Frage.",
+    "prompt": "What were Amir and his dad doing when they saw the boat?",
+    "options": [
+      "They were walking along the river.",
+      "They were sitting in a café.",
+      "They were fishing.",
+      "They were swimming."
+    ],
+    "correctIndex": 0,
+    "explanation": "„Amir and his dad were walking along the river when they saw a small boat.“",
+    "status": "confirmed",
+    "context": "It was a rainy afternoon in London. Amir and his dad were walking along the river when they saw a small boat. A girl in the boat was waving her arms. “My phone fell into the water and I can’t call my mum!” she shouted. Amir’s dad lent her his phone, and she called her mum. Twenty minutes later her mum arrived and thanked them. “You were really helpful,” she said."
+  },
+  {
+    "id": "pl.re.4b",
+    "type": "choice",
+    "competency": "reading",
+    "topic": "reading.detail",
+    "difficulty": 4,
+    "instruction": "Lies den Text und beantworte die Frage.",
+    "prompt": "What was the girl’s problem?",
+    "options": [
+      "Her phone fell into the water.",
+      "Her boat had a hole.",
+      "She was hungry.",
+      "She was cold."
+    ],
+    "correctIndex": 0,
+    "explanation": "„My phone fell into the water and I can’t call my mum!“",
+    "status": "confirmed",
+    "context": "It was a rainy afternoon in London. Amir and his dad were walking along the river when they saw a small boat. A girl in the boat was waving her arms. “My phone fell into the water and I can’t call my mum!” she shouted. Amir’s dad lent her his phone, and she called her mum. Twenty minutes later her mum arrived and thanked them. “You were really helpful,” she said."
+  },
+  {
+    "id": "pl.re.4c",
+    "type": "choice",
+    "competency": "reading",
+    "topic": "reading.inference",
+    "difficulty": 4,
+    "instruction": "Lies den Text und beantworte die Frage.",
+    "prompt": "How did the girl’s mum feel at the end?",
+    "options": [
+      "thankful",
+      "angry",
+      "bored",
+      "scared"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sie bedankte sich („thanked them“) und sagte „You were really helpful“. Sie war also dankbar.",
+    "status": "confirmed",
+    "context": "It was a rainy afternoon in London. Amir and his dad were walking along the river when they saw a small boat. A girl in the boat was waving her arms. “My phone fell into the water and I can’t call my mum!” she shouted. Amir’s dad lent her his phone, and she called her mum. Twenty minutes later her mum arrived and thanked them. “You were really helpful,” she said."
+  },
+  {
+    "id": "pl.re.4d",
+    "type": "choice",
+    "competency": "reading",
+    "topic": "reading.words",
+    "difficulty": 4,
+    "instruction": "Lies den Text. Was bedeutet „lent“ hier?",
+    "prompt": "Amir’s dad lent her his phone.",
+    "options": [
+      "lieh ihr (sein Handy)",
+      "verkaufte ihr",
+      "warf ihr zu",
+      "suchte für sie"
+    ],
+    "correctIndex": 0,
+    "explanation": "lend, lent, lent = (ver)leihen. Er lieh ihr sein Handy.",
+    "status": "confirmed",
+    "context": "It was a rainy afternoon in London. Amir and his dad were walking along the river when they saw a small boat. A girl in the boat was waving her arms. “My phone fell into the water and I can’t call my mum!” she shouted. Amir’s dad lent her his phone, and she called her mum. Twenty minutes later her mum arrived and thanked them. “You were really helpful,” she said."
+  },
+  {
+    "id": "pl.re.5a",
+    "type": "choice",
+    "competency": "reading",
+    "topic": "reading.detail",
+    "difficulty": 5,
+    "instruction": "Lies den Text und beantworte die Frage.",
+    "prompt": "How long has Hannah been in the club?",
+    "options": [
+      "since last year",
+      "for two years",
+      "since this term",
+      "for one week"
+    ],
+    "correctIndex": 0,
+    "explanation": "„Since last year, Hannah has been in the school’s environment club.“",
+    "status": "provisional",
+    "context": "Since last year, Hannah has been in the school’s environment club. The club has already planted thirty trees and has organised two clean-up days at the beach. “If more students join us, we will start a recycling project next term,” says Hannah. Some students think the club is boring, but Hannah disagrees: “We have fun, and we can really change something.”"
+  },
+  {
+    "id": "pl.re.5b",
+    "type": "choice",
+    "competency": "reading",
+    "topic": "reading.detail",
+    "difficulty": 5,
+    "instruction": "Lies den Text und beantworte die Frage.",
+    "prompt": "What has the club already done?",
+    "options": [
+      "It has planted trees and organised clean-up days.",
+      "It has started a recycling project.",
+      "It has built a school garden.",
+      "It has visited a zoo."
+    ],
+    "correctIndex": 0,
+    "explanation": "„The club has already planted thirty trees and has organised two clean-up days“. Das Recycling-Projekt ist erst geplant.",
+    "status": "provisional",
+    "context": "Since last year, Hannah has been in the school’s environment club. The club has already planted thirty trees and has organised two clean-up days at the beach. “If more students join us, we will start a recycling project next term,” says Hannah. Some students think the club is boring, but Hannah disagrees: “We have fun, and we can really change something.”"
+  },
+  {
+    "id": "pl.re.5c",
+    "type": "choice",
+    "competency": "reading",
+    "topic": "reading.inference",
+    "difficulty": 5,
+    "instruction": "Lies den Text und beantworte die Frage.",
+    "prompt": "When will the club start a recycling project?",
+    "options": [
+      "next term, if more students join",
+      "next week",
+      "today",
+      "never"
+    ],
+    "correctIndex": 0,
+    "explanation": "„If more students join us, we will start a recycling project next term.“ Es hängt also von einer Bedingung ab.",
+    "status": "provisional",
+    "context": "Since last year, Hannah has been in the school’s environment club. The club has already planted thirty trees and has organised two clean-up days at the beach. “If more students join us, we will start a recycling project next term,” says Hannah. Some students think the club is boring, but Hannah disagrees: “We have fun, and we can really change something.”"
+  },
+  {
+    "id": "pl.re.5d",
+    "type": "choice",
+    "competency": "reading",
+    "topic": "reading.inference",
+    "difficulty": 5,
+    "instruction": "Lies den Text und beantworte die Frage.",
+    "prompt": "What does Hannah think about the club?",
+    "options": [
+      "It is fun and useful.",
+      "It is boring.",
+      "It is too much work.",
+      "She wants to leave it."
+    ],
+    "correctIndex": 0,
+    "explanation": "Hannah widerspricht („disagrees“): „We have fun, and we can really change something.“",
+    "status": "provisional",
+    "context": "Since last year, Hannah has been in the school’s environment club. The club has already planted thirty trees and has organised two clean-up days at the beach. “If more students join us, we will start a recycling project next term,” says Hannah. Some students think the club is boring, but Hannah disagrees: “We have fun, and we can really change something.”"
+  },
+  {
+    "id": "pl.tr.1a",
+    "type": "text",
+    "competency": "translation",
+    "topic": "translation.de-en",
+    "difficulty": 1,
+    "instruction": "Übersetze ins Englische.",
+    "prompt": "Ich bin zwölf.",
+    "answers": [
+      "I am {twelve|12}{ years old|}"
+    ],
+    "explanation": "Alter mit „be“: I am twelve (years old).",
+    "status": "confirmed",
+    "errorTag": "to-be.age"
+  },
+  {
+    "id": "pl.tr.1b",
+    "type": "text",
+    "competency": "translation",
+    "topic": "translation.de-en",
+    "difficulty": 1,
+    "instruction": "Übersetze ins Englische.",
+    "prompt": "Das ist meine Schwester.",
+    "answers": [
+      "{This|That} is my sister",
+      "That's my sister"
+    ],
+    "explanation": "Das ist … = This is … oder That is …",
+    "status": "confirmed",
+    "errorTag": "to-be.form"
+  },
+  {
+    "id": "pl.tr.1c",
+    "type": "text",
+    "competency": "translation",
+    "topic": "translation.de-en",
+    "difficulty": 1,
+    "instruction": "Übersetze ins Englische.",
+    "prompt": "Ich habe einen Hund.",
+    "answers": [
+      "I have got a dog",
+      "I have a dog"
+    ],
+    "explanation": "haben = have got (britisch) oder have.",
+    "status": "confirmed",
+    "errorTag": "have-got.form"
+  },
+  {
+    "id": "pl.tr.1d",
+    "type": "text",
+    "competency": "translation",
+    "topic": "translation.de-en",
+    "difficulty": 1,
+    "instruction": "Übersetze ins Englische.",
+    "prompt": "Wir mögen Pizza.",
+    "answers": [
+      "We like pizza"
+    ],
+    "explanation": "mögen = like.",
+    "status": "confirmed"
+  },
+  {
+    "id": "pl.tr.2a",
+    "type": "text",
+    "competency": "translation",
+    "topic": "translation.de-en",
+    "difficulty": 2,
+    "instruction": "Übersetze ins Englische.",
+    "prompt": "Er spielt jeden Tag Fußball.",
+    "answers": [
+      "He plays {football|soccer} every day",
+      "Every day he plays {football|soccer}"
+    ],
+    "explanation": "he/she/it: s nicht vergessen. Zeitangabe ans Ende oder an den Anfang.",
+    "status": "confirmed",
+    "errorTag": "simple-present.s"
+  },
+  {
+    "id": "pl.tr.2b",
+    "type": "text",
+    "competency": "translation",
+    "topic": "translation.de-en",
+    "difficulty": 2,
+    "instruction": "Übersetze ins Englische.",
+    "prompt": "Spielst du Gitarre?",
+    "answers": [
+      "Do you play {the |}guitar"
+    ],
+    "explanation": "Frage im simple present: Do you play …?",
+    "status": "confirmed",
+    "errorTag": "simple-present.question"
+  },
+  {
+    "id": "pl.tr.2c",
+    "type": "text",
+    "competency": "translation",
+    "topic": "translation.de-en",
+    "difficulty": 2,
+    "instruction": "Übersetze ins Englische.",
+    "prompt": "Sie mag keine Spinnen.",
+    "answers": [
+      "She does not like spiders"
+    ],
+    "explanation": "Verneinung bei she: doesn’t like. Nicht: She likes no spiders.",
+    "status": "confirmed",
+    "errorTag": "simple-present.negation"
+  },
+  {
+    "id": "pl.tr.2d",
+    "type": "text",
+    "competency": "translation",
+    "topic": "translation.de-en",
+    "difficulty": 2,
+    "instruction": "Übersetze ins Englische.",
+    "prompt": "Ich lese gerade ein Buch.",
+    "answers": [
+      "I am reading a book{ now| at the moment| right now|}",
+      "{At the moment|Right now} I am reading a book"
+    ],
+    "explanation": "gerade = present progressive: I am reading.",
+    "status": "confirmed",
+    "errorTag": "present-progressive.form"
+  },
+  {
+    "id": "pl.tr.3a",
+    "type": "text",
+    "competency": "translation",
+    "topic": "translation.de-en",
+    "difficulty": 3,
+    "instruction": "Übersetze ins Englische.",
+    "prompt": "Gestern bin ich ins Kino gegangen.",
+    "answers": [
+      "I went to the {cinema|movies} yesterday",
+      "Yesterday I went to the {cinema|movies}"
+    ],
+    "explanation": "Deutsches Perfekt wird im Englischen oft zum simple past: I went.",
+    "status": "confirmed",
+    "errorTag": "simple-past.irregular"
+  },
+  {
+    "id": "pl.tr.3b",
+    "type": "text",
+    "competency": "translation",
+    "topic": "translation.de-en",
+    "difficulty": 3,
+    "instruction": "Übersetze ins Englische.",
+    "prompt": "Hast du gestern deine Oma besucht?",
+    "answers": [
+      "Did you visit your {grandma|granny|gran|grandmother|nan|nana} yesterday"
+    ],
+    "explanation": "Frage im simple past: Did + Subjekt + Grundform.",
+    "status": "confirmed",
+    "errorTag": "simple-past.did-question"
+  },
+  {
+    "id": "pl.tr.3c",
+    "type": "text",
+    "competency": "translation",
+    "topic": "translation.de-en",
+    "difficulty": 3,
+    "instruction": "Übersetze ins Englische.",
+    "prompt": "Wir waren nicht zu Hause.",
+    "answers": [
+      "We were not {at |}home"
+    ],
+    "explanation": "we → were. Verneinung: were not / weren’t.",
+    "status": "confirmed",
+    "errorTag": "simple-past.was-were"
+  },
+  {
+    "id": "pl.tr.3d",
+    "type": "text",
+    "competency": "translation",
+    "topic": "translation.de-en",
+    "difficulty": 3,
+    "instruction": "Übersetze ins Englische.",
+    "prompt": "Letzte Woche hat sie ein Fahrrad gekauft.",
+    "answers": [
+      "She bought a {bike|bicycle} last week",
+      "Last week she bought a {bike|bicycle}"
+    ],
+    "explanation": "buy, bought, bought. Deutsches Perfekt = englisches simple past.",
+    "status": "confirmed",
+    "errorTag": "simple-past.irregular"
+  },
+  {
+    "id": "pl.tr.4a",
+    "type": "text",
+    "competency": "translation",
+    "topic": "translation.de-en",
+    "difficulty": 4,
+    "instruction": "Übersetze ins Englische.",
+    "prompt": "Um acht Uhr schaute ich gerade fern.",
+    "answers": [
+      "At {eight|8}{ o'clock|} I was watching {TV|television}",
+      "I was watching {TV|television} at {eight|8}{ o'clock|}"
+    ],
+    "explanation": "Zu einem Zeitpunkt lief eine Handlung: past progressive, I was watching.",
+    "status": "confirmed",
+    "errorTag": "past-progressive.form"
+  },
+  {
+    "id": "pl.tr.4b",
+    "type": "text",
+    "competency": "translation",
+    "topic": "translation.de-en",
+    "difficulty": 4,
+    "instruction": "Übersetze ins Englische.",
+    "prompt": "London ist größer als Bremen.",
+    "answers": [
+      "London is bigger than Bremen"
+    ],
+    "explanation": "big → bigger (g wird verdoppelt). als = than.",
+    "status": "confirmed",
+    "errorTag": "comparison.er"
+  },
+  {
+    "id": "pl.tr.4c",
+    "type": "text",
+    "competency": "translation",
+    "topic": "translation.de-en",
+    "difficulty": 4,
+    "instruction": "Übersetze ins Englische.",
+    "prompt": "Sie singt sehr gut.",
+    "answers": [
+      "She sings very well"
+    ],
+    "explanation": "gut als Adverb = well. good ist das Adjektiv.",
+    "status": "confirmed",
+    "errorTag": "adverbs.well"
+  },
+  {
+    "id": "pl.tr.4d",
+    "type": "text",
+    "competency": "translation",
+    "topic": "translation.de-en",
+    "difficulty": 4,
+    "instruction": "Übersetze ins Englische.",
+    "prompt": "Wir werden morgen unsere Freunde besuchen.",
+    "answers": [
+      "We {are going to|will} visit our friends tomorrow",
+      "Tomorrow we {are going to|will} visit our friends"
+    ],
+    "explanation": "Geplante Zukunft: going to. will ist hier auch richtig.",
+    "status": "provisional",
+    "errorTag": "going-to.form"
+  },
+  {
+    "id": "pl.tr.5a",
+    "type": "text",
+    "competency": "translation",
+    "topic": "translation.de-en",
+    "difficulty": 5,
+    "instruction": "Übersetze ins Englische.",
+    "prompt": "Ich war noch nie in London.",
+    "answers": [
+      "I have never been {to|in} London"
+    ],
+    "explanation": "Erfahrung bis jetzt: present perfect. I have never been to London.",
+    "status": "provisional",
+    "errorTag": "present-perfect.participle",
+    "bookForm": "I have never been to London"
+  },
+  {
+    "id": "pl.tr.5b",
+    "type": "text",
+    "competency": "translation",
+    "topic": "translation.de-en",
+    "difficulty": 5,
+    "instruction": "Übersetze ins Englische.",
+    "prompt": "Wenn es regnet, bleiben wir zu Hause.",
+    "answers": [
+      "If it rains we will stay {at |}home",
+      "We will stay {at |}home if it rains",
+      "If it rains we stay {at |}home",
+      "We stay {at |}home if it rains"
+    ],
+    "explanation": "if-Satz Typ 1: If it rains, we will stay at home. (Kommas zählen hier nicht.)",
+    "status": "provisional",
+    "errorTag": "conditional-1.will",
+    "bookForm": "If it rains, we will stay at home."
+  },
+  {
+    "id": "pl.tr.5c",
+    "type": "text",
+    "competency": "translation",
+    "topic": "translation.de-en",
+    "difficulty": 5,
+    "instruction": "Übersetze ins Englische.",
+    "prompt": "Du darfst dein Handy hier nicht benutzen.",
+    "answers": [
+      "You {must not|are not allowed to|cannot} use your {phone|mobile|mobile phone|smartphone} here"
+    ],
+    "explanation": "nicht dürfen = mustn’t oder not be allowed to. Achtung: must not ≠ nicht müssen.",
+    "status": "provisional",
+    "errorTag": "modals.mustnt",
+    "bookForm": "You mustn’t use your phone here."
+  },
+  {
+    "id": "pl.tr.5d",
+    "type": "text",
+    "competency": "translation",
+    "topic": "translation.de-en",
+    "difficulty": 5,
+    "instruction": "Übersetze ins Englische.",
+    "prompt": "Das ist der Junge, der neben mir wohnt.",
+    "answers": [
+      "{This|That} is the boy {who|that} lives next to me",
+      "That's the boy {who|that} lives next to me"
+    ],
+    "explanation": "Relativsatz für Personen mit who (oder that).",
+    "status": "provisional",
+    "errorTag": "relative.who-which"
+  }
+]

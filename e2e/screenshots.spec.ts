@@ -1,0 +1,37 @@
+import { expect, test } from '@playwright/test'
+import { answerCurrent, createProfile, loadExercises } from './helpers'
+
+/** Erzeugt Screenshots für die Doku. Nur bei SCREENSHOTS=1. */
+const dir = process.env.SCREENSHOT_DIR ?? 'docs/screenshots'
+test.skip(!process.env.SCREENSHOTS, 'nur bei SCREENSHOTS=1')
+const lib = loadExercises()
+
+test('Screenshots', async ({ page }, info) => {
+  test.setTimeout(120_000)
+  const p = info.project.name
+  await page.goto('/')
+  await page.screenshot({ path: `${dir}/${p}-01-willkommen.png`, fullPage: true })
+  await createProfile(page)
+  await page.screenshot({ path: `${dir}/${p}-02-start-leer.png`, fullPage: true })
+  await page.getByRole('link', { name: 'Zum Einstufungstest' }).click()
+  await page.getByRole('button', { name: /Test starten/ }).click()
+  const seen = new Set<string>()
+  for (let n = 1; n <= 30; n++) {
+    const form = page.locator('form[data-exercise-id]')
+    const e = lib.get((await form.getAttribute('data-exercise-id'))!)!
+    const kind = e.context ? 'lesen' : e.type
+    if (!seen.has(kind)) {
+      await page.screenshot({ path: `${dir}/${p}-10-frage-${kind}.png` })
+    }
+    await answerCurrent(page, lib, n % 4 !== 0)
+    if (!seen.has(kind)) {
+      seen.add(kind)
+      await page.screenshot({ path: `${dir}/${p}-11-feedback-${kind}.png`, fullPage: true })
+    }
+    await page.getByRole('button', { name: n === 30 ? 'Ergebnis ansehen' : 'Nächste Frage' }).click()
+  }
+  await expect(page.getByRole('heading', { name: 'Dein Kompetenzprofil' })).toBeVisible()
+  await page.screenshot({ path: `${dir}/${p}-20-ergebnis.png`, fullPage: true })
+  await page.getByRole('link', { name: 'Zum Start' }).click()
+  await page.screenshot({ path: `${dir}/${p}-21-start-mit-daten.png`, fullPage: true })
+})

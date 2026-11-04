@@ -24,7 +24,7 @@ Kein Server, keine Datenbank im Netz, keine KI. Die Website wird nur ausgeliefer
 | Speicher | IndexedDB mit Dexie | großer, dauerhafter Browserspeicher, gut testbar |
 | Validierung | Zod | Inhalte und Backups werden gegen Schemas geprüft |
 | PWA | vite-plugin-pwa (Workbox) | Offline-Cache, Manifest, Installation |
-| Tests | Vitest, fake-indexeddb, Playwright | Logik, Datenbank, Oberfläche |
+| Tests | Vitest, fake-indexeddb, Playwright, axe-core | Logik, Datenbank, Oberfläche, Barrierefreiheit |
 
 **Abweichung vom Brief:** Next.js, PostgreSQL, Prisma, Docker und OpenAI entfallen.
 Grund: Entscheidung „kostenlos, ohne Konto, ohne KI, offline“ (siehe ENTSCHEIDUNGEN.md).
@@ -77,6 +77,23 @@ Empfehlung und Wochenübersicht entstehen jedes Mal neu aus `attempts` und `voca
 
 Jeder Versuch speichert `engineVersion`. Wird die Logik geändert, bleibt nachvollziehbar, nach welcher Version bewertet wurde.
 
+## Einstufungstest (src/engine/placement.ts)
+
+- 5 Bereiche (Wortschatz, Grammatik, Satzbau, Lesen, Übersetzen) mit je 6 Fragen.
+- Start bei Schwierigkeit 2. Richtig: eine Stufe schwerer. Falsch: eine Stufe leichter.
+- Auswahl: erste noch nicht gestellte Aufgabe der Zielstufe in Bibliotheksreihenfolge. Kein Zufall.
+- Stufe pro Bereich: höchste Stufe S mit mindestens 2 richtigen Aufgaben ab Schwierigkeit S. Sonst „Grundlagen“.
+- Stärken: bester Bereich ab Stufe 3. Schwächen: schwächster Bereich, wenn er unter dem besten liegt oder höchstens Stufe 2 ist.
+- Empfehlungen nennen konkrete Themen mit Fehlern. Themen aus späteren Units (laut Profil) werden nicht empfohlen,
+  sondern als „noch nicht im Unterricht“ ausgewiesen.
+- Der Teststand ergibt sich vollständig aus den gespeicherten Antworten: Unterbrechen und Fortsetzen ist jederzeit möglich,
+  und das Ergebnis lässt sich jederzeit neu nachrechnen.
+- Pool: 105 Aufgaben (mindestens 4 pro Bereich und Stufe, automatisch geprüft).
+
+## Lernzeit
+
+Summe der Antwortzeiten, pro Antwort höchstens 2 Minuten. So zählt eine liegengelassene Frage nicht als Lernzeit.
+
 ## Datensicherheit und Backup
 
 - Daten liegen nur auf dem Gerät. Die App fordert dauerhaften Speicher an (`navigator.storage.persist()`).
@@ -90,8 +107,8 @@ Jeder Versuch speichert `engineVersion`. Wird die Logik geändert, bleibt nachvo
 | Phase | Inhalt | Status |
 |---|---|---|
 | 1 | Analyse, Architektur, Datenmodell, Designsystem | erledigt |
-| 2 | Profil, Dashboard | offen |
-| 3 | Einstufungstest mit Kompetenzprofil | offen |
+| 2 | Profil, Dashboard | erledigt |
+| 3 | Einstufungstest mit Kompetenzprofil | erledigt |
 | 4 | Vokabeln mit Leitner-System | offen |
 | 5 | Grammatik-Module | offen |
 | 6 | Lesen, Hören, Schreiben | offen |

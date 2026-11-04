@@ -49,6 +49,8 @@ const ExerciseBase = z.object({
   instruction: z.string().min(1),
   /** Der eigentliche Aufgabeninhalt (meist Englisch). "___" markiert eine Lücke. */
   prompt: z.string().min(1),
+  /** Optionaler Lesetext, der über der Aufgabe steht (Absätze durch Leerzeile getrennt) */
+  context: z.string().optional(),
   /** Erklärung auf Deutsch, wird nach der Antwort gezeigt */
   explanation: z.string().min(1),
   /** Fehlerkategorie für die Lernlogik, z. B. "past.did-plus-infinitive" */
@@ -65,7 +67,10 @@ export const ChoiceExercise = ExerciseBase.extend({
 
 export const TextExercise = ExerciseBase.extend({
   type: z.literal('text'),
-  /** Alle als richtig akzeptierten Antworten. Die erste ist die Musterlösung. */
+  /**
+   * Alle als richtig akzeptierten Antworten. Die erste (ausgeschrieben) ist die Musterlösung.
+   * Muster wie "{TV|television}" werden beim Laden ausgeschrieben (src/content/expand.ts).
+   */
   answers: z.array(z.string().min(1)).min(1),
   /** Form, die so im Schulbuch steht, falls mehrere Formen korrekt sind */
   bookForm: z.string().optional(),
@@ -76,7 +81,7 @@ export const OrderExercise = ExerciseBase.extend({
   type: z.literal('order'),
   /** Wörter/Satzteile in richtiger Reihenfolge; die App mischt sie */
   tokens: z.array(z.string().min(1)).min(2),
-  /** Weitere korrekte Reihenfolgen als ganze Sätze */
+  /** Weitere korrekte Reihenfolgen als ganze Sätze (Muster erlaubt) */
   alternatives: z.array(z.string()).default([]),
 })
 

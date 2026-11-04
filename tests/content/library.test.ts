@@ -1,40 +1,42 @@
 import { describe, expect, it } from 'vitest'
-import { z } from 'zod'
-import { Exercise, GrammarModule, ReadingText, VocabularyItem, WritingTask } from '@/content/schema'
+import { loadLibrary } from '@/content/library'
+import { PLACEMENT_AREAS } from '@/content/schema'
+import { TOPICS } from '@/content/topics'
 import { checkOrder, checkText } from '@/engine/answer'
+import { expand } from '@/content/expand'
 
 /**
- * Qualitätsprüfung der Aufgabenbibliothek. Läuft vor jedem Build.
+ * Qualitätsprüfung der Aufgabenbibliothek. Läuft vor jedem Build (npm run check:content).
+ * loadLibrary wirft bei Schemafehlern mit genauer Fundstelle.
  */
-const files = import.meta.glob<{ default: unknown }>('/src/content/data/*.json', { eager: true })
-const SCHEMAS = { exercises: Exercise, vocabulary: VocabularyItem, grammar: GrammarModule, reading: ReadingText, writing: WritingTask } as const
+const lib = loadLibrary()
 
-const parsed: Record<keyof typeof SCHEMAS, unknown[]> = { exercises: [], vocabulary: [], grammar: [], reading: [], writing: [] }
+describe('Bibliothek', () => {
+  it('lädt und entspricht dem Schema', () => expect(lib.exercises.length).toBeGreaterThan(0))
 
-for (const [path, mod] of Object.entries(files)) {
-  const kind = path.split('/').pop()!.split('.')[0] as keyof typeof SCHEMAS
-  describe(`Datei ${path}`, () => {
-    it('hat einen bekannten Typ', () => expect(Object.keys(SCHEMAS)).toContain(kind))
-    it('entspricht dem Schema', () => {
-      const res = z.array(SCHEMAS[kind] as z.ZodType).safeParse(mod.default)
-      if (!res.success) throw new Error(z.prettifyError(res.error))
-      parsed[kind].push(...res.data)
-    })
-  })
-}
-
-describe('Bibliothek gesamt', () => {
   it('IDs sind eindeutig', () => {
-    for (const list of Object.values(parsed)) {
+    for (const list of Object.values(lib)) {
       const ids = (list as { id: string }[]).map((x) => x.id)
       expect(ids.filter((id, i) => ids.indexOf(id) !== i)).toEqual([])
     }
   })
 
-  it('jede Musterlösung besteht die eigene Prüfung', () => {
-    for (const e of parsed.exercises as Exercise[]) {
-      if (e.type === 'text') for (const a of e.answers) expect(checkText(a, e.answers, { caseSensitive: e.caseSensitive }).verdict, e.id).toBe('correct')
-      if (e.type === 'order') expect(checkOrder(e.tokens, e.tokens, e.alternatives), e.id).toBe('correct')
+  it('jede Aufgabe gehört zu einem bekannten Thema', () => {
+    for (const e of lib.exercises) expect(Object.keys(TOPICS), e.id).toContain(e.topic)
+  })
+
+  it('jede hinterlegte Lösung besteht die eigene Prüfung', () => {
+    for (const e of lib.exercises) {
+      if (e.type === 'text') {
+        for (const a of e.answers) expect(checkText(a, e.answers, { caseSensitive: e.caseSensitive }).verdict, `${e.id}: ${a}`).toBe('correct')
+        if (e.bookForm) expect(checkText(e.bookForm, e.answers).verdict, `${e.id}: Buchform muss akzeptiert sein`).toBe('correct')
+      }
+      if (e.type === 'order') {
+        expect(checkOrder(e.tokens, e.tokens, e.alternatives), e.id).toBe('correct')
+        // Jede Alternative muss genau aus den vorhandenen Bausteinen bestehen
+        const bag = (s: string) => s.toLowerCase().split(/\s+/).sort().join(' ')
+        for (const alt of e.alternatives) expect(bag(alt), `${e.id}: Alternative "${alt}" passt nicht zu den Bausteinen`).toBe(bag(e.tokens.join(' ')))
+      }
       if (e.type === 'choice') {
         expect(e.correctIndex, e.id).toBeLessThan(e.options.length)
         expect(new Set(e.options.map((o) => o.trim().toLowerCase())).size, `${e.id}: doppelte Optionen`).toBe(e.options.length)
@@ -42,15 +44,41 @@ describe('Bibliothek gesamt', () => {
     }
   })
 
-  it('Querverweise zeigen auf vorhandene Aufgaben', () => {
-    const ids = new Set((parsed.exercises as Exercise[]).map((e) => e.id))
-    for (const m of parsed.grammar as GrammarModule[]) for (const id of [...m.practice, ...m.check]) expect(ids.has(id), `${m.id} → ${id}`).toBe(true)
-    for (const t of parsed.reading as ReadingText[]) for (const id of t.questions) expect(ids.has(id), `${t.id} → ${id}`).toBe(true)
+  it('falsche Auswahl-Optionen werden nicht als richtig gewertet', () => {
+    for (const e of lib.exercises) {
+      if (e.type !== 'choice') continue
+      e.options.forEach((o, i) => {
+        if (i !== e.correctIndex) expect(o, e.id).not.toBe(e.options[e.correctIndex])
+      })
+    }
   })
 
   it('Lücken-Aufgaben enthalten eine Lücke', () => {
-    for (const e of parsed.exercises as Exercise[]) {
-      if (e.type === 'text' && e.instruction.toLowerCase().includes('lücke')) expect(e.prompt, e.id).toContain('___')
+    for (const e of lib.exercises) {
+      if (/(^|\s)(setze|lücke)/i.test(e.instruction)) expect(e.prompt, e.id).toContain('___')
     }
+  })
+
+  it('Querverweise zeigen auf vorhandene Aufgaben', () => {
+    const ids = new Set(lib.exercises.map((e) => e.id))
+    for (const m of lib.grammar) for (const id of [...m.practice, ...m.check]) expect(ids.has(id), `${m.id} → ${id}`).toBe(true)
+    for (const t of lib.reading) for (const id of t.questions) expect(ids.has(id), `${t.id} → ${id}`).toBe(true)
+  })
+})
+
+describe('Einstufungstest-Pool', () => {
+  const pool = lib.exercises.filter((e) => e.id.startsWith('pl.'))
+  it.each(PLACEMENT_AREAS)('Bereich %s hat pro Stufe mindestens 4 Aufgaben', (area) => {
+    for (let level = 1; level <= 5; level++) {
+      const n = pool.filter((e) => e.competency === area && e.difficulty === level).length
+      expect(n, `${area} Stufe ${level}`).toBeGreaterThanOrEqual(4)
+    }
+  })
+})
+
+describe('Musterexpansion', () => {
+  it('schreibt verschachtelte und optionale Teile aus', () => {
+    expect(expand('I am {twelve|12}{ years old|}').sort()).toEqual(['I am 12', 'I am 12 years old', 'I am twelve', 'I am twelve years old'])
+    expect(expand('{a {b|c}|d} e').sort()).toEqual(['a b e', 'a c e', 'd e'])
   })
 })

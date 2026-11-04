@@ -7,7 +7,8 @@ Englisch lernen für Klasse 5 bis 8. Erst einmal für die 6. Klasse, passend zu 
 - Funktioniert nach dem ersten Öffnen auch offline.
 - Alle Lerndaten bleiben auf dem Gerät.
 
-> Stand: **Phase 1** (Grundgerüst, Designsystem, Datenmodell). Die Lernbereiche folgen in den nächsten Phasen.
+> Stand: **Phase 3**. Einrichtung, Startseite und Einstufungstest mit Kompetenzprofil funktionieren.
+> Vokabeln, Grammatik, Lesen, Hören und Schreiben folgen in den nächsten Phasen.
 
 ## Auf dem iPhone installieren
 
@@ -40,7 +41,8 @@ Dann im Browser `http://localhost:5173` öffnen. Die Designsystem-Übersicht lie
 
 | Befehl | Was er macht |
 |---|---|
-| `npm test` | Alle automatischen Tests (Antwortprüfung, Kontraste, Inhalte) |
+| `npm test` | Alle automatischen Tests (Antwortprüfung, Lernlogik, Datenbank, Kontraste, Inhalte) |
+| `npm run test:e2e` | Browser-Tests auf iPhone- und Desktop-Größe, inkl. Barrierefreiheit (axe) |
 | `npm run check:content` | Prüft nur die Aufgabenbibliothek |
 | `npm run build` | Inhalte prüfen, Typen prüfen, App bauen (Ordner `dist`) |
 | `npm run preview` | Gebaute App lokal ansehen |
@@ -51,6 +53,12 @@ Der Ordner `dist` ist eine rein statische Website. Er läuft auf jedem Webserver
 (nginx, Apache, NAS, Netlify, Cloudflare Pages). Einzige Bedingung: **HTTPS**,
 sonst funktionieren Offline-Modus und Installation nicht. Liegt die App nicht im
 Hauptverzeichnis, vor dem Build `BASE_PATH=/unterordner/` setzen.
+
+## Bildschirme
+
+| Einrichtung | Start | Aufgabe | Ergebnis |
+|---|---|---|---|
+| ![](docs/screenshots/iphone-01-willkommen.png) | ![](docs/screenshots/iphone-21-start-mit-daten.png) | ![](docs/screenshots/iphone-11-feedback-order.png) | ![](docs/screenshots/iphone-20-ergebnis.png) |
 
 ## Dokumentation
 
