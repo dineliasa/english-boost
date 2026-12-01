@@ -94,3 +94,11 @@ Am Ende gibt es die Auflösung und eine Auswertung nach Fehlerart.
 ## 021 Breite Tabellen per Tastatur scrollbar
 **Entscheidung:** Der seitliche Scrollbereich von Regeltabellen bekommt tabIndex 0, role region und einen Namen.
 **Grund:** Vierspaltige Tabellen passen nicht aufs iPhone. Ohne Fokus ist der Bereich per Tastatur nicht erreichbar (axe: scrollable-region-focusable).
+
+## 022 Klassenarbeits-Modus als Inhaltsdatei mit Tagesplan
+**Entscheidung:** Jede Arbeit steht in `src/content/exams.ts` mit Datum, Bereichen und einem Plan pro Tag. Die Startseite zeigt die Prüfungskarte ab `showFromDays` Tagen vor der Arbeit bis `afterDays` (7) Tage danach. Danach gibt es nur noch „Was war schwer?“, keine Note. Ein Schritt gilt als erledigt, sobald die passende Einheit beendet ist, auch über „Beenden“. Die Probearbeit hat 30 eigene Aufgaben ohne Rückmeldung zwischendurch und eine Auswertung nach Bereich. Vokabeln lassen sich auf Units begrenzen (`?unit=1,2`), höchstens 10 neue Wörter pro Einheit.
+**Grund:** So mit Dionysos besprochen (01.12.2026): Arbeit kommt über Claude als Lernpaket, Probearbeit 2 Tage vorher, nach der Arbeit keine Note. Fortschritt wird wie bei der Grammatik aus den Versuchen berechnet (ADR 018). Dass ein abgebrochener Vokabel-Schritt als erledigt gilt, ist eine Interpretation und kann noch geändert werden.
+
+## 023 Entwurf und „Was war schwer?“ im localStorage
+**Entscheidung:** Der Schreib-Entwurf, die Haken der Checkliste und die Antwort auf „Was war schwer?“ liegen im `localStorage`, nicht in Dexie. Erst „Fertig, Beispiel zeigen“ speichert den Text in der Tabelle `writing`.
+**Grund:** Das sind kleine Zwischenstände ohne Auswertung. Ein Entwurf soll nach jedem Tippen sofort gesichert sein, ohne Schemaänderung der Datenbank. Wichtig fürs spätere Backup (Phase 9): Diese Werte müssen mit exportiert werden.

@@ -1,0 +1,547 @@
+[
+  {
+    "id": "ka1.v01",
+    "type": "choice",
+    "competency": "vocabulary",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 1,
+    "instruction": "Was bedeutet das Wort?",
+    "prompt": "embarrassed",
+    "explanation": "embarrassed = verlegen. Nicht verwechseln mit shy (schüchtern).",
+    "options": [
+      "verlegen",
+      "stolz",
+      "schüchtern",
+      "nervös"
+    ],
+    "correctIndex": 0,
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1.v02",
+    "type": "text",
+    "competency": "vocabulary",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 2,
+    "instruction": "Wie heißt das auf Englisch?",
+    "prompt": "zuversichtlich",
+    "explanation": "zuversichtlich = confident.",
+    "answers": [
+      "confident"
+    ],
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1.v03",
+    "type": "text",
+    "competency": "vocabulary",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 1,
+    "instruction": "Setze das passende englische Wort ein.",
+    "prompt": "I was really ___ when I won the race. (stolz)",
+    "explanation": "stolz = proud.",
+    "answers": [
+      "proud"
+    ],
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1.v04",
+    "type": "choice",
+    "competency": "vocabulary",
+    "topic": "vocab.gl2-u1b",
+    "unit": 1,
+    "difficulty": 1,
+    "instruction": "Wähle das passende Wort für die Lücke.",
+    "prompt": "We went for a walk in the ___ and saw lots of tall trees.",
+    "explanation": "forest = Wald. Bäume gibt es im Wald.",
+    "options": [
+      "forest",
+      "pond",
+      "hall",
+      "planet"
+    ],
+    "correctIndex": 0,
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1.v05",
+    "type": "text",
+    "competency": "vocabulary",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 2,
+    "instruction": "Wie heißt das auf Englisch?",
+    "prompt": "Taschenlampe",
+    "explanation": "Taschenlampe = torch (britisches Englisch).",
+    "answers": [
+      "torch",
+      "a torch",
+      "the torch"
+    ],
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1.v06",
+    "type": "choice",
+    "competency": "vocabulary",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 1,
+    "instruction": "Wähle das passende Wort für die Lücke.",
+    "prompt": "My favourite school ___ is art.",
+    "explanation": "subject = Schulfach.",
+    "options": [
+      "subject",
+      "course",
+      "exam",
+      "assembly"
+    ],
+    "correctIndex": 0,
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1.v07",
+    "type": "text",
+    "competency": "vocabulary",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 2,
+    "instruction": "Setze das passende englische Wort ein.",
+    "prompt": "Every Monday the whole school meets in the hall for ___. (Versammlung)",
+    "explanation": "Versammlung = assembly.",
+    "answers": [
+      "assembly",
+      "an assembly",
+      "the assembly"
+    ],
+    "bookForm": "assembly",
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1.v08",
+    "type": "choice",
+    "competency": "vocabulary",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 1,
+    "instruction": "Was bedeutet das Wort?",
+    "prompt": "to discover",
+    "explanation": "to discover = entdecken.",
+    "options": [
+      "entdecken",
+      "entwerfen",
+      "anbieten",
+      "auswählen"
+    ],
+    "correctIndex": 0,
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1.v09",
+    "type": "text",
+    "competency": "vocabulary",
+    "topic": "vocab.gl2-u1b",
+    "unit": 1,
+    "difficulty": 2,
+    "instruction": "Wie heißt das auf Englisch?",
+    "prompt": "Lösung",
+    "explanation": "Lösung = solution.",
+    "answers": [
+      "solution",
+      "a solution",
+      "the solution"
+    ],
+    "bookForm": "solution",
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1.v10",
+    "type": "choice",
+    "competency": "vocabulary",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 1,
+    "instruction": "Wähle das passende Wort für die Lücke.",
+    "prompt": "The film was so ___ that I couldn't sleep.",
+    "explanation": "scary = unheimlich, gruselig.",
+    "options": [
+      "scary",
+      "lucky",
+      "proud",
+      "lively"
+    ],
+    "correctIndex": 0,
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1.p01",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.simple-past",
+    "unit": 1,
+    "difficulty": 1,
+    "instruction": "Setze das Verb im Simple Past ein.",
+    "prompt": "Last summer we ___ to Wales. (go)",
+    "explanation": "go ist unregelmäßig: go, went, gone.",
+    "errorTag": "past.irregular",
+    "answers": [
+      "went"
+    ],
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1.p02",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.simple-past",
+    "unit": 1,
+    "difficulty": 2,
+    "instruction": "Setze das Verb im Simple Past ein.",
+    "prompt": "Yesterday Mia ___ a lost dog in the park. (find)",
+    "explanation": "find ist unregelmäßig: find, found, found.",
+    "errorTag": "past.irregular",
+    "answers": [
+      "found"
+    ],
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1.p03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.simple-past-questions",
+    "unit": 1,
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "___ you see the match last night?",
+    "explanation": "Fragen im Simple Past bildest du mit did. Das Verb bleibt in der Grundform.",
+    "errorTag": "past-q.did",
+    "options": [
+      "Did",
+      "Do",
+      "Were",
+      "Was"
+    ],
+    "correctIndex": 0,
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1.p04",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.simple-past-questions",
+    "unit": 1,
+    "difficulty": 2,
+    "instruction": "Setze die verneinte Form im Simple Past ein.",
+    "prompt": "Tom ___ the food at the camp. (not / like)",
+    "explanation": "Verneinung: didn't + Grundform. Also didn't like, nicht didn't liked.",
+    "errorTag": "past-q.negation",
+    "answers": [
+      "didn't like",
+      "did not like"
+    ],
+    "bookForm": "didn't like",
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1.p05",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.simple-past-questions",
+    "unit": 1,
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Wohin bist du letztes Wochenende gegangen?",
+    "explanation": "Fragewort, dann did, dann Person, dann Verb in der Grundform.",
+    "errorTag": "past-q.did",
+    "tokens": [
+      "Where",
+      "did",
+      "you",
+      "go",
+      "last",
+      "weekend"
+    ],
+    "alternatives": [],
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1.p06",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.simple-past-questions",
+    "unit": 1,
+    "difficulty": 3,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Who ___ the window?",
+    "explanation": "Fragst du nach der Person, die etwas getan hat (who als Subjekt), steht kein did.",
+    "errorTag": "past-q.did",
+    "options": [
+      "broke",
+      "did break",
+      "breaked"
+    ],
+    "correctIndex": 0,
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1.c01",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.comparison",
+    "unit": 1,
+    "difficulty": 1,
+    "instruction": "Setze die richtige Steigerungsform ein.",
+    "prompt": "My brother is ___ than me. (tall)",
+    "explanation": "Kurze Adjektive: -er. tall, taller, tallest.",
+    "errorTag": "comp.er-est",
+    "answers": [
+      "taller"
+    ],
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1.c02",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.comparison",
+    "unit": 1,
+    "difficulty": 2,
+    "instruction": "Setze die richtige Steigerungsform ein.",
+    "prompt": "It was the ___ day of the whole trip. (exciting)",
+    "explanation": "Lange Adjektive: the most + Adjektiv.",
+    "errorTag": "comp.more-most",
+    "answers": [
+      "most exciting"
+    ],
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1.c03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.comparison",
+    "unit": 1,
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "The weather today is ___ than yesterday.",
+    "explanation": "bad ist unregelmäßig: bad, worse, worst.",
+    "errorTag": "comp.irregular",
+    "options": [
+      "worse",
+      "badder",
+      "more bad",
+      "worst"
+    ],
+    "correctIndex": 0,
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1.c04",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.comparison",
+    "unit": 1,
+    "difficulty": 3,
+    "instruction": "Setze das Adjektiv in der richtigen Form ein.",
+    "prompt": "The new film is as ___ as the first one. (good)",
+    "explanation": "Bei as … as steht die Grundform: as good as.",
+    "errorTag": "comp.than-as",
+    "answers": [
+      "good"
+    ],
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1.r01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.relative-clauses",
+    "unit": 2,
+    "difficulty": 1,
+    "instruction": "Wähle das richtige Relativpronomen.",
+    "prompt": "The boy ___ won the chess competition is in my class.",
+    "explanation": "Person: who.",
+    "errorTag": "rel.who",
+    "options": [
+      "who",
+      "which",
+      "whose"
+    ],
+    "correctIndex": 0,
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1.r02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.relative-clauses",
+    "unit": 2,
+    "difficulty": 1,
+    "instruction": "Wähle das richtige Relativpronomen.",
+    "prompt": "That's the bike ___ I got for my birthday.",
+    "explanation": "Sache: which.",
+    "errorTag": "rel.which",
+    "options": [
+      "which",
+      "who",
+      "whose"
+    ],
+    "correctIndex": 0,
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1.r03",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.relative-clauses",
+    "unit": 2,
+    "difficulty": 3,
+    "instruction": "Setze das richtige Relativpronomen ein.",
+    "prompt": "The girl ___ mum is a vet lives next door.",
+    "explanation": "whose = dessen, deren. Die Mutter gehört zum Mädchen.",
+    "errorTag": "rel.who",
+    "answers": [
+      "whose"
+    ],
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1.r04",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.relative-clauses",
+    "unit": 2,
+    "difficulty": 2,
+    "instruction": "Setze das richtige Relativpronomen ein.",
+    "prompt": "Wales is a country ___ has lots of mountains.",
+    "explanation": "Sache oder Ort: which oder that.",
+    "errorTag": "rel.which",
+    "answers": [
+      "which",
+      "that"
+    ],
+    "bookForm": "which",
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1.r05",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.relative-clauses",
+    "unit": 2,
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Das ist der Lehrer, der uns Mathe beibringt.",
+    "explanation": "who steht direkt hinter the teacher.",
+    "errorTag": "rel.order",
+    "tokens": [
+      "That",
+      "is",
+      "the",
+      "teacher",
+      "who",
+      "teaches",
+      "us",
+      "maths"
+    ],
+    "alternatives": [],
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1.g01",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.past-progressive",
+    "unit": 2,
+    "difficulty": 1,
+    "instruction": "Setze das Verb im Past Progressive ein.",
+    "prompt": "At eight o'clock yesterday evening I ___ TV. (watch)",
+    "explanation": "Past Progressive: was/were + -ing. Die Handlung lief zu einem Zeitpunkt.",
+    "errorTag": "past-prog.form",
+    "answers": [
+      "was watching"
+    ],
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1.g02",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.past-progressive",
+    "unit": 2,
+    "difficulty": 2,
+    "instruction": "Setze das Verb im Past Progressive ein.",
+    "prompt": "While we ___ through the forest, it started to rain. (walk)",
+    "explanation": "we → were. While + Past Progressive für die Handlung, die gerade lief.",
+    "errorTag": "past-prog.while-when",
+    "answers": [
+      "were walking"
+    ],
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1.g03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.past-progressive",
+    "unit": 2,
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "I was having a shower when the phone ___.",
+    "explanation": "Das Neue, das plötzlich passiert, steht im Simple Past.",
+    "errorTag": "past-prog.vs-simple",
+    "options": [
+      "rang",
+      "was ringing",
+      "rings"
+    ],
+    "correctIndex": 0,
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1.g04",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.past-progressive",
+    "unit": 2,
+    "difficulty": 3,
+    "instruction": "Setze die Frage im Past Progressive ein.",
+    "prompt": "What ___ when the lights went out? (you / do)",
+    "explanation": "Frage: was/were + Person + -ing.",
+    "errorTag": "past-prog.form",
+    "answers": [
+      "were you doing"
+    ],
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1.g05",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.past-progressive",
+    "unit": 2,
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Wir schliefen, als der Sturm anfing.",
+    "explanation": "Was lief (were sleeping), als etwas Neues passierte (started).",
+    "errorTag": "past-prog.while-when",
+    "tokens": [
+      "We",
+      "were",
+      "sleeping",
+      "when",
+      "the",
+      "storm",
+      "started"
+    ],
+    "alternatives": [
+      "When the storm started we were sleeping"
+    ],
+    "status": "confirmed"
+  }
+]

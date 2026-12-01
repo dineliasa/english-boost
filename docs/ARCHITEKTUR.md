@@ -64,6 +64,8 @@ Brief-Entitäten und wo sie liegen:
 | Competency, Topic, Exercise, VocabularyItem, GrammarModule, ReadingText | statische Bibliothek `src/content` |
 | LearningRecommendation, WeeklyProgress | **werden berechnet**, nicht gespeichert |
 | Fehlermeldungen zu Aufgaben | Tabelle `reports` |
+| Klassenarbeiten | statisch in `src/content/exams.ts`, Fortschritt wird aus `sessions`, `attempts` und `writing` berechnet |
+| Schreib-Entwurf, „Was war schwer?“ | `localStorage`, siehe ADR 023 |
 
 Abgeleitete Werte werden nicht doppelt gespeichert. Fortschritt, Mastery,
 Empfehlung und Wochenübersicht entstehen jedes Mal neu aus `attempts` und `vocabProgress`.
@@ -137,7 +139,7 @@ Summe der Antwortzeiten, pro Antwort höchstens 2 Minuten. So zählt eine liegen
 | 3 | Einstufungstest mit Kompetenzprofil | erledigt |
 | 4 | Vokabeln mit Leitner-System | erledigt |
 | 5 | Grammatik-Module (40 für Klasse 5 bis 8) | in Arbeit: Klasse 5 (10 Module, 200 Aufgaben) und Klasse 6 (16 Module, 320 Aufgaben) fertig |
-| 6 | Klassenarbeits-Modus | offen |
+| 6 | Klassenarbeits-Modus | erledigt: Countdown, Tagesplan, Vokabeln nach Unit, Probearbeit (30 Aufgaben), Schreibaufgabe, „Was war schwer?“. Arbeit selbst eintragen folgt in Phase 9 |
 | 7 | Lesen, Hören, Schreiben | offen |
 | 8 | Lernlogik, Empfehlung, Fortschritt | offen |
 | 9 | Elternbereich, PIN, Backup | offen |

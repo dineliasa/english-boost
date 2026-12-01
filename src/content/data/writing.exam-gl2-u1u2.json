@@ -1,0 +1,25 @@
+[
+  {
+    "id": "ka1.writing",
+    "title": "My adventure weekend",
+    "unit": 1,
+    "difficulty": 3,
+    "instructionDe": "Stell dir vor, du warst mit deiner Klasse oder Familie ein Wochenende unterwegs, zum Beispiel in den Bergen, im Wald oder am Meer. Schreib einen kurzen Bericht auf Englisch: Wohin seid ihr gefahren? Was habt ihr gemacht? Was war lustig, spannend oder peinlich? Schreib im Simple Past.",
+    "mustUse": [
+      "than",
+      "who / which / that",
+      "when / while"
+    ],
+    "minWords": 80,
+    "maxWords": 120,
+    "modelAnswer": "Last weekend my class went on a trip to the mountains in Wales. We travelled by coach, and the journey was longer than I expected. On Saturday we went gorge scrambling with an instructor who was really friendly. The water was colder than our swimming pool at home! In the evening we went on a night walk. While we were walking through the dark forest, my friend's torch stopped working. We were tiptoeing back to our cabin when we heard a strange noise. It was only a sheep! That was the funniest moment of the trip, and I was proud because I wasn't scared. I can't wait till next time.",
+    "checklistDe": [
+      "Ich habe im Simple Past geschrieben (went, saw, had …).",
+      "Mindestens ein Satz mit Past Progressive (was/were + -ing) und when oder while.",
+      "Mindestens ein Vergleich mit than oder the most …",
+      "Mindestens ein Relativsatz mit who, which oder that.",
+      "Ich habe erzählt, wie ich mich gefühlt habe (proud, nervous, embarrassed …).",
+      "Jeder Satz fängt groß an und endet mit einem Punkt."
+    ]
+  }
+]

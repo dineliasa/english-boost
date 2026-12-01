@@ -401,22 +401,6 @@
     "partOfSpeech": "phrase"
   },
   {
-    "id": "v.have-to",
-    "en": "to have to",
-    "de": [
-      "müssen"
-    ],
-    "enAlternatives": [
-      "must",
-      "to have got to"
-    ],
-    "example": "I have to tidy my room.",
-    "topic": "vocab.everyday",
-    "unit": 0,
-    "difficulty": 2,
-    "partOfSpeech": "phrase"
-  },
-  {
     "id": "v.parents",
     "en": "parents",
     "de": [
@@ -425,7 +409,7 @@
     "enAlternatives": [],
     "example": "My parents both work in Bremen.",
     "topic": "vocab.family-friends",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 1,
     "partOfSpeech": "noun"
   },
@@ -438,7 +422,7 @@
     "enAlternatives": [],
     "example": "My grandparents live in a small village.",
     "topic": "vocab.family-friends",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 2,
     "partOfSpeech": "noun"
   },
@@ -452,7 +436,7 @@
     "enAlternatives": [],
     "example": "My cousin is the same age as me.",
     "topic": "vocab.family-friends",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 2,
     "partOfSpeech": "noun"
   },
@@ -467,7 +451,7 @@
     ],
     "example": "My aunt has got three cats.",
     "topic": "vocab.family-friends",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 1,
     "partOfSpeech": "noun"
   },
@@ -480,7 +464,7 @@
     "enAlternatives": [],
     "example": "My uncle can play the guitar.",
     "topic": "vocab.family-friends",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 1,
     "partOfSpeech": "noun"
   },
@@ -494,22 +478,9 @@
     "enAlternatives": [],
     "example": "Ella is my best friend.",
     "topic": "vocab.family-friends",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 1,
     "partOfSpeech": "noun"
-  },
-  {
-    "id": "v.share",
-    "en": "to share",
-    "de": [
-      "teilen"
-    ],
-    "enAlternatives": [],
-    "example": "My brother and I share a bedroom.",
-    "topic": "vocab.family-friends",
-    "unit": 1,
-    "difficulty": 3,
-    "partOfSpeech": "verb"
   },
   {
     "id": "v.help",
@@ -520,7 +491,7 @@
     "enAlternatives": [],
     "example": "Can you help me, please?",
     "topic": "vocab.family-friends",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 1,
     "partOfSpeech": "verb"
   },
@@ -536,7 +507,7 @@
     ],
     "example": "I look after my little brother on Fridays.",
     "topic": "vocab.family-friends",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 3,
     "partOfSpeech": "verb"
   },
@@ -553,7 +524,7 @@
     ],
     "example": "I get on well with my sister.",
     "topic": "vocab.family-friends",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 4,
     "partOfSpeech": "phrase"
   },
@@ -569,7 +540,7 @@
     ],
     "example": "My brothers often argue about the computer.",
     "topic": "vocab.family-friends",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 4,
     "partOfSpeech": "verb"
   },
@@ -586,24 +557,8 @@
     ],
     "example": "Dad was angry about the mess in the kitchen.",
     "topic": "vocab.family-friends",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 2,
-    "partOfSpeech": "adjective"
-  },
-  {
-    "id": "v.happy",
-    "en": "happy",
-    "de": [
-      "glücklich",
-      "froh"
-    ],
-    "enAlternatives": [
-      "glad"
-    ],
-    "example": "I’m happy that you’re here.",
-    "topic": "vocab.family-friends",
-    "unit": 1,
-    "difficulty": 1,
     "partOfSpeech": "adjective"
   },
   {
@@ -617,7 +572,7 @@
     ],
     "example": "She was sad when her best friend moved away.",
     "topic": "vocab.family-friends",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 1,
     "partOfSpeech": "adjective"
   },
@@ -630,67 +585,8 @@
     "enAlternatives": [],
     "example": "Mum was worried because I was late.",
     "topic": "vocab.family-friends",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 3,
-    "partOfSpeech": "adjective"
-  },
-  {
-    "id": "v.nervous",
-    "en": "nervous",
-    "de": [
-      "nervös",
-      "aufgeregt"
-    ],
-    "enAlternatives": [
-      "excited"
-    ],
-    "example": "I’m always nervous before a test.",
-    "topic": "vocab.family-friends",
-    "unit": 1,
-    "difficulty": 3,
-    "partOfSpeech": "adjective"
-  },
-  {
-    "id": "v.proud",
-    "en": "proud",
-    "de": [
-      "stolz"
-    ],
-    "enAlternatives": [],
-    "example": "My parents are proud of me.",
-    "topic": "vocab.family-friends",
-    "unit": 1,
-    "difficulty": 4,
-    "partOfSpeech": "adjective"
-  },
-  {
-    "id": "v.friendly",
-    "en": "friendly",
-    "de": [
-      "freundlich"
-    ],
-    "enAlternatives": [
-      "kind",
-      "nice"
-    ],
-    "example": "Our new neighbours are very friendly.",
-    "topic": "vocab.family-friends",
-    "unit": 1,
-    "difficulty": 2,
-    "partOfSpeech": "adjective"
-  },
-  {
-    "id": "v.funny",
-    "en": "funny",
-    "de": [
-      "lustig",
-      "witzig"
-    ],
-    "enAlternatives": [],
-    "example": "Tom always tells funny stories.",
-    "topic": "vocab.family-friends",
-    "unit": 1,
-    "difficulty": 1,
     "partOfSpeech": "adjective"
   },
   {
@@ -705,20 +601,7 @@
     ],
     "example": "That’s very kind of you.",
     "topic": "vocab.family-friends",
-    "unit": 1,
-    "difficulty": 3,
-    "partOfSpeech": "adjective"
-  },
-  {
-    "id": "v.shy",
-    "en": "shy",
-    "de": [
-      "schüchtern"
-    ],
-    "enAlternatives": [],
-    "example": "My little sister is very shy.",
-    "topic": "vocab.family-friends",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 3,
     "partOfSpeech": "adjective"
   },
@@ -731,24 +614,9 @@
     "enAlternatives": [],
     "example": "We collected money for a charity.",
     "topic": "vocab.family-friends",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 4,
     "partOfSpeech": "noun"
-  },
-  {
-    "id": "v.raise-money",
-    "en": "to raise money",
-    "de": [
-      "Geld sammeln (für einen guten Zweck)"
-    ],
-    "enAlternatives": [
-      "to collect money"
-    ],
-    "example": "Our class wants to raise money for the animal shelter.",
-    "topic": "vocab.family-friends",
-    "unit": 1,
-    "difficulty": 5,
-    "partOfSpeech": "phrase"
   },
   {
     "id": "v.be-good-at",
@@ -759,21 +627,8 @@
     "enAlternatives": [],
     "example": "I’m good at maths.",
     "topic": "vocab.family-friends",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 2,
-    "partOfSpeech": "phrase"
-  },
-  {
-    "id": "v.be-interested-in",
-    "en": "to be interested in",
-    "de": [
-      "sich interessieren für"
-    ],
-    "enAlternatives": [],
-    "example": "Are you interested in history?",
-    "topic": "vocab.family-friends",
-    "unit": 1,
-    "difficulty": 4,
     "partOfSpeech": "phrase"
   },
   {
@@ -788,7 +643,7 @@
     ],
     "example": "Our neighbour has got a big dog.",
     "topic": "vocab.family-friends",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 3,
     "partOfSpeech": "noun"
   },
@@ -801,7 +656,7 @@
     "enAlternatives": [],
     "example": "When is your birthday?",
     "topic": "vocab.family-friends",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 1,
     "partOfSpeech": "noun"
   },
@@ -816,7 +671,7 @@
     ],
     "example": "I got a book as a birthday present.",
     "topic": "vocab.family-friends",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 2,
     "partOfSpeech": "noun"
   },
@@ -829,7 +684,7 @@
     "enAlternatives": [],
     "example": "I want to invite ten friends to my party.",
     "topic": "vocab.family-friends",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 3,
     "partOfSpeech": "verb"
   },
@@ -845,7 +700,7 @@
     ],
     "example": "You should apologise to your sister.",
     "topic": "vocab.family-friends",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 5,
     "partOfSpeech": "verb"
   },
@@ -858,7 +713,7 @@
     "enAlternatives": [],
     "example": "My hobby is drawing.",
     "topic": "vocab.free-time",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 1,
     "partOfSpeech": "noun"
   },
@@ -873,7 +728,7 @@
     ],
     "example": "My cousin plays the guitar in a band.",
     "topic": "vocab.free-time",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 2,
     "partOfSpeech": "phrase"
   },
@@ -886,7 +741,7 @@
     "enAlternatives": [],
     "example": "We go swimming on Saturdays.",
     "topic": "vocab.free-time",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 2,
     "partOfSpeech": "phrase"
   },
@@ -902,7 +757,7 @@
     ],
     "example": "I ride my bike to school.",
     "topic": "vocab.free-time",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 2,
     "partOfSpeech": "phrase"
   },
@@ -915,7 +770,7 @@
     "enAlternatives": [],
     "example": "I meet my friends in the park.",
     "topic": "vocab.free-time",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 2,
     "partOfSpeech": "verb"
   },
@@ -928,7 +783,7 @@
     "enAlternatives": [],
     "example": "My brother collects football cards.",
     "topic": "vocab.free-time",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 2,
     "partOfSpeech": "verb"
   },
@@ -941,7 +796,7 @@
     "enAlternatives": [],
     "example": "Can you draw a horse?",
     "topic": "vocab.free-time",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 2,
     "partOfSpeech": "verb"
   },
@@ -954,7 +809,7 @@
     "enAlternatives": [],
     "example": "We painted pictures in our art lesson.",
     "topic": "vocab.free-time",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 2,
     "partOfSpeech": "verb"
   },
@@ -967,7 +822,7 @@
     "enAlternatives": [],
     "example": "My sister loves to dance.",
     "topic": "vocab.free-time",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 1,
     "partOfSpeech": "verb"
   },
@@ -980,7 +835,7 @@
     "enAlternatives": [],
     "example": "We sang songs at the party.",
     "topic": "vocab.free-time",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 1,
     "partOfSpeech": "verb"
   },
@@ -995,7 +850,7 @@
     ],
     "example": "Let’s play a game!",
     "topic": "vocab.free-time",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 1,
     "partOfSpeech": "noun"
   },
@@ -1008,7 +863,7 @@
     "enAlternatives": [],
     "example": "We play board games on rainy days.",
     "topic": "vocab.free-time",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 3,
     "partOfSpeech": "noun"
   },
@@ -1023,7 +878,7 @@
     "enAlternatives": [],
     "example": "I’m in the chess club at school.",
     "topic": "vocab.free-time",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 2,
     "partOfSpeech": "noun"
   },
@@ -1038,7 +893,7 @@
     ],
     "example": "I practise the piano every day.",
     "topic": "vocab.free-time",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 3,
     "partOfSpeech": "verb"
   },
@@ -1054,7 +909,7 @@
     ],
     "example": "Let’s go to the cinema tonight.",
     "topic": "vocab.free-time",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 1,
     "partOfSpeech": "noun"
   },
@@ -1069,7 +924,7 @@
     ],
     "example": "The film was really exciting.",
     "topic": "vocab.free-time",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 1,
     "partOfSpeech": "noun"
   },
@@ -1083,7 +938,7 @@
     "enAlternatives": [],
     "example": "The football match was very exciting.",
     "topic": "vocab.free-time",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 3,
     "partOfSpeech": "adjective"
   },
@@ -1096,24 +951,9 @@
     "enAlternatives": [],
     "example": "The book was a bit boring.",
     "topic": "vocab.free-time",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 2,
     "partOfSpeech": "adjective"
-  },
-  {
-    "id": "v.relax",
-    "en": "to relax",
-    "de": [
-      "sich entspannen"
-    ],
-    "enAlternatives": [
-      "to chill"
-    ],
-    "example": "I relax on the sofa after school.",
-    "topic": "vocab.free-time",
-    "unit": 1,
-    "difficulty": 3,
-    "partOfSpeech": "verb"
   },
   {
     "id": "v.holiday",
@@ -1128,7 +968,7 @@
     ],
     "example": "We went to Spain on holiday.",
     "topic": "vocab.free-time",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 2,
     "partOfSpeech": "noun"
   },
@@ -1141,7 +981,7 @@
     "enAlternatives": [],
     "example": "What are you doing at the weekend?",
     "topic": "vocab.free-time",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 1,
     "partOfSpeech": "noun"
   },
@@ -1157,7 +997,7 @@
     ],
     "example": "I took lots of photos at the beach.",
     "topic": "vocab.free-time",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 3,
     "partOfSpeech": "phrase"
   },
@@ -1170,7 +1010,7 @@
     "enAlternatives": [],
     "example": "Let’s go shopping on Saturday.",
     "topic": "vocab.free-time",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 2,
     "partOfSpeech": "phrase"
   },
@@ -1186,23 +1026,9 @@
     ],
     "example": "What do you do in your free time?",
     "topic": "vocab.free-time",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 2,
     "partOfSpeech": "noun"
-  },
-  {
-    "id": "v.join",
-    "en": "to join",
-    "de": [
-      "beitreten",
-      "mitmachen bei"
-    ],
-    "enAlternatives": [],
-    "example": "I want to join the drama club.",
-    "topic": "vocab.free-time",
-    "unit": 1,
-    "difficulty": 4,
-    "partOfSpeech": "verb"
   },
   {
     "id": "v.instrument",
@@ -1213,7 +1039,7 @@
     "enAlternatives": [],
     "example": "Do you play an instrument?",
     "topic": "vocab.free-time",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 2,
     "partOfSpeech": "noun"
   },
@@ -1226,22 +1052,9 @@
     "enAlternatives": [],
     "example": "The party was great fun.",
     "topic": "vocab.free-time",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 1,
     "partOfSpeech": "noun"
-  },
-  {
-    "id": "v.enjoy",
-    "en": "to enjoy",
-    "de": [
-      "genießen"
-    ],
-    "enAlternatives": [],
-    "example": "I really enjoyed the trip.",
-    "topic": "vocab.free-time",
-    "unit": 1,
-    "difficulty": 3,
-    "partOfSpeech": "verb"
   },
   {
     "id": "v.flea-market",
@@ -1252,7 +1065,7 @@
     "enAlternatives": [],
     "example": "We sold old toys at the flea market.",
     "topic": "vocab.free-time",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 4,
     "partOfSpeech": "noun"
   },
@@ -1265,23 +1078,9 @@
     "enAlternatives": [],
     "example": "Grandma bakes the best cakes.",
     "topic": "vocab.free-time",
-    "unit": 1,
+    "unit": 0,
     "difficulty": 2,
     "partOfSpeech": "verb"
-  },
-  {
-    "id": "v.subject",
-    "en": "subject",
-    "de": [
-      "Fach",
-      "Schulfach"
-    ],
-    "enAlternatives": [],
-    "example": "My favourite subject is art.",
-    "topic": "vocab.school",
-    "unit": 2,
-    "difficulty": 2,
-    "partOfSpeech": "noun"
   },
   {
     "id": "v.timetable",
@@ -1294,7 +1093,7 @@
     ],
     "example": "Look at the timetable. What’s our next lesson?",
     "topic": "vocab.school",
-    "unit": 2,
+    "unit": 0,
     "difficulty": 2,
     "partOfSpeech": "noun"
   },
@@ -1311,22 +1110,7 @@
     ],
     "example": "The first lesson starts at eight o’clock.",
     "topic": "vocab.school",
-    "unit": 2,
-    "difficulty": 2,
-    "partOfSpeech": "noun"
-  },
-  {
-    "id": "v.break",
-    "en": "break",
-    "de": [
-      "Pause"
-    ],
-    "enAlternatives": [
-      "recess"
-    ],
-    "example": "We play football in the break.",
-    "topic": "vocab.school",
-    "unit": 2,
+    "unit": 0,
     "difficulty": 2,
     "partOfSpeech": "noun"
   },
@@ -1339,7 +1123,7 @@
     "enAlternatives": [],
     "example": "I always do my homework after lunch.",
     "topic": "vocab.school",
-    "unit": 2,
+    "unit": 0,
     "difficulty": 1,
     "partOfSpeech": "noun"
   },
@@ -1354,7 +1138,7 @@
     ],
     "example": "Write the new words in your exercise book.",
     "topic": "vocab.school",
-    "unit": 2,
+    "unit": 0,
     "difficulty": 2,
     "partOfSpeech": "noun"
   },
@@ -1368,7 +1152,7 @@
     "enAlternatives": [],
     "example": "My pencil case is in my school bag.",
     "topic": "vocab.school",
-    "unit": 2,
+    "unit": 0,
     "difficulty": 1,
     "partOfSpeech": "noun"
   },
@@ -1383,7 +1167,7 @@
     ],
     "example": "Can I borrow your rubber?",
     "topic": "vocab.school",
-    "unit": 2,
+    "unit": 0,
     "difficulty": 2,
     "partOfSpeech": "noun"
   },
@@ -1396,7 +1180,7 @@
     "enAlternatives": [],
     "example": "You need a ruler for this exercise.",
     "topic": "vocab.school",
-    "unit": 2,
+    "unit": 0,
     "difficulty": 2,
     "partOfSpeech": "noun"
   },
@@ -1409,7 +1193,7 @@
     "enAlternatives": [],
     "example": "Our classroom is on the second floor.",
     "topic": "vocab.school",
-    "unit": 2,
+    "unit": 0,
     "difficulty": 1,
     "partOfSpeech": "noun"
   },
@@ -1423,7 +1207,7 @@
     "enAlternatives": [],
     "example": "Our English teacher is from Scotland.",
     "topic": "vocab.school",
-    "unit": 2,
+    "unit": 0,
     "difficulty": 1,
     "partOfSpeech": "noun"
   },
@@ -1442,7 +1226,7 @@
     ],
     "example": "The headteacher spoke to all the pupils.",
     "topic": "vocab.school",
-    "unit": 2,
+    "unit": 0,
     "difficulty": 4,
     "partOfSpeech": "noun"
   },
@@ -1458,7 +1242,7 @@
     ],
     "example": "Many British pupils wear a uniform.",
     "topic": "vocab.school",
-    "unit": 2,
+    "unit": 0,
     "difficulty": 3,
     "partOfSpeech": "noun"
   },
@@ -1474,52 +1258,7 @@
     ],
     "example": "There are 28 pupils in my class.",
     "topic": "vocab.school",
-    "unit": 2,
-    "difficulty": 2,
-    "partOfSpeech": "noun"
-  },
-  {
-    "id": "v.maths",
-    "en": "maths",
-    "de": [
-      "Mathe",
-      "Mathematik"
-    ],
-    "enAlternatives": [
-      "math",
-      "mathematics"
-    ],
-    "example": "We have maths on Monday and Thursday.",
-    "topic": "vocab.school",
-    "unit": 2,
-    "difficulty": 1,
-    "partOfSpeech": "noun"
-  },
-  {
-    "id": "v.science",
-    "en": "science",
-    "de": [
-      "Naturwissenschaften"
-    ],
-    "enAlternatives": [
-      "sciences"
-    ],
-    "example": "In science we did an experiment with water.",
-    "topic": "vocab.school",
-    "unit": 2,
-    "difficulty": 3,
-    "partOfSpeech": "noun"
-  },
-  {
-    "id": "v.history",
-    "en": "history",
-    "de": [
-      "Geschichte (Schulfach)"
-    ],
-    "enAlternatives": [],
-    "example": "In history we learn about the Romans.",
-    "topic": "vocab.school",
-    "unit": 2,
+    "unit": 0,
     "difficulty": 2,
     "partOfSpeech": "noun"
   },
@@ -1533,36 +1272,7 @@
     "enAlternatives": [],
     "example": "In geography we learnt about rivers.",
     "topic": "vocab.school",
-    "unit": 2,
-    "difficulty": 3,
-    "partOfSpeech": "noun"
-  },
-  {
-    "id": "v.art",
-    "en": "art",
-    "de": [
-      "Kunst"
-    ],
-    "enAlternatives": [],
-    "example": "We painted pictures of animals in art.",
-    "topic": "vocab.school",
-    "unit": 2,
-    "difficulty": 1,
-    "partOfSpeech": "noun"
-  },
-  {
-    "id": "v.pe",
-    "en": "PE",
-    "de": [
-      "Sport (Schulfach)"
-    ],
-    "enAlternatives": [
-      "P.E.",
-      "physical education"
-    ],
-    "example": "We play basketball in PE.",
-    "topic": "vocab.school",
-    "unit": 2,
+    "unit": 0,
     "difficulty": 3,
     "partOfSpeech": "noun"
   },
@@ -1577,7 +1287,7 @@
     ],
     "example": "I want to learn Spanish.",
     "topic": "vocab.school",
-    "unit": 2,
+    "unit": 0,
     "difficulty": 1,
     "partOfSpeech": "verb"
   },
@@ -1590,7 +1300,7 @@
     "enAlternatives": [],
     "example": "Can you explain the task again, please?",
     "topic": "vocab.school",
-    "unit": 2,
+    "unit": 0,
     "difficulty": 3,
     "partOfSpeech": "verb"
   },
@@ -1606,7 +1316,7 @@
     ],
     "example": "We’ve got an English test on Friday.",
     "topic": "vocab.school",
-    "unit": 2,
+    "unit": 0,
     "difficulty": 2,
     "partOfSpeech": "noun"
   },
@@ -1621,7 +1331,7 @@
     ],
     "example": "I got a good mark in my English test.",
     "topic": "vocab.school",
-    "unit": 2,
+    "unit": 0,
     "difficulty": 3,
     "partOfSpeech": "noun"
   },
@@ -1635,7 +1345,7 @@
     "enAlternatives": [],
     "example": "Hurry up, or we’ll be late!",
     "topic": "vocab.school",
-    "unit": 2,
+    "unit": 0,
     "difficulty": 2,
     "partOfSpeech": "phrase"
   },
@@ -1651,7 +1361,7 @@
     ],
     "example": "Please hand in your homework on Friday.",
     "topic": "vocab.school",
-    "unit": 2,
+    "unit": 0,
     "difficulty": 4,
     "partOfSpeech": "verb"
   },
@@ -1668,7 +1378,7 @@
     ],
     "example": "We eat lunch in the canteen.",
     "topic": "vocab.school",
-    "unit": 2,
+    "unit": 0,
     "difficulty": 3,
     "partOfSpeech": "noun"
   },
@@ -1683,7 +1393,7 @@
     ],
     "example": "The pupils are playing in the playground.",
     "topic": "vocab.school",
-    "unit": 2,
+    "unit": 0,
     "difficulty": 2,
     "partOfSpeech": "noun"
   },
@@ -1699,7 +1409,7 @@
     ],
     "example": "Can you answer the question?",
     "topic": "vocab.school",
-    "unit": 2,
+    "unit": 0,
     "difficulty": 2,
     "partOfSpeech": "verb"
   },
@@ -1712,7 +1422,7 @@
     "enAlternatives": [],
     "example": "Can I ask a question?",
     "topic": "vocab.school",
-    "unit": 2,
+    "unit": 0,
     "difficulty": 1,
     "partOfSpeech": "noun"
   },
@@ -1725,7 +1435,7 @@
     "enAlternatives": [],
     "example": "Look for the word in a dictionary.",
     "topic": "vocab.school",
-    "unit": 2,
+    "unit": 0,
     "difficulty": 3,
     "partOfSpeech": "noun"
   },
@@ -1738,7 +1448,7 @@
     "enAlternatives": [],
     "example": "I looked up the word online.",
     "topic": "vocab.school",
-    "unit": 2,
+    "unit": 0,
     "difficulty": 4,
     "partOfSpeech": "verb"
   },
@@ -1754,7 +1464,7 @@
     ],
     "example": "The first exercise was easy.",
     "topic": "vocab.school",
-    "unit": 2,
+    "unit": 0,
     "difficulty": 1,
     "partOfSpeech": "adjective"
   },
@@ -1770,9 +1480,3928 @@
     ],
     "example": "This question is really difficult.",
     "topic": "vocab.school",
-    "unit": 2,
+    "unit": 0,
     "difficulty": 2,
     "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.past",
+    "en": "past",
+    "de": [
+      "Vergangenheit"
+    ],
+    "enAlternatives": [],
+    "example": "In the past, there were no mobile phones.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.feeling",
+    "en": "feeling",
+    "de": [
+      "Gefühl"
+    ],
+    "enAlternatives": [],
+    "example": "I had a strange feeling before the match.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.that",
+    "en": "that",
+    "de": [
+      "der",
+      "die",
+      "das",
+      "dem",
+      "den (Relativpronomen)"
+    ],
+    "enAlternatives": [],
+    "example": "This is the jacket that I got for my birthday.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 4,
+    "partOfSpeech": "other"
+  },
+  {
+    "id": "v.caught-on-camera",
+    "en": "caught on camera",
+    "de": [
+      "ertappt",
+      "mit der Kamera festgehalten"
+    ],
+    "enAlternatives": [],
+    "example": "The thief was caught on camera.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 4,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.embarrassing",
+    "en": "embarrassing",
+    "de": [
+      "peinlich"
+    ],
+    "enAlternatives": [],
+    "example": "My dad sang at my party. It was so embarrassing!",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 4,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.end-up",
+    "en": "to end up",
+    "de": [
+      "enden",
+      "landen"
+    ],
+    "enAlternatives": [],
+    "example": "We got lost and ended up at the train station.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 4,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.yearbook",
+    "en": "yearbook",
+    "de": [
+      "Jahrbuch"
+    ],
+    "enAlternatives": [],
+    "example": "There is a funny photo of me in the yearbook.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.round-of-boxing",
+    "en": "round of boxing",
+    "de": [
+      "Boxrunde"
+    ],
+    "enAlternatives": [],
+    "example": "After one round of boxing, Leo was really tired.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 4,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.nose",
+    "en": "nose",
+    "de": [
+      "Nase"
+    ],
+    "enAlternatives": [],
+    "example": "My nose is cold.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.eye",
+    "en": "eye",
+    "de": [
+      "Auge"
+    ],
+    "enAlternatives": [],
+    "example": "My cat has got green eyes.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.lovebirds",
+    "en": "lovebirds",
+    "de": [
+      "Turteltauben"
+    ],
+    "enAlternatives": [],
+    "example": "Look at the two lovebirds on the bench!",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 4,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.lie",
+    "en": "to lie",
+    "de": [
+      "lügen"
+    ],
+    "enAlternatives": [],
+    "example": "Don’t lie to me. Where were you?",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.trip",
+    "en": "trip",
+    "de": [
+      "Trip",
+      "Reise",
+      "Ausflug",
+      "Fahrt"
+    ],
+    "enAlternatives": [],
+    "example": "Our class went on a trip to the zoo.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.guy",
+    "en": "guy",
+    "de": [
+      "Typ",
+      "Kerl",
+      "Leute (Plural)"
+    ],
+    "enAlternatives": [],
+    "example": "The guy at the bus stop asked me the way.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.himself",
+    "en": "himself",
+    "de": [
+      "(er) selbst",
+      "sich (selbst)"
+    ],
+    "enAlternatives": [],
+    "example": "Tom made the cake himself.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 4,
+    "partOfSpeech": "other"
+  },
+  {
+    "id": "v.shy",
+    "en": "shy",
+    "de": [
+      "schüchtern"
+    ],
+    "enAlternatives": [],
+    "example": "My little sister is very shy.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.embarrassed",
+    "en": "embarrassed",
+    "de": [
+      "verlegen"
+    ],
+    "enAlternatives": [],
+    "example": "I was embarrassed when I fell off my chair.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 4,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.proud",
+    "en": "proud",
+    "de": [
+      "stolz",
+      "stolz auf"
+    ],
+    "enAlternatives": [
+      "proud of"
+    ],
+    "example": "My parents are proud of me.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 4,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.american",
+    "en": "American",
+    "de": [
+      "amerikanisch",
+      "Amerikaner",
+      "Amerikanerin"
+    ],
+    "enAlternatives": [],
+    "example": "My new pen friend is American.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.report",
+    "en": "report",
+    "de": [
+      "Bericht",
+      "Meldung"
+    ],
+    "enAlternatives": [],
+    "example": "We wrote a report about our school trip.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.during",
+    "en": "during",
+    "de": [
+      "während"
+    ],
+    "enAlternatives": [],
+    "example": "I fell asleep during the film.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 4,
+    "partOfSpeech": "other"
+  },
+  {
+    "id": "v.highlight",
+    "en": "highlight",
+    "de": [
+      "Highlight",
+      "Höhepunkt"
+    ],
+    "enAlternatives": [],
+    "example": "The highlight of the trip was the boat tour.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.confident",
+    "en": "confident",
+    "de": [
+      "zuversichtlich",
+      "selbstbewusst",
+      "selbstsicher"
+    ],
+    "enAlternatives": [],
+    "example": "She is confident when she speaks English.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 4,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.brave",
+    "en": "brave",
+    "de": [
+      "tapfer",
+      "mutig"
+    ],
+    "enAlternatives": [],
+    "example": "The brave girl helped the little boy out of the water.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.friendly",
+    "en": "friendly",
+    "de": [
+      "freundlich",
+      "nett"
+    ],
+    "enAlternatives": [],
+    "example": "Our new neighbours are very friendly.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.unfriendly",
+    "en": "unfriendly",
+    "de": [
+      "unfreundlich"
+    ],
+    "enAlternatives": [],
+    "example": "The man in the shop was very unfriendly.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.funny",
+    "en": "funny",
+    "de": [
+      "lustig",
+      "witzig"
+    ],
+    "enAlternatives": [],
+    "example": "Tom always tells funny stories.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 1,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.lucky",
+    "en": "lucky",
+    "de": [
+      "Glück haben"
+    ],
+    "enAlternatives": [],
+    "example": "We were lucky. The bus was late too.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.happy",
+    "en": "happy",
+    "de": [
+      "glücklich",
+      "froh"
+    ],
+    "enAlternatives": [],
+    "example": "I’m happy that you’re here.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 1,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.the-best",
+    "en": "the best",
+    "de": [
+      "der, die, das Beste"
+    ],
+    "enAlternatives": [],
+    "example": "This is the best day of my life.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "other"
+  },
+  {
+    "id": "v.ago",
+    "en": "ago",
+    "de": [
+      "vor (zeitlich)"
+    ],
+    "enAlternatives": [],
+    "example": "We moved to Bremen two years ago.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "adverb"
+  },
+  {
+    "id": "v.raise-money",
+    "en": "to raise money",
+    "de": [
+      "Geld sammeln"
+    ],
+    "enAlternatives": [],
+    "example": "Our class wants to raise money for the animal shelter.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 5,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.in-need",
+    "en": "in need",
+    "de": [
+      "bedürftig",
+      "in Not"
+    ],
+    "enAlternatives": [],
+    "example": "We collected toys for children in need.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 4,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.also",
+    "en": "also",
+    "de": [
+      "auch"
+    ],
+    "enAlternatives": [],
+    "example": "My sister also plays the piano.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 1,
+    "partOfSpeech": "adverb"
+  },
+  {
+    "id": "v.thats-how",
+    "en": "that's how",
+    "de": [
+      "so",
+      "auf diese Weise"
+    ],
+    "enAlternatives": [
+      "that is how"
+    ],
+    "example": "We sold cakes. That’s how we raised the money.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 4,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.noticeboard",
+    "en": "noticeboard",
+    "de": [
+      "schwarzes Brett"
+    ],
+    "enAlternatives": [],
+    "example": "The new timetable is on the noticeboard.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 4,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.month",
+    "en": "month",
+    "de": [
+      "Monat"
+    ],
+    "enAlternatives": [],
+    "example": "My birthday is next month.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.in-the-end",
+    "en": "in the end",
+    "de": [
+      "schließlich",
+      "zum Schluss"
+    ],
+    "enAlternatives": [],
+    "example": "In the end, we won the match.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.real",
+    "en": "real",
+    "de": [
+      "echt",
+      "richtig",
+      "wirklich"
+    ],
+    "enAlternatives": [],
+    "example": "Is that a real diamond?",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.collection",
+    "en": "collection",
+    "de": [
+      "Kollektion",
+      "Sammlung"
+    ],
+    "enAlternatives": [],
+    "example": "My uncle has got a big stamp collection.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.i-cant-wait-till-next-time",
+    "en": "I can't wait till next time.",
+    "de": [
+      "Ich kann es bis zum nächsten Mal kaum erwarten."
+    ],
+    "enAlternatives": [
+      "I can't wait until next time."
+    ],
+    "example": "The party was great. I can’t wait till next time!",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 4,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.the-next-day",
+    "en": "the next day",
+    "de": [
+      "am nächsten Tag"
+    ],
+    "enAlternatives": [],
+    "example": "We went to the beach. The next day it rained.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.yesterday",
+    "en": "yesterday",
+    "de": [
+      "gestern"
+    ],
+    "enAlternatives": [],
+    "example": "Yesterday I stayed at home all day.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 1,
+    "partOfSpeech": "adverb"
+  },
+  {
+    "id": "v.pyjamas",
+    "en": "pyjamas",
+    "de": [
+      "Schlafanzug"
+    ],
+    "enAlternatives": [],
+    "example": "I put on my pyjamas and went to bed.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.enjoy",
+    "en": "to enjoy",
+    "de": [
+      "genießen",
+      "sich freuen an"
+    ],
+    "enAlternatives": [],
+    "example": "I really enjoyed the trip.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.comment",
+    "en": "comment",
+    "de": [
+      "Kommentar"
+    ],
+    "enAlternatives": [],
+    "example": "Thanks for your nice comment on my photo.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.turn-off",
+    "en": "to turn off",
+    "de": [
+      "abschalten",
+      "ausschalten"
+    ],
+    "enAlternatives": [],
+    "example": "Please turn off your phone in the cinema.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.hard",
+    "en": "hard",
+    "de": [
+      "hart",
+      "schwer",
+      "schwierig"
+    ],
+    "enAlternatives": [],
+    "example": "The test was really hard.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.for",
+    "en": "for",
+    "de": [
+      "… lang (Zeitdauer)"
+    ],
+    "enAlternatives": [],
+    "example": "We waited for two hours.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "other"
+  },
+  {
+    "id": "v.think-of",
+    "en": "to think of",
+    "de": [
+      "sich ausdenken",
+      "sich einfallen lassen"
+    ],
+    "enAlternatives": [],
+    "example": "We have to think of a name for our team.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 4,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.nervous",
+    "en": "nervous",
+    "de": [
+      "nervös",
+      "aufgeregt"
+    ],
+    "enAlternatives": [],
+    "example": "I’m always nervous before a test.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.sale",
+    "en": "sale",
+    "de": [
+      "Verkauf"
+    ],
+    "enAlternatives": [],
+    "example": "We had a cake sale at school.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.keep-going",
+    "en": "to keep going",
+    "de": [
+      "aufrechterhalten",
+      "weitermachen"
+    ],
+    "enAlternatives": [],
+    "example": "I was tired, but I kept going.",
+    "topic": "vocab.gl2-u1a",
+    "unit": 1,
+    "difficulty": 5,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.coach",
+    "en": "coach",
+    "de": [
+      "Reisebus",
+      "Trainer",
+      "Trainerin"
+    ],
+    "enAlternatives": [],
+    "example": "We went to London by coach.",
+    "topic": "vocab.gl2-u1b",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.someone",
+    "en": "someone",
+    "de": [
+      "jemand"
+    ],
+    "enAlternatives": [],
+    "example": "Someone is at the door.",
+    "topic": "vocab.gl2-u1b",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "other"
+  },
+  {
+    "id": "v.missing",
+    "en": "missing",
+    "de": [
+      "fehlend",
+      "verschwunden"
+    ],
+    "enAlternatives": [],
+    "example": "My bike is missing!",
+    "topic": "vocab.gl2-u1b",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.solution",
+    "en": "solution",
+    "de": [
+      "Lösung"
+    ],
+    "enAlternatives": [],
+    "example": "We found a solution to the problem.",
+    "topic": "vocab.gl2-u1b",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.anonymous",
+    "en": "anonymous",
+    "de": [
+      "anonym"
+    ],
+    "enAlternatives": [],
+    "example": "Someone sent an anonymous letter to the police.",
+    "topic": "vocab.gl2-u1b",
+    "unit": 1,
+    "difficulty": 4,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.police",
+    "en": "police",
+    "de": [
+      "Polizei"
+    ],
+    "enAlternatives": [],
+    "example": "The police are looking for the thief.",
+    "topic": "vocab.gl2-u1b",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.arrest",
+    "en": "to arrest",
+    "de": [
+      "festnehmen",
+      "verhaften"
+    ],
+    "enAlternatives": [],
+    "example": "The police arrested the man at the station.",
+    "topic": "vocab.gl2-u1b",
+    "unit": 1,
+    "difficulty": 4,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.what-the-man-looked-like",
+    "en": "what the man looked like",
+    "de": [
+      "wie der Mann aussah"
+    ],
+    "enAlternatives": [],
+    "example": "Can you tell me what the man looked like?",
+    "topic": "vocab.gl2-u1b",
+    "unit": 1,
+    "difficulty": 5,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.taxi",
+    "en": "taxi",
+    "de": [
+      "Taxi"
+    ],
+    "enAlternatives": [],
+    "example": "We took a taxi to the airport.",
+    "topic": "vocab.gl2-u1b",
+    "unit": 1,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.driver",
+    "en": "driver",
+    "de": [
+      "Fahrer",
+      "Fahrerin"
+    ],
+    "enAlternatives": [],
+    "example": "The bus driver said hello to everyone.",
+    "topic": "vocab.gl2-u1b",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.mechanic",
+    "en": "mechanic",
+    "de": [
+      "Mechaniker",
+      "Mechanikerin"
+    ],
+    "enAlternatives": [],
+    "example": "The mechanic repaired our car.",
+    "topic": "vocab.gl2-u1b",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.farmer",
+    "en": "farmer",
+    "de": [
+      "Farmer",
+      "Farmerin",
+      "Landwirt",
+      "Landwirtin"
+    ],
+    "enAlternatives": [],
+    "example": "The farmer has got a lot of cows.",
+    "topic": "vocab.gl2-u1b",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.postman",
+    "en": "postman",
+    "de": [
+      "Briefträger"
+    ],
+    "enAlternatives": [],
+    "example": "The postman brings our letters every morning.",
+    "topic": "vocab.gl2-u1b",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.clue",
+    "en": "clue",
+    "de": [
+      "Hinweis",
+      "Spur"
+    ],
+    "enAlternatives": [],
+    "example": "The detective found an important clue.",
+    "topic": "vocab.gl2-u1b",
+    "unit": 1,
+    "difficulty": 4,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.all-day",
+    "en": "all day",
+    "de": [
+      "den ganzen Tag"
+    ],
+    "enAlternatives": [],
+    "example": "It rained all day.",
+    "topic": "vocab.gl2-u1b",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.singer",
+    "en": "singer",
+    "de": [
+      "Sänger",
+      "Sängerin"
+    ],
+    "enAlternatives": [],
+    "example": "She wants to be a singer in a band.",
+    "topic": "vocab.gl2-u1b",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.dream",
+    "en": "dream",
+    "de": [
+      "Traum"
+    ],
+    "enAlternatives": [],
+    "example": "Last night I had a strange dream.",
+    "topic": "vocab.gl2-u1b",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.challenge",
+    "en": "challenge",
+    "de": [
+      "Herausforderung"
+    ],
+    "enAlternatives": [],
+    "example": "The long walk was a real challenge.",
+    "topic": "vocab.gl2-u1b",
+    "unit": 1,
+    "difficulty": 4,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.course",
+    "en": "course",
+    "de": [
+      "Kurs"
+    ],
+    "enAlternatives": [],
+    "example": "I’m doing a swimming course.",
+    "topic": "vocab.gl2-u1b",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.mountain",
+    "en": "mountain",
+    "de": [
+      "Berg"
+    ],
+    "enAlternatives": [],
+    "example": "We climbed a high mountain in the holidays.",
+    "topic": "vocab.gl2-u1b",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.forest",
+    "en": "forest",
+    "de": [
+      "Wald"
+    ],
+    "enAlternatives": [],
+    "example": "We went for a walk in the forest.",
+    "topic": "vocab.gl2-u1b",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.adventure",
+    "en": "adventure",
+    "de": [
+      "Abenteuer"
+    ],
+    "enAlternatives": [],
+    "example": "The weekend was a big adventure.",
+    "topic": "vocab.gl2-u1b",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.walking",
+    "en": "walking",
+    "de": [
+      "Wandern"
+    ],
+    "enAlternatives": [],
+    "example": "My parents love walking in the mountains.",
+    "topic": "vocab.gl2-u1b",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.climbing",
+    "en": "climbing",
+    "de": [
+      "Klettern"
+    ],
+    "enAlternatives": [],
+    "example": "Climbing is my favourite sport.",
+    "topic": "vocab.gl2-u1b",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.gorge-scrambling",
+    "en": "gorge scrambling",
+    "de": [
+      "Schluchtenklettern"
+    ],
+    "enAlternatives": [],
+    "example": "Gorge scrambling is wet and exciting.",
+    "topic": "vocab.gl2-u1b",
+    "unit": 1,
+    "difficulty": 5,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.route",
+    "en": "route",
+    "de": [
+      "Strecke",
+      "Route"
+    ],
+    "enAlternatives": [],
+    "example": "This route is shorter.",
+    "topic": "vocab.gl2-u1b",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.than",
+    "en": "than",
+    "de": [
+      "als (bei Vergleichen)"
+    ],
+    "enAlternatives": [],
+    "example": "My brother is taller than me.",
+    "topic": "vocab.gl2-u1b",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "other"
+  },
+  {
+    "id": "v.the-worst",
+    "en": "the worst",
+    "de": [
+      "der, die, das Schlimmste",
+      "der, die, das Schlechteste"
+    ],
+    "enAlternatives": [],
+    "example": "That was the worst day of the holidays.",
+    "topic": "vocab.gl2-u1b",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "other"
+  },
+  {
+    "id": "v.climb",
+    "en": "to climb",
+    "de": [
+      "klettern",
+      "besteigen"
+    ],
+    "enAlternatives": [],
+    "example": "Let’s climb that tree!",
+    "topic": "vocab.gl2-u1b",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.separate",
+    "en": "separate",
+    "de": [
+      "separat",
+      "getrennt",
+      "verschieden"
+    ],
+    "enAlternatives": [],
+    "example": "Boys and girls sleep in separate rooms.",
+    "topic": "vocab.gl2-u1b",
+    "unit": 1,
+    "difficulty": 4,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.celtic",
+    "en": "Celtic",
+    "de": [
+      "keltisch"
+    ],
+    "enAlternatives": [],
+    "example": "We saw old Celtic stones on our trip.",
+    "topic": "vocab.gl2-u1b",
+    "unit": 1,
+    "difficulty": 5,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.welsh",
+    "en": "Welsh",
+    "de": [
+      "walisisch",
+      "Waliser",
+      "Waliserin"
+    ],
+    "enAlternatives": [],
+    "example": "Welsh is a very old language.",
+    "topic": "vocab.gl2-u1b",
+    "unit": 1,
+    "difficulty": 4,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.low",
+    "en": "low",
+    "de": [
+      "niedrig"
+    ],
+    "enAlternatives": [],
+    "example": "The wall is very low.",
+    "topic": "vocab.gl2-u1b",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.tall",
+    "en": "tall",
+    "de": [
+      "groß",
+      "hoch"
+    ],
+    "enAlternatives": [],
+    "example": "My dad is very tall.",
+    "topic": "vocab.gl2-u1b",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.high",
+    "en": "high",
+    "de": [
+      "hoch",
+      "groß"
+    ],
+    "enAlternatives": [],
+    "example": "The mountain is 1,000 metres high.",
+    "topic": "vocab.gl2-u1b",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.amazing",
+    "en": "amazing",
+    "de": [
+      "unglaublich",
+      "toll",
+      "erstaunlich"
+    ],
+    "enAlternatives": [],
+    "example": "The view from the top was amazing.",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.planet",
+    "en": "planet",
+    "de": [
+      "Planet"
+    ],
+    "enAlternatives": [],
+    "example": "Mars is a red planet.",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.sheep",
+    "en": "sheep",
+    "de": [
+      "Schaf",
+      "Schafe"
+    ],
+    "enAlternatives": [],
+    "example": "There were hundreds of sheep in the field.",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.sign",
+    "en": "sign",
+    "de": [
+      "Zeichen",
+      "Schild"
+    ],
+    "enAlternatives": [],
+    "example": "The sign says that dogs must stay outside.",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.road",
+    "en": "road",
+    "de": [
+      "Straße"
+    ],
+    "enAlternatives": [],
+    "example": "Be careful when you cross the road.",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.soon",
+    "en": "soon",
+    "de": [
+      "bald"
+    ],
+    "enAlternatives": [],
+    "example": "See you soon!",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "adverb"
+  },
+  {
+    "id": "v.field",
+    "en": "field",
+    "de": [
+      "Feld",
+      "Spielfeld",
+      "Wiese",
+      "Weide",
+      "Acker"
+    ],
+    "enAlternatives": [],
+    "example": "The cows are in the field.",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.welcome-greeting",
+    "en": "Welcome!",
+    "de": [
+      "Willkommen!"
+    ],
+    "enAlternatives": [
+      "welcome"
+    ],
+    "example": "Welcome to our school!",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 1,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.instructor",
+    "en": "instructor",
+    "de": [
+      "Lehrer",
+      "Lehrerin",
+      "Betreuer",
+      "Betreuerin"
+    ],
+    "enAlternatives": [],
+    "example": "Our climbing instructor was really nice.",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 4,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.few",
+    "en": "few",
+    "de": [
+      "wenige"
+    ],
+    "enAlternatives": [],
+    "example": "Only a few pupils came to the meeting.",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "other"
+  },
+  {
+    "id": "v.meal",
+    "en": "meal",
+    "de": [
+      "Mahlzeit",
+      "Essen"
+    ],
+    "enAlternatives": [],
+    "example": "Breakfast is my favourite meal.",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.a-bit",
+    "en": "a bit",
+    "de": [
+      "ein bisschen"
+    ],
+    "enAlternatives": [],
+    "example": "I’m a bit tired.",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.cold",
+    "en": "cold",
+    "de": [
+      "kalt"
+    ],
+    "enAlternatives": [],
+    "example": "It’s very cold outside today.",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 1,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.torch",
+    "en": "torch",
+    "de": [
+      "Taschenlampe",
+      "Fackel"
+    ],
+    "enAlternatives": [],
+    "example": "Take a torch. It’s dark outside.",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 4,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.go-for-a-walk",
+    "en": "to go for a walk",
+    "de": [
+      "spazieren gehen"
+    ],
+    "enAlternatives": [],
+    "example": "Let’s go for a walk after lunch.",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.the-dark",
+    "en": "the dark",
+    "de": [
+      "Dunkelheit"
+    ],
+    "enAlternatives": [],
+    "example": "My little brother is afraid of the dark.",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.noise",
+    "en": "noise",
+    "de": [
+      "Lärm",
+      "Geräusch"
+    ],
+    "enAlternatives": [],
+    "example": "What was that noise?",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.dark",
+    "en": "dark",
+    "de": [
+      "dunkel"
+    ],
+    "enAlternatives": [],
+    "example": "It gets dark early in winter.",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.night-walk",
+    "en": "night walk",
+    "de": [
+      "Nachtwanderung"
+    ],
+    "enAlternatives": [],
+    "example": "On our class trip we went on a night walk.",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.against",
+    "en": "against",
+    "de": [
+      "gegen"
+    ],
+    "enAlternatives": [],
+    "example": "We played against a team from Hamburg.",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "other"
+  },
+  {
+    "id": "v.be-asleep",
+    "en": "to be asleep",
+    "de": [
+      "schlafen"
+    ],
+    "enAlternatives": [],
+    "example": "Be quiet! The baby is asleep.",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.tiptoe",
+    "en": "to tiptoe",
+    "de": [
+      "auf Zehenspitzen gehen"
+    ],
+    "enAlternatives": [],
+    "example": "I tiptoed past my parents’ bedroom.",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 5,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.cloudy",
+    "en": "cloudy",
+    "de": [
+      "bedeckt",
+      "bewölkt"
+    ],
+    "enAlternatives": [],
+    "example": "It was cloudy, so we couldn’t see the stars.",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.battery",
+    "en": "battery",
+    "de": [
+      "Batterie",
+      "Akku"
+    ],
+    "enAlternatives": [],
+    "example": "The battery in my phone is empty.",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.no-idea",
+    "en": "no idea",
+    "de": [
+      "keine Ahnung"
+    ],
+    "enAlternatives": [],
+    "example": "I have no idea where my keys are.",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.locked",
+    "en": "locked",
+    "de": [
+      "abgeschlossen"
+    ],
+    "enAlternatives": [],
+    "example": "The door was locked.",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.trouble",
+    "en": "trouble",
+    "de": [
+      "Ärger",
+      "Probleme",
+      "Schwierigkeiten"
+    ],
+    "enAlternatives": [],
+    "example": "We came home late and got into trouble.",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.secret",
+    "en": "secret",
+    "de": [
+      "Geheimnis"
+    ],
+    "enAlternatives": [],
+    "example": "Can you keep a secret?",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.memory",
+    "en": "memory",
+    "de": [
+      "Erinnerung",
+      "Gedächtnis"
+    ],
+    "enAlternatives": [],
+    "example": "I have lots of happy memories of that summer.",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.electronic",
+    "en": "electronic",
+    "de": [
+      "elektronisch"
+    ],
+    "enAlternatives": [],
+    "example": "I use an electronic dictionary on my tablet.",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.search",
+    "en": "search",
+    "de": [
+      "Suche"
+    ],
+    "enAlternatives": [],
+    "example": "The search for the cat took all day.",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.travel-report",
+    "en": "travel report",
+    "de": [
+      "Reisebericht"
+    ],
+    "enAlternatives": [],
+    "example": "Write a travel report about your holiday.",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.spaceship",
+    "en": "spaceship",
+    "de": [
+      "Raumschiff"
+    ],
+    "enAlternatives": [],
+    "example": "The spaceship landed on a strange planet.",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.beginning",
+    "en": "beginning",
+    "de": [
+      "Anfang",
+      "Beginn"
+    ],
+    "enAlternatives": [],
+    "example": "The beginning of the film was boring.",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.meaning",
+    "en": "meaning",
+    "de": [
+      "Bedeutung",
+      "Sinn"
+    ],
+    "enAlternatives": [],
+    "example": "What’s the meaning of this word?",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.sneak-around",
+    "en": "to sneak around",
+    "de": [
+      "herumschleichen"
+    ],
+    "enAlternatives": [],
+    "example": "Why are you sneaking around the house?",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 5,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.lemon",
+    "en": "lemon",
+    "de": [
+      "Zitrone"
+    ],
+    "enAlternatives": [],
+    "example": "I’d like a tea with lemon, please.",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.surprising",
+    "en": "surprising",
+    "de": [
+      "überraschend"
+    ],
+    "enAlternatives": [],
+    "example": "The end of the story was surprising.",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 4,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.filmmaker",
+    "en": "filmmaker",
+    "de": [
+      "Filmemacher",
+      "Filmemacherin"
+    ],
+    "enAlternatives": [],
+    "example": "The young filmmaker made a film about our town.",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.mood",
+    "en": "mood",
+    "de": [
+      "Stimmung",
+      "Laune"
+    ],
+    "enAlternatives": [],
+    "example": "Dad is in a good mood today.",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.hurt-adj",
+    "en": "hurt",
+    "de": [
+      "verletzt"
+    ],
+    "enAlternatives": [],
+    "example": "Are you hurt? Shall I call your mum?",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.aggressive",
+    "en": "aggressive",
+    "de": [
+      "aggressiv"
+    ],
+    "enAlternatives": [],
+    "example": "The big dog looked aggressive.",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 2,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.scary",
+    "en": "scary",
+    "de": [
+      "unheimlich",
+      "gruselig",
+      "beängstigend"
+    ],
+    "enAlternatives": [],
+    "example": "The old house was really scary.",
+    "topic": "vocab.gl2-u1c",
+    "unit": 1,
+    "difficulty": 3,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.discover",
+    "en": "to discover",
+    "de": [
+      "entdecken"
+    ],
+    "enAlternatives": [],
+    "example": "We discovered a small cave near the beach.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.painting",
+    "en": "painting",
+    "de": [
+      "Malerei",
+      "Gemälde"
+    ],
+    "enAlternatives": [],
+    "example": "There’s a beautiful painting in the hall.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.assembly",
+    "en": "assembly",
+    "de": [
+      "Versammlung",
+      "Morgenappell"
+    ],
+    "enAlternatives": [],
+    "example": "On Mondays the whole school meets for assembly.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 4,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.hall",
+    "en": "hall",
+    "de": [
+      "Halle",
+      "Saal"
+    ],
+    "enAlternatives": [],
+    "example": "The concert is in the school hall.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.competition",
+    "en": "competition",
+    "de": [
+      "Wettbewerb",
+      "Turnier"
+    ],
+    "enAlternatives": [],
+    "example": "Our class won the singing competition.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.belong-to",
+    "en": "to belong (to)",
+    "de": [
+      "gehören (zu)"
+    ],
+    "enAlternatives": [
+      "to belong to"
+    ],
+    "example": "This bag belongs to Emma.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 4,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.with-special-needs",
+    "en": "with special needs",
+    "de": [
+      "behindert"
+    ],
+    "enAlternatives": [],
+    "example": "Our school has a lot of pupils with special needs.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 5,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.art",
+    "en": "art",
+    "de": [
+      "Kunst"
+    ],
+    "enAlternatives": [],
+    "example": "We painted pictures of animals in art.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.subject",
+    "en": "subject",
+    "de": [
+      "Schulfach",
+      "Fach"
+    ],
+    "enAlternatives": [],
+    "example": "My favourite subject is art.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.exam",
+    "en": "exam",
+    "de": [
+      "Examen",
+      "Prüfung"
+    ],
+    "enAlternatives": [],
+    "example": "My big sister has got an exam tomorrow.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.drama",
+    "en": "drama",
+    "de": [
+      "Theater",
+      "Drama"
+    ],
+    "enAlternatives": [],
+    "example": "In drama we act out short plays.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.studies",
+    "en": "studies",
+    "de": [
+      "Studium",
+      "Lernen",
+      "Arbeit für die Schule"
+    ],
+    "enAlternatives": [],
+    "example": "My studies take a lot of time.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 4,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.fashion",
+    "en": "fashion",
+    "de": [
+      "Mode"
+    ],
+    "enAlternatives": [],
+    "example": "My cousin is interested in fashion.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.offer",
+    "en": "to offer",
+    "de": [
+      "anbieten"
+    ],
+    "enAlternatives": [],
+    "example": "Our school offers a lot of clubs.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.additional",
+    "en": "additional",
+    "de": [
+      "zusätzlich"
+    ],
+    "enAlternatives": [],
+    "example": "There’s an additional lesson on Wednesday.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 5,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.birdwatching",
+    "en": "birdwatching",
+    "de": [
+      "Vogelbeobachtung"
+    ],
+    "enAlternatives": [],
+    "example": "Birdwatching is quiet but interesting.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 4,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.chess",
+    "en": "chess",
+    "de": [
+      "Schach"
+    ],
+    "enAlternatives": [],
+    "example": "Can you play chess?",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.fantastic",
+    "en": "fantastic",
+    "de": [
+      "fantastisch",
+      "großartig"
+    ],
+    "enAlternatives": [],
+    "example": "The concert was fantastic!",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 1,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.reaction",
+    "en": "reaction",
+    "de": [
+      "Reaktion"
+    ],
+    "enAlternatives": [],
+    "example": "What was your mum’s reaction?",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.positive",
+    "en": "positive",
+    "de": [
+      "positiv"
+    ],
+    "enAlternatives": [],
+    "example": "Her reaction was very positive.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 1,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.introduction",
+    "en": "introduction",
+    "de": [
+      "Einführung",
+      "Einleitung",
+      "Vorstellung"
+    ],
+    "enAlternatives": [],
+    "example": "Start your presentation with a short introduction.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 4,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.lively",
+    "en": "lively",
+    "de": [
+      "lebendig"
+    ],
+    "enAlternatives": [],
+    "example": "Our classroom is always lively and loud.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 4,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.queen",
+    "en": "queen",
+    "de": [
+      "Königin"
+    ],
+    "enAlternatives": [],
+    "example": "The queen lived in a big palace.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.who",
+    "en": "who",
+    "de": [
+      "der",
+      "die",
+      "dem",
+      "den (Relativpronomen für Personen)"
+    ],
+    "enAlternatives": [],
+    "example": "The girl who sits next to me is from Spain.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "other"
+  },
+  {
+    "id": "v.history",
+    "en": "history",
+    "de": [
+      "Geschichte"
+    ],
+    "enAlternatives": [],
+    "example": "In history we learn about the Romans.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.husband",
+    "en": "husband",
+    "de": [
+      "Ehemann"
+    ],
+    "enAlternatives": [],
+    "example": "Her husband works in a hospital.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.beautiful",
+    "en": "beautiful",
+    "de": [
+      "schön",
+      "hübsch",
+      "wunderbar"
+    ],
+    "enAlternatives": [],
+    "example": "What a beautiful garden!",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 1,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.view",
+    "en": "view",
+    "de": [
+      "Aussicht",
+      "Sicht",
+      "Ausblick",
+      "Blick"
+    ],
+    "enAlternatives": [],
+    "example": "We had a great view of the river.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.which",
+    "en": "which",
+    "de": [
+      "der",
+      "die",
+      "das",
+      "dem",
+      "den (Relativpronomen für Dinge und Tiere)"
+    ],
+    "enAlternatives": [],
+    "example": "This is the bike which I got for my birthday.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "other"
+  },
+  {
+    "id": "v.ghost",
+    "en": "ghost",
+    "de": [
+      "Geist"
+    ],
+    "enAlternatives": [],
+    "example": "Do you believe in ghosts?",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.as",
+    "en": "as",
+    "de": [
+      "als"
+    ],
+    "enAlternatives": [],
+    "example": "My mum works as a nurse.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "other"
+  },
+  {
+    "id": "v.hospital",
+    "en": "hospital",
+    "de": [
+      "Krankenhaus"
+    ],
+    "enAlternatives": [],
+    "example": "My grandma is in hospital.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.build",
+    "en": "to build",
+    "de": [
+      "bauen"
+    ],
+    "enAlternatives": [],
+    "example": "They built a new sports hall last year.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.architect",
+    "en": "architect",
+    "de": [
+      "Architekt",
+      "Architektin"
+    ],
+    "enAlternatives": [],
+    "example": "An architect plans houses.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.whose",
+    "en": "whose",
+    "de": [
+      "dessen",
+      "deren (Relativpronomen)"
+    ],
+    "enAlternatives": [],
+    "example": "That’s the boy whose dog ran away.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 4,
+    "partOfSpeech": "other"
+  },
+  {
+    "id": "v.design",
+    "en": "design",
+    "de": [
+      "Design",
+      "Gestaltung",
+      "Entwurf"
+    ],
+    "enAlternatives": [],
+    "example": "I like the design of your T-shirt.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.choose",
+    "en": "to choose",
+    "de": [
+      "auswählen",
+      "wählen"
+    ],
+    "enAlternatives": [],
+    "example": "Choose a card, please.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.upset",
+    "en": "upset",
+    "de": [
+      "aufgebracht",
+      "bestürzt"
+    ],
+    "enAlternatives": [],
+    "example": "Mia was upset because she lost her phone.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 4,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.cut-off",
+    "en": "to cut (off)",
+    "de": [
+      "schneiden",
+      "abschneiden"
+    ],
+    "enAlternatives": [
+      "to cut off"
+    ],
+    "example": "Can you cut the cake, please?",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.thats-why",
+    "en": "that's why",
+    "de": [
+      "deshalb"
+    ],
+    "enAlternatives": [],
+    "example": "It was raining. That’s why we stayed at home.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 4,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.leave",
+    "en": "to leave",
+    "de": [
+      "verlassen",
+      "lassen",
+      "abfahren"
+    ],
+    "enAlternatives": [],
+    "example": "The train leaves at ten o’clock.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.space",
+    "en": "space",
+    "de": [
+      "Raum",
+      "Fläche",
+      "Platz",
+      "Ort"
+    ],
+    "enAlternatives": [],
+    "example": "There isn’t enough space for my bike.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.wife",
+    "en": "wife",
+    "de": [
+      "Ehefrau"
+    ],
+    "enAlternatives": [],
+    "example": "His wife is a doctor.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.by-the-river",
+    "en": "by the river",
+    "de": [
+      "am Fluss"
+    ],
+    "enAlternatives": [],
+    "example": "We had a picnic by the river.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.be-interested-in",
+    "en": "to be interested in",
+    "de": [
+      "sich interessieren für",
+      "interessiert sein an"
+    ],
+    "enAlternatives": [],
+    "example": "Are you interested in history?",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 4,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.try-on",
+    "en": "to try on",
+    "de": [
+      "anprobieren"
+    ],
+    "enAlternatives": [],
+    "example": "Can I try on these jeans?",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.finally",
+    "en": "finally",
+    "de": [
+      "schließlich",
+      "endlich",
+      "zum Schluss",
+      "letztlich"
+    ],
+    "enAlternatives": [],
+    "example": "We finally found the right bus.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "adverb"
+  },
+  {
+    "id": "v.design-verb",
+    "en": "to design",
+    "de": [
+      "entwerfen",
+      "gestalten"
+    ],
+    "enAlternatives": [],
+    "example": "We designed a poster for the school fair.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 4,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.partially-sighted",
+    "en": "partially sighted",
+    "de": [
+      "sehbehindert"
+    ],
+    "enAlternatives": [],
+    "example": "My friend is partially sighted and uses a big screen.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 5,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.registration",
+    "en": "registration",
+    "de": [
+      "Anwesenheitskontrolle"
+    ],
+    "enAlternatives": [],
+    "example": "Registration starts at twenty to nine every morning.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 5,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.technology",
+    "en": "technology",
+    "de": [
+      "Technik",
+      "Computerunterricht"
+    ],
+    "enAlternatives": [],
+    "example": "In technology we built a little robot.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.science",
+    "en": "science",
+    "de": [
+      "Naturwissenschaften"
+    ],
+    "enAlternatives": [],
+    "example": "In science we did an experiment with water.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.maths",
+    "en": "maths",
+    "de": [
+      "Mathematik",
+      "Mathe"
+    ],
+    "enAlternatives": [],
+    "example": "We have maths on Monday and Thursday.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.re",
+    "en": "RE",
+    "de": [
+      "Religion (Schulfach)"
+    ],
+    "enAlternatives": [],
+    "example": "In RE we talked about different festivals.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.french",
+    "en": "French",
+    "de": [
+      "französisch",
+      "Französisch"
+    ],
+    "enAlternatives": [],
+    "example": "I want to learn French next year.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.humanities",
+    "en": "humanities",
+    "de": [
+      "Sozialwissenschaften"
+    ],
+    "enAlternatives": [],
+    "example": "Humanities is my favourite subject.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 5,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.pe",
+    "en": "PE",
+    "de": [
+      "Sportunterricht",
+      "Sport (Schulfach)"
+    ],
+    "enAlternatives": [],
+    "example": "We play basketball in PE.",
+    "topic": "vocab.gl2-u2a",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.join",
+    "en": "to join",
+    "de": [
+      "beitreten",
+      "sich anschließen",
+      "verbinden",
+      "mitmachen bei"
+    ],
+    "enAlternatives": [],
+    "example": "I want to join the drama club.",
+    "topic": "vocab.gl2-u2b",
+    "unit": 2,
+    "difficulty": 4,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.article",
+    "en": "article",
+    "de": [
+      "Artikel",
+      "Bericht"
+    ],
+    "enAlternatives": [],
+    "example": "I read an interesting article about bees.",
+    "topic": "vocab.gl2-u2b",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.wildlife",
+    "en": "wildlife",
+    "de": [
+      "Tierwelt (in freier Wildbahn)"
+    ],
+    "enAlternatives": [],
+    "example": "We want more wildlife in our school garden.",
+    "topic": "vocab.gl2-u2b",
+    "unit": 2,
+    "difficulty": 4,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.get-started",
+    "en": "to get started",
+    "de": [
+      "anfangen"
+    ],
+    "enAlternatives": [],
+    "example": "Let’s get started!",
+    "topic": "vocab.gl2-u2b",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.sun",
+    "en": "sun",
+    "de": [
+      "Sonne"
+    ],
+    "enAlternatives": [],
+    "example": "The sun is very hot today.",
+    "topic": "vocab.gl2-u2b",
+    "unit": 2,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.shine",
+    "en": "to shine",
+    "de": [
+      "scheinen",
+      "glänzen"
+    ],
+    "enAlternatives": [],
+    "example": "The sun shone all day.",
+    "topic": "vocab.gl2-u2b",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.bee",
+    "en": "bee",
+    "de": [
+      "Biene"
+    ],
+    "enAlternatives": [],
+    "example": "A bee is sitting on the flower.",
+    "topic": "vocab.gl2-u2b",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.hum",
+    "en": "to hum",
+    "de": [
+      "summen"
+    ],
+    "enAlternatives": [],
+    "example": "The bees were humming in the garden.",
+    "topic": "vocab.gl2-u2b",
+    "unit": 2,
+    "difficulty": 4,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.look-forward-to",
+    "en": "to look forward to",
+    "de": [
+      "sich freuen auf"
+    ],
+    "enAlternatives": [],
+    "example": "I’m looking forward to the holidays.",
+    "topic": "vocab.gl2-u2b",
+    "unit": 2,
+    "difficulty": 4,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.put-up",
+    "en": "to put up",
+    "de": [
+      "aufstellen",
+      "errichten"
+    ],
+    "enAlternatives": [],
+    "example": "We put up a tent in the garden.",
+    "topic": "vocab.gl2-u2b",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.hotel",
+    "en": "hotel",
+    "de": [
+      "Hotel"
+    ],
+    "enAlternatives": [],
+    "example": "We stayed in a hotel by the sea.",
+    "topic": "vocab.gl2-u2b",
+    "unit": 2,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.dig",
+    "en": "to dig",
+    "de": [
+      "graben"
+    ],
+    "enAlternatives": [],
+    "example": "The dog dug a hole in the garden.",
+    "topic": "vocab.gl2-u2b",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.hole",
+    "en": "hole",
+    "de": [
+      "Loch"
+    ],
+    "enAlternatives": [],
+    "example": "There’s a hole in my sock.",
+    "topic": "vocab.gl2-u2b",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.pond",
+    "en": "pond",
+    "de": [
+      "Teich"
+    ],
+    "enAlternatives": [],
+    "example": "There are frogs in the pond.",
+    "topic": "vocab.gl2-u2b",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.hang-up",
+    "en": "to hang up",
+    "de": [
+      "aufhängen"
+    ],
+    "enAlternatives": [],
+    "example": "Hang up your coat, please.",
+    "topic": "vocab.gl2-u2b",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.bird",
+    "en": "bird",
+    "de": [
+      "Vogel"
+    ],
+    "enAlternatives": [],
+    "example": "A bird is singing in the tree.",
+    "topic": "vocab.gl2-u2b",
+    "unit": 2,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.ever",
+    "en": "ever",
+    "de": [
+      "jemals"
+    ],
+    "enAlternatives": [],
+    "example": "It was the best day ever.",
+    "topic": "vocab.gl2-u2b",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "adverb"
+  },
+  {
+    "id": "v.member",
+    "en": "member",
+    "de": [
+      "Mitglied"
+    ],
+    "enAlternatives": [],
+    "example": "I’m a member of the school choir.",
+    "topic": "vocab.gl2-u2b",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.pipe",
+    "en": "pipe",
+    "de": [
+      "Rohr",
+      "Rohrleitung"
+    ],
+    "enAlternatives": [],
+    "example": "Water came out of the broken pipe.",
+    "topic": "vocab.gl2-u2b",
+    "unit": 2,
+    "difficulty": 4,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.fall-off",
+    "en": "to fall off",
+    "de": [
+      "herunterfallen",
+      "hinunterfallen"
+    ],
+    "enAlternatives": [],
+    "example": "I fell off my bike yesterday.",
+    "topic": "vocab.gl2-u2b",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.ladder",
+    "en": "ladder",
+    "de": [
+      "Leiter"
+    ],
+    "enAlternatives": [],
+    "example": "Dad climbed up the ladder to the roof.",
+    "topic": "vocab.gl2-u2b",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.fox",
+    "en": "fox",
+    "de": [
+      "Fuchs"
+    ],
+    "enAlternatives": [],
+    "example": "A fox ran across the road.",
+    "topic": "vocab.gl2-u2b",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.steal",
+    "en": "to steal",
+    "de": [
+      "stehlen"
+    ],
+    "enAlternatives": [],
+    "example": "Someone stole my bike last week.",
+    "topic": "vocab.gl2-u2b",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.thumb",
+    "en": "thumb",
+    "de": [
+      "Daumen"
+    ],
+    "enAlternatives": [],
+    "example": "I hit my thumb with the hammer.",
+    "topic": "vocab.gl2-u2b",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.hammer",
+    "en": "hammer",
+    "de": [
+      "Hammer"
+    ],
+    "enAlternatives": [],
+    "example": "Can you give me the hammer, please?",
+    "topic": "vocab.gl2-u2b",
+    "unit": 2,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.corner",
+    "en": "corner",
+    "de": [
+      "Ecke"
+    ],
+    "enAlternatives": [],
+    "example": "The shop is on the corner.",
+    "topic": "vocab.gl2-u2b",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.welcome",
+    "en": "to welcome",
+    "de": [
+      "willkommen heißen"
+    ],
+    "enAlternatives": [],
+    "example": "Our teacher welcomed the new pupils.",
+    "topic": "vocab.gl2-u2b",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "verb"
+  },
+  {
+    "id": "v.one-day",
+    "en": "one day",
+    "de": [
+      "eines Tages"
+    ],
+    "enAlternatives": [],
+    "example": "One day I want to visit New York.",
+    "topic": "vocab.gl2-u2b",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.actor",
+    "en": "actor",
+    "de": [
+      "Schauspieler"
+    ],
+    "enAlternatives": [],
+    "example": "My favourite actor is in this film.",
+    "topic": "vocab.gl2-u2b",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.dancer",
+    "en": "dancer",
+    "de": [
+      "Tänzer",
+      "Tänzerin"
+    ],
+    "enAlternatives": [],
+    "example": "She is a great dancer.",
+    "topic": "vocab.gl2-u2b",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.pilot",
+    "en": "pilot",
+    "de": [
+      "Pilot",
+      "Pilotin"
+    ],
+    "enAlternatives": [],
+    "example": "The pilot said hello to all the passengers.",
+    "topic": "vocab.gl2-u2b",
+    "unit": 2,
+    "difficulty": 1,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.police-officer",
+    "en": "police officer",
+    "de": [
+      "Polizeibeamter",
+      "Polizeibeamtin",
+      "Polizist",
+      "Polizistin"
+    ],
+    "enAlternatives": [],
+    "example": "A police officer helped us find the way.",
+    "topic": "vocab.gl2-u2b",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.sailor",
+    "en": "sailor",
+    "de": [
+      "Matrose",
+      "Matrosin"
+    ],
+    "enAlternatives": [],
+    "example": "The sailor was on the ship for six months.",
+    "topic": "vocab.gl2-u2b",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.vet",
+    "en": "vet",
+    "de": [
+      "Tierarzt",
+      "Tierärztin"
+    ],
+    "enAlternatives": [],
+    "example": "We took our cat to the vet.",
+    "topic": "vocab.gl2-u2b",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.postwoman",
+    "en": "postwoman",
+    "de": [
+      "Briefträgerin"
+    ],
+    "enAlternatives": [],
+    "example": "The postwoman knows everybody in our street.",
+    "topic": "vocab.gl2-u2b",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.advice",
+    "en": "advice",
+    "de": [
+      "Rat",
+      "Ratschlag"
+    ],
+    "enAlternatives": [],
+    "example": "Can you give me some advice?",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 4,
+    "partOfSpeech": "noun",
+    "status": "provisional"
+  },
+  {
+    "id": "v.panic",
+    "en": "to panic",
+    "de": [
+      "panisch werden"
+    ],
+    "enAlternatives": [],
+    "example": "Don’t panic! We have enough time.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 4,
+    "partOfSpeech": "verb",
+    "status": "provisional"
+  },
+  {
+    "id": "v.relax",
+    "en": "to relax",
+    "de": [
+      "sich entspannen",
+      "sich ausruhen",
+      "sich beruhigen"
+    ],
+    "enAlternatives": [],
+    "example": "I relax on the sofa after school.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "verb",
+    "status": "provisional"
+  },
+  {
+    "id": "v.take-a-deep-breath",
+    "en": "Take a deep breath.",
+    "de": [
+      "Atme tief ein.",
+      "Atmet tief ein."
+    ],
+    "enAlternatives": [
+      "take a deep breath"
+    ],
+    "example": "Before you start, take a deep breath.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "phrase",
+    "status": "provisional"
+  },
+  {
+    "id": "v.thank",
+    "en": "to thank",
+    "de": [
+      "danken"
+    ],
+    "enAlternatives": [],
+    "example": "I want to thank you for your help.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "verb",
+    "status": "provisional"
+  },
+  {
+    "id": "v.such",
+    "en": "such",
+    "de": [
+      "solch",
+      "solche",
+      "solcher",
+      "solches"
+    ],
+    "enAlternatives": [],
+    "example": "It was such a nice day!",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 4,
+    "partOfSpeech": "other",
+    "status": "provisional"
+  },
+  {
+    "id": "v.impressed",
+    "en": "impressed",
+    "de": [
+      "beeindruckt"
+    ],
+    "enAlternatives": [],
+    "example": "The teacher was impressed by our poster.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 4,
+    "partOfSpeech": "adjective",
+    "status": "provisional"
+  },
+  {
+    "id": "v.fact",
+    "en": "fact",
+    "de": [
+      "Fakt",
+      "Tatsache"
+    ],
+    "enAlternatives": [],
+    "example": "Here is an interesting fact about bees.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "noun",
+    "status": "provisional"
+  },
+  {
+    "id": "v.on-time",
+    "en": "on time",
+    "de": [
+      "pünktlich"
+    ],
+    "enAlternatives": [],
+    "example": "Please be on time tomorrow.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "phrase",
+    "status": "provisional"
+  },
+  {
+    "id": "v.take-a-look-at",
+    "en": "to take a look at",
+    "de": [
+      "einen Blick werfen auf"
+    ],
+    "enAlternatives": [],
+    "example": "Let’s take a look at the map.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "phrase",
+    "status": "provisional"
+  },
+  {
+    "id": "v.be-connected",
+    "en": "to be connected",
+    "de": [
+      "zusammenhängen",
+      "in Zusammenhang stehen"
+    ],
+    "enAlternatives": [],
+    "example": "The two stories are connected.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 5,
+    "partOfSpeech": "phrase",
+    "status": "provisional"
+  },
+  {
+    "id": "v.topic",
+    "en": "topic",
+    "de": [
+      "Thema"
+    ],
+    "enAlternatives": [],
+    "example": "What’s the topic of your presentation?",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun",
+    "status": "provisional"
+  },
+  {
+    "id": "v.contact",
+    "en": "contact",
+    "de": [
+      "Kontakt"
+    ],
+    "enAlternatives": [],
+    "example": "Make eye contact with your audience.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun",
+    "status": "provisional"
+  },
+  {
+    "id": "v.audience",
+    "en": "audience",
+    "de": [
+      "Publikum"
+    ],
+    "enAlternatives": [],
+    "example": "The audience clapped at the end.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 4,
+    "partOfSpeech": "noun",
+    "status": "provisional"
+  },
+  {
+    "id": "v.juggling",
+    "en": "juggling",
+    "de": [
+      "Jonglieren"
+    ],
+    "enAlternatives": [],
+    "example": "I’m learning juggling with three balls.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "noun",
+    "status": "provisional"
+  },
+  {
+    "id": "v.foreign-language",
+    "en": "foreign language",
+    "de": [
+      "Fremdsprache"
+    ],
+    "enAlternatives": [],
+    "example": "English is my first foreign language.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "noun",
+    "status": "provisional"
+  },
+  {
+    "id": "v.fanzine",
+    "en": "fanzine",
+    "de": [
+      "Fanzeitschrift"
+    ],
+    "enAlternatives": [],
+    "example": "We made a fanzine about our favourite band.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 4,
+    "partOfSpeech": "noun",
+    "status": "provisional"
+  },
+  {
+    "id": "v.life",
+    "en": "life",
+    "de": [
+      "Leben"
+    ],
+    "enAlternatives": [],
+    "example": "My grandpa had an exciting life.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun",
+    "status": "provisional"
+  },
+  {
+    "id": "v.wonderful",
+    "en": "wonderful",
+    "de": [
+      "wunderbar"
+    ],
+    "enAlternatives": [],
+    "example": "What a wonderful day!",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "adjective",
+    "status": "provisional"
+  },
+  {
+    "id": "v.news",
+    "en": "news",
+    "de": [
+      "Nachricht",
+      "Nachrichten",
+      "Neuigkeit",
+      "Neuigkeiten"
+    ],
+    "enAlternatives": [],
+    "example": "Here is some good news: we have no homework today!",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "noun",
+    "status": "provisional"
+  },
+  {
+    "id": "v.earth",
+    "en": "earth",
+    "de": [
+      "Erdboden",
+      "Erde"
+    ],
+    "enAlternatives": [],
+    "example": "The earth in the garden was wet.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun",
+    "status": "provisional"
+  },
+  {
+    "id": "v.dinosaur",
+    "en": "dinosaur",
+    "de": [
+      "Dinosaurier"
+    ],
+    "enAlternatives": [],
+    "example": "Dinosaurs lived millions of years ago.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 1,
+    "partOfSpeech": "noun",
+    "status": "provisional"
+  },
+  {
+    "id": "v.have-to",
+    "en": "to have to",
+    "de": [
+      "müssen"
+    ],
+    "enAlternatives": [],
+    "example": "I have to clean my room today.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "verb",
+    "status": "provisional"
+  },
+  {
+    "id": "v.share",
+    "en": "to share",
+    "de": [
+      "teilen"
+    ],
+    "enAlternatives": [],
+    "example": "My brother and I share a bedroom.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "verb",
+    "status": "provisional"
+  },
+  {
+    "id": "v.anyone-else",
+    "en": "anyone else",
+    "de": [
+      "jemand anderes"
+    ],
+    "enAlternatives": [],
+    "example": "Does anyone else want a sandwich?",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 4,
+    "partOfSpeech": "phrase",
+    "status": "provisional"
+  },
+  {
+    "id": "v.enter",
+    "en": "to enter",
+    "de": [
+      "hineingehen",
+      "betreten",
+      "eintreten",
+      "mitmachen"
+    ],
+    "enAlternatives": [],
+    "example": "We entered the competition.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "verb",
+    "status": "provisional"
+  },
+  {
+    "id": "v.on-my-own",
+    "en": "on my own",
+    "de": [
+      "allein",
+      "für mich"
+    ],
+    "enAlternatives": [],
+    "example": "I did my homework on my own.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "phrase",
+    "status": "provisional"
+  },
+  {
+    "id": "v.side",
+    "en": "side",
+    "de": [
+      "Seite"
+    ],
+    "enAlternatives": [],
+    "example": "Stay on this side of the road.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun",
+    "status": "provisional"
+  },
+  {
+    "id": "v.dirty",
+    "en": "dirty",
+    "de": [
+      "dreckig",
+      "schmutzig"
+    ],
+    "enAlternatives": [],
+    "example": "My shoes are dirty after the football match.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "adjective",
+    "status": "provisional"
+  },
+  {
+    "id": "v.notice",
+    "en": "to notice",
+    "de": [
+      "bemerken",
+      "wahrnehmen"
+    ],
+    "enAlternatives": [],
+    "example": "Nobody noticed the little dog.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 4,
+    "partOfSpeech": "verb",
+    "status": "provisional"
+  },
+  {
+    "id": "v.lie-lying",
+    "en": "to lie (lying)",
+    "de": [
+      "liegen"
+    ],
+    "enAlternatives": [],
+    "example": "The cat is lying on my bed.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "verb",
+    "status": "provisional"
+  },
+  {
+    "id": "v.could",
+    "en": "could",
+    "de": [
+      "könnte",
+      "könnten"
+    ],
+    "enAlternatives": [],
+    "example": "Could you help me, please?",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "verb",
+    "status": "provisional"
+  },
+  {
+    "id": "v.moment",
+    "en": "moment",
+    "de": [
+      "Moment",
+      "Augenblick"
+    ],
+    "enAlternatives": [],
+    "example": "Wait a moment, please.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 1,
+    "partOfSpeech": "noun",
+    "status": "provisional"
+  },
+  {
+    "id": "v.class",
+    "en": "class",
+    "de": [
+      "Unterricht"
+    ],
+    "enAlternatives": [],
+    "example": "We have English class after the break.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun",
+    "status": "provisional"
+  },
+  {
+    "id": "v.break",
+    "en": "break",
+    "de": [
+      "Pause"
+    ],
+    "enAlternatives": [],
+    "example": "We play football in the break.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun",
+    "status": "provisional"
+  },
+  {
+    "id": "v.quickly",
+    "en": "quickly",
+    "de": [
+      "schnell"
+    ],
+    "enAlternatives": [],
+    "example": "She ran quickly to the bus stop.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "adverb",
+    "status": "provisional"
+  },
+  {
+    "id": "v.he-couldnt-believe-his-eyes",
+    "en": "He couldn't believe his eyes.",
+    "de": [
+      "Er traute seinen Augen nicht."
+    ],
+    "enAlternatives": [
+      "He could not believe his eyes."
+    ],
+    "example": "When Lisa saw the present, she couldn’t believe her eyes.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 5,
+    "partOfSpeech": "phrase",
+    "status": "provisional"
+  },
+  {
+    "id": "v.flower",
+    "en": "flower",
+    "de": [
+      "Blume"
+    ],
+    "enAlternatives": [],
+    "example": "I picked a flower for my mum.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 1,
+    "partOfSpeech": "noun",
+    "status": "provisional"
+  },
+  {
+    "id": "v.clever",
+    "en": "clever",
+    "de": [
+      "schlau",
+      "klug"
+    ],
+    "enAlternatives": [],
+    "example": "My dog is very clever.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "adjective",
+    "status": "provisional"
+  },
+  {
+    "id": "v.yours",
+    "en": "yours",
+    "de": [
+      "dein",
+      "deine",
+      "euer",
+      "eure",
+      "Ihr",
+      "Ihre"
+    ],
+    "enAlternatives": [],
+    "example": "Is this pen yours?",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "other",
+    "status": "provisional"
+  },
+  {
+    "id": "v.nearly",
+    "en": "nearly",
+    "de": [
+      "fast",
+      "annähernd"
+    ],
+    "enAlternatives": [],
+    "example": "I nearly missed the bus.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "adverb",
+    "status": "provisional"
+  },
+  {
+    "id": "v.calm-down",
+    "en": "to calm down",
+    "de": [
+      "sich beruhigen"
+    ],
+    "enAlternatives": [],
+    "example": "Calm down! Everything is OK.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "verb",
+    "status": "provisional"
+  },
+  {
+    "id": "v.mine",
+    "en": "mine",
+    "de": [
+      "mein",
+      "meine"
+    ],
+    "enAlternatives": [],
+    "example": "That bag isn’t yours. It’s mine.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "other",
+    "status": "provisional"
+  },
+  {
+    "id": "v.push",
+    "en": "to push",
+    "de": [
+      "stoßen",
+      "schieben",
+      "schubsen"
+    ],
+    "enAlternatives": [],
+    "example": "Don’t push me!",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "verb",
+    "status": "provisional"
+  },
+  {
+    "id": "v.turn-around",
+    "en": "to turn around",
+    "de": [
+      "(sich) umdrehen",
+      "wenden"
+    ],
+    "enAlternatives": [
+      "to turn round"
+    ],
+    "example": "Turn around and look at the board.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "verb",
+    "status": "provisional"
+  },
+  {
+    "id": "v.arm",
+    "en": "arm",
+    "de": [
+      "Arm"
+    ],
+    "enAlternatives": [],
+    "example": "I broke my arm last winter.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 1,
+    "partOfSpeech": "noun",
+    "status": "provisional"
+  },
+  {
+    "id": "v.fight",
+    "en": "fight",
+    "de": [
+      "Kampf",
+      "Streit"
+    ],
+    "enAlternatives": [],
+    "example": "There was a fight in the playground.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "noun",
+    "status": "provisional"
+  },
+  {
+    "id": "v.idiot",
+    "en": "idiot",
+    "de": [
+      "Idiot",
+      "Idiotin"
+    ],
+    "enAlternatives": [],
+    "example": "I felt like an idiot.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun",
+    "status": "provisional"
+  },
+  {
+    "id": "v.turn-back",
+    "en": "to turn back",
+    "de": [
+      "umkehren",
+      "zurückgehen"
+    ],
+    "enAlternatives": [],
+    "example": "It started to rain, so we turned back.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 4,
+    "partOfSpeech": "verb",
+    "status": "provisional"
+  },
+  {
+    "id": "v.nobody",
+    "en": "nobody",
+    "de": [
+      "niemand"
+    ],
+    "enAlternatives": [],
+    "example": "Nobody was at home.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "other",
+    "status": "provisional"
+  },
+  {
+    "id": "v.ready",
+    "en": "ready",
+    "de": [
+      "fertig",
+      "bereit"
+    ],
+    "enAlternatives": [],
+    "example": "Are you ready?",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 1,
+    "partOfSpeech": "adjective",
+    "status": "provisional"
+  },
+  {
+    "id": "v.plant",
+    "en": "to plant",
+    "de": [
+      "pflanzen",
+      "anpflanzen"
+    ],
+    "enAlternatives": [],
+    "example": "We planted a tree in the school garden.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "verb",
+    "status": "provisional"
+  },
+  {
+    "id": "v.strong",
+    "en": "strong",
+    "de": [
+      "stark"
+    ],
+    "enAlternatives": [],
+    "example": "My big brother is very strong.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 1,
+    "partOfSpeech": "adjective",
+    "status": "provisional"
+  },
+  {
+    "id": "v.absolutely",
+    "en": "absolutely",
+    "de": [
+      "absolut",
+      "völlig"
+    ],
+    "enAlternatives": [],
+    "example": "You’re absolutely right.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "adverb",
+    "status": "provisional"
+  },
+  {
+    "id": "v.hate",
+    "en": "to hate",
+    "de": [
+      "hassen",
+      "nicht mögen"
+    ],
+    "enAlternatives": [],
+    "example": "I hate getting up early.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "verb",
+    "status": "provisional"
+  },
+  {
+    "id": "v.surprised",
+    "en": "surprised",
+    "de": [
+      "überrascht"
+    ],
+    "enAlternatives": [],
+    "example": "I was surprised when I saw my grandma at the door.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "adjective"
+  },
+  {
+    "id": "v.nature",
+    "en": "nature",
+    "de": [
+      "Natur"
+    ],
+    "enAlternatives": [],
+    "example": "We spent the whole day out in nature.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
+  },
+  {
+    "id": "v.make-friends",
+    "en": "to make friends",
+    "de": [
+      "Freundschaft schließen"
+    ],
+    "enAlternatives": [],
+    "example": "It’s easy to make friends when you join a club.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 3,
+    "partOfSpeech": "phrase"
+  },
+  {
+    "id": "v.alarm-clock",
+    "en": "alarm clock",
+    "de": [
+      "Wecker"
+    ],
+    "enAlternatives": [],
+    "example": "My alarm clock rings at half past six.",
+    "topic": "vocab.gl2-u2c",
+    "unit": 2,
+    "difficulty": 2,
+    "partOfSpeech": "noun"
   },
   {
     "id": "v.city",
@@ -2061,19 +5690,6 @@
     "partOfSpeech": "noun"
   },
   {
-    "id": "v.corner",
-    "en": "corner",
-    "de": [
-      "Ecke"
-    ],
-    "enAlternatives": [],
-    "example": "The shop is on the corner.",
-    "topic": "vocab.london-city",
-    "unit": 3,
-    "difficulty": 3,
-    "partOfSpeech": "noun"
-  },
-  {
     "id": "v.cross",
     "en": "to cross",
     "de": [
@@ -2127,25 +5743,6 @@
     "unit": 3,
     "difficulty": 3,
     "partOfSpeech": "other"
-  },
-  {
-    "id": "v.amazing",
-    "en": "amazing",
-    "de": [
-      "toll",
-      "erstaunlich"
-    ],
-    "enAlternatives": [
-      "great",
-      "fantastic",
-      "awesome",
-      "wonderful"
-    ],
-    "example": "The view from the London Eye is amazing.",
-    "topic": "vocab.london-city",
-    "unit": 3,
-    "difficulty": 3,
-    "partOfSpeech": "adjective"
   },
   {
     "id": "v.famous",
@@ -2218,24 +5815,6 @@
     "unit": 3,
     "difficulty": 2,
     "partOfSpeech": "verb"
-  },
-  {
-    "id": "v.trip",
-    "en": "trip",
-    "de": [
-      "Ausflug",
-      "Reise"
-    ],
-    "enAlternatives": [
-      "excursion",
-      "outing",
-      "journey"
-    ],
-    "example": "Our class went on a trip to the zoo.",
-    "topic": "vocab.london-city",
-    "unit": 3,
-    "difficulty": 2,
-    "partOfSpeech": "noun"
   },
   {
     "id": "v.sightseeing",
@@ -2376,22 +5955,6 @@
     "partOfSpeech": "noun"
   },
   {
-    "id": "v.coach",
-    "en": "coach",
-    "de": [
-      "Trainer",
-      "Trainerin"
-    ],
-    "enAlternatives": [
-      "trainer"
-    ],
-    "example": "Our coach is very strict.",
-    "topic": "vocab.sport-health",
-    "unit": 4,
-    "difficulty": 3,
-    "partOfSpeech": "noun"
-  },
-  {
     "id": "v.train",
     "en": "to train",
     "de": [
@@ -2420,21 +5983,6 @@
     "topic": "vocab.sport-health",
     "unit": 4,
     "difficulty": 3,
-    "partOfSpeech": "noun"
-  },
-  {
-    "id": "v.competition",
-    "en": "competition",
-    "de": [
-      "Wettbewerb"
-    ],
-    "enAlternatives": [
-      "contest"
-    ],
-    "example": "She won a swimming competition.",
-    "topic": "vocab.sport-health",
-    "unit": 4,
-    "difficulty": 4,
     "partOfSpeech": "noun"
   },
   {
@@ -2941,19 +6489,6 @@
     "unit": 5,
     "difficulty": 4,
     "partOfSpeech": "verb"
-  },
-  {
-    "id": "v.news",
-    "en": "news",
-    "de": [
-      "Nachrichten (Neuigkeiten)"
-    ],
-    "enAlternatives": [],
-    "example": "Have you heard the news?",
-    "topic": "vocab.media-communication",
-    "unit": 5,
-    "difficulty": 3,
-    "partOfSpeech": "noun"
   },
   {
     "id": "v.advert",

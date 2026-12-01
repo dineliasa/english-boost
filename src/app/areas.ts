@@ -14,6 +14,7 @@ export const AREA_ROUTE: Record<Competency, string> = {
 
 export const SESSION_LABEL: Record<SessionKind, string> = {
   placement: 'Einstufungstest',
+  exam: 'Probearbeit',
   daily: 'Tageseinheit',
   vocabulary: 'Vokabeln',
   grammar: 'Grammatik',

@@ -21,11 +21,17 @@ export function VocabularyTopicPage() {
   const words = library.vocabulary.filter((v) => v.topic === topic)
   if (!progress) return null
   if (words.length === 0) return <PageHeader title="Thema nicht gefunden" />
+  const unsure = words.filter((v) => v.status === 'provisional').length
 
   return (
     <>
       <PageHeader eyebrow="Vokabeln" title={topicLabel(topic)}>
         {words.length} Wörter
+        {unsure > 0 && (
+          <p className="mt-2 text-small">
+            {unsure} {unsure === 1 ? 'Wort ist' : 'Wörter sind'} als „unsicher“ markiert: vom unscharfen Foto gelesen. Bitte im Buch nachschauen.
+          </p>
+        )}
       </PageHeader>
       <Button asChild variant="accent" size="lg" block className="mb-6">
         <Link to={`/vokabeln/lernen?thema=${encodeURIComponent(topic)}`}>
@@ -43,6 +49,7 @@ export function VocabularyTopicPage() {
                   <span lang="en" className="text-body font-bold">{v.en}</span>
                   <Badge tone={s.tone}>{s.label}</Badge>
                   {isDifficult(p) && <Badge tone="wrong">schwierig</Badge>}
+                  {v.status === 'provisional' && <Badge tone="brand">unsicher</Badge>}
                 </p>
                 <p className="text-small">{v.de.join(', ')}</p>
                 <p lang="en" className="mt-1 text-small italic text-fg-muted">{v.example}</p>

@@ -107,6 +107,16 @@ describe('Lerneinheit', () => {
     expect(s.length).toBeGreaterThan(0)
     expect(s.every((v) => v.topic === 'vocab.media-communication')).toBe(true)
   })
+  it('Unit-Wahl (Klassenarbeit): nur diese Units, auch über der aktuellen, bis zu 10 neue', () => {
+    const s = buildSession(library.vocabulary, new Map(), { now, currentUnit: 0, units: [1, 2] })
+    expect(s).toHaveLength(10)
+    expect(s.every((v) => v.unit === 1 || v.unit === 2)).toBe(true)
+  })
+  it('Unit-Wahl ignoriert das Tageslimit für neue Wörter', () => {
+    const seen = library.vocabulary.filter((v) => (v.unit ?? 0) > 2).slice(0, 20)
+    const progress = new Map<string, VocabularyProgress>(seen.map((v) => [v.id, { itemId: v.id, box: 2, dueAt: now + DAY, correctCount: 1, wrongCount: 0, lastSeenAt: now, introducedAt: now }]))
+    expect(buildSession(library.vocabulary, progress, { now, currentUnit: 6, units: [2] }).length).toBe(10)
+  })
 })
 
 describe('Vokabel als Aufgabe', () => {

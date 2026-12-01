@@ -17,9 +17,17 @@ export const DEFAULT_TOPIC_GRADE = 6
 export const TOPICS = {
   // Wortschatz
   'vocab.everyday': { label: 'Alltag', unit: 0, confirmed: true },
-  'vocab.school': { label: 'Schule', unit: 2, confirmed: true },
-  'vocab.family-friends': { label: 'Familie und Freunde', unit: 1, confirmed: true },
-  'vocab.free-time': { label: 'Freizeit', unit: 1, confirmed: true },
+  // Grundwortschatz, der nicht in der Word bank von Green Line 2 steht (früher Unit 1 und 2)
+  'vocab.school': { label: 'Schule', unit: 0, confirmed: true },
+  'vocab.family-friends': { label: 'Familie und Freunde', unit: 0, confirmed: true },
+  'vocab.free-time': { label: 'Freizeit', unit: 0, confirmed: true },
+  // Word bank Green Line 2, Unit 1 und 2 (Fotos vom 01.12.2026)
+  'vocab.gl2-u1a': { label: 'My friends and I: Check-in und Station 1', unit: 1, confirmed: true },
+  'vocab.gl2-u1b': { label: 'My friends and I: Station 2 und 3', unit: 1, confirmed: true },
+  'vocab.gl2-u1c': { label: 'My friends and I: Story und Extras', unit: 1, confirmed: true },
+  'vocab.gl2-u2a': { label: "Let's discover TTS!: Check-in und Station 1", unit: 2, confirmed: true },
+  'vocab.gl2-u2b': { label: "Let's discover TTS!: Station 2 und Jobs", unit: 2, confirmed: true },
+  'vocab.gl2-u2c': { label: "Let's discover TTS!: Story und Präsentation", unit: 2, confirmed: true },
   'vocab.london-city': { label: 'London und Stadt', unit: 3, confirmed: true },
   'vocab.sport-health': { label: 'Sport und Gesundheit', unit: 4, confirmed: true },
   'vocab.media-communication': { label: 'Medien und Kommunikation', unit: 5, confirmed: true },

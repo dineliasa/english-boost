@@ -1,5 +1,5 @@
 import { useLiveQuery } from 'dexie-react-hooks'
-import { ArrowRight, Languages, Settings, Target } from 'lucide-react'
+import { ArrowRight, CalendarClock, Languages, Settings, Target } from 'lucide-react'
 import { Link } from 'react-router'
 import { AREA_ROUTE, SESSION_LABEL } from '@/app/areas'
 import { LevelMeter } from '@/components/level-meter'
@@ -17,6 +17,9 @@ import { useProfile } from '@/lib/hooks'
 import { library } from '@/content/library'
 import { buildSession } from '@/engine/vocab'
 import { useVocabProgress } from '@/lib/vocab-data'
+import { activeExam, todayIndex, type ActiveExam } from '@/content/exams'
+import { useStepDone } from '@/lib/exam-data'
+import { countdownLabel, examDateLabel } from '@/pages/exam/overview'
 
 export function DashboardPage() {
   const profile = useProfile()
@@ -35,6 +38,7 @@ export function DashboardPage() {
   const minutes = minutesToday(data.attempts)
   const goal = profile.dailyGoalMinutes
   const recent = summarizeSessions(data.sessions, data.attempts)
+  const exam = activeExam(Date.now())
 
   return (
     <div className="flex flex-col gap-6">
@@ -50,7 +54,7 @@ export function DashboardPage() {
         </Button>
       </header>
 
-      <NextStep data={data} />
+      {exam && !data.active ? <ExamCard active={exam} /> : <NextStep data={data} />}
 
       <Card>
         <div className="flex items-center justify-between">
@@ -185,6 +189,43 @@ function NextStep({ data }: { data: DashData }) {
           {cta} <ArrowRight aria-hidden />
         </Link>
       </Button>
+    </section>
+  )
+}
+
+/** Steht eine Arbeit an, ersetzt diese Karte die Empfehlung: nur noch Arbeits-Themen (Phase 6). */
+function ExamCard({ active }: { active: ActiveExam }) {
+  const { exam, phase } = active
+  const { isDone, ready } = useStepDone(exam)
+  const day = exam.plan[todayIndex(exam, Date.now())]
+  const next = phase === 'after' || !day ? undefined : day.steps.find((s) => !isDone(s, day.date))
+  const reason =
+    phase === 'after'
+      ? 'Wie lief es? Sag kurz, was schwer war. Dann weißt du, was du noch üben kannst.'
+      : !ready
+        ? ''
+        : next
+          ? `Heute dran: ${next.label}, etwa ${next.minutes} Minuten.`
+          : 'Für heute ist alles erledigt. Stark!'
+  return (
+    <section className="rounded-card bg-inverse p-card text-fg-on-inverse shadow-raised" aria-labelledby="exam-card-title">
+      <p className="flex items-center gap-2 text-small font-semibold text-fg-on-inverse-muted">
+        <CalendarClock className="size-4" aria-hidden /> Englischarbeit · {examDateLabel(exam)}
+      </p>
+      <h2 id="exam-card-title" className="mt-1 text-heading">
+        {countdownLabel(active)}
+      </h2>
+      <p className="mt-2 min-h-5 text-small text-fg-on-inverse-muted">{reason}</p>
+      <Button asChild variant="accent" size="lg" block className="mt-6">
+        <Link to={next?.to ?? '/arbeit'}>
+          {phase === 'after' ? 'Was war schwer?' : next ? 'Los geht’s' : 'Zum Lernplan'} <ArrowRight aria-hidden />
+        </Link>
+      </Button>
+      {next && (
+        <Link to="/arbeit" className="mt-3 flex min-h-touch items-center justify-center text-small font-semibold underline underline-offset-4">
+          Ganzen Lernplan ansehen
+        </Link>
+      )}
     </section>
   )
 }

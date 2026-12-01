@@ -2,6 +2,9 @@ import { createHashRouter } from 'react-router'
 import { AppShell } from '@/components/layout/app-shell'
 import { DashboardPage } from '@/pages/dashboard'
 import { DesignSystemPage } from '@/pages/design-system'
+import { ExamPage } from '@/pages/exam/overview'
+import { ExamProbePage } from '@/pages/exam/probe'
+import { ExamWritingPage } from '@/pages/exam/writing'
 import { PlacementIntroPage } from '@/pages/placement/intro'
 import { PlacementResultPage } from '@/pages/placement/result'
 import { PlacementRunPage } from '@/pages/placement/run'
@@ -28,6 +31,7 @@ export const router = createHashRouter([
       // Fokusmodus ohne Navigation
       { path: 'einstufung/test', element: <PlacementRunPage /> },
       { path: 'vokabeln/lernen', element: <VocabularySessionPage /> },
+      { path: 'arbeit/probe', element: <ExamProbePage /> },
       { path: 'grammatik/:id/ueben', element: <GrammarSessionPage mode="practice" /> },
       { path: 'grammatik/:id/kontrolle', element: <GrammarSessionPage mode="check" /> },
       {
@@ -35,17 +39,19 @@ export const router = createHashRouter([
         children: [
           { index: true, element: <DashboardPage /> },
           { path: 'profil', element: <ProfilePage /> },
+          { path: 'arbeit', element: <ExamPage /> },
+          { path: 'arbeit/schreiben', element: <ExamWritingPage /> },
           { path: 'vokabeln', element: <VocabularyOverviewPage /> },
           { path: 'vokabeln/thema/:topic', element: <VocabularyTopicPage /> },
           { path: 'grammatik', element: <GrammarOverviewPage /> },
           { path: 'grammatik/:id', element: <GrammarModulePage /> },
-          { path: 'ueben', element: <Placeholder title="Üben" phase={6} /> },
-          { path: 'ueben/lesen', element: <Placeholder title="Lesen & Hören" phase={6} /> },
-          { path: 'ueben/schreiben', element: <Placeholder title="Schreiben" phase={6} /> },
-          { path: 'fortschritt', element: <Placeholder title="Fortschritt" phase={7} /> },
+          { path: 'ueben', element: <Placeholder title="Üben" phase={7} /> },
+          { path: 'ueben/lesen', element: <Placeholder title="Lesen & Hören" phase={7} /> },
+          { path: 'ueben/schreiben', element: <Placeholder title="Schreiben" phase={7} /> },
+          { path: 'fortschritt', element: <Placeholder title="Fortschritt" phase={8} /> },
           { path: 'fortschritt/einstufung', element: <PlacementIntroPage /> },
           { path: 'einstufung/ergebnis/:id', element: <PlacementResultPage /> },
-          { path: 'fortschritt/eltern', element: <Placeholder title="Elternbereich" phase={8} /> },
+          { path: 'fortschritt/eltern', element: <Placeholder title="Elternbereich" phase={9} /> },
           { path: '*', element: <Placeholder title="Seite nicht gefunden" phase={2} /> },
         ],
       },

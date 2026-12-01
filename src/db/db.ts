@@ -28,7 +28,7 @@ export interface ParentSettings {
   createdAt: number
 }
 
-export type SessionKind = 'placement' | 'daily' | 'vocabulary' | 'grammar' | 'reading' | 'listening' | 'writing'
+export type SessionKind = 'placement' | 'exam' | 'daily' | 'vocabulary' | 'grammar' | 'reading' | 'listening' | 'writing'
 
 export interface LearningSession {
   id: string

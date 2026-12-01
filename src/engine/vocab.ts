@@ -110,6 +110,8 @@ export interface SessionOptions {
   now: number
   currentUnit: number
   topic?: string
+  /** Nur Wörter dieser Units (Klassenarbeit). Wie beim Thema gilt keine Tagesgrenze. */
+  units?: readonly number[]
   size?: number
   /** Neue Wörter pro Einheit */
   newLimit?: number
@@ -118,6 +120,8 @@ export interface SessionOptions {
 }
 
 export const DAILY_NEW_LIMIT = 15
+/** Neue Wörter pro Einheit beim Lernen für die Klassenarbeit */
+export const EXAM_NEW_LIMIT = 10
 
 export function newToday(progress: ReadonlyMap<string, VocabularyProgress>, now: number): number {
   const from = startOfDay(now)
@@ -130,11 +134,17 @@ export function newToday(progress: ReadonlyMap<string, VocabularyProgress>, now:
  * Stellt eine Lerneinheit zusammen: erst fällige Wörter (schwierige zuerst, dann niedrige Boxen),
  * dann neue Wörter bis zur aktuellen Unit in Buchreihenfolge (höchstens 5 pro Einheit, 15 pro Tag).
  * Bei gewähltem Thema gilt die Tagesgrenze nicht, weil das Kind bewusst mehr lernen will.
+ * Gleiches gilt für gewählte Units (Klassenarbeit), dort bis zu 10 neue Wörter pro Einheit.
  */
 export function buildSession(items: readonly VocabularyItem[], progress: ReadonlyMap<string, VocabularyProgress>, opts: SessionOptions): VocabularyItem[] {
-  const { now, currentUnit, topic, size = 12, dailyNewLimit = DAILY_NEW_LIMIT } = opts
-  const newLimit = topic ? (opts.newLimit ?? 5) : Math.max(0, Math.min(opts.newLimit ?? 5, dailyNewLimit - newToday(progress, now)))
-  const pool = topic ? items.filter((i) => i.topic === topic) : items
+  const { now, currentUnit, topic, units, size = 12, dailyNewLimit = DAILY_NEW_LIMIT } = opts
+  const chosen = !!topic || !!units?.length
+  const newLimit = topic
+    ? (opts.newLimit ?? 5)
+    : units?.length
+      ? (opts.newLimit ?? EXAM_NEW_LIMIT)
+      : Math.max(0, Math.min(opts.newLimit ?? 5, dailyNewLimit - newToday(progress, now)))
+  const pool = items.filter((i) => (!topic || i.topic === topic) && (!units?.length || units.includes(i.unit ?? 0)))
   const due = pool
     .filter((i) => {
       const p = progress.get(i.id)
@@ -146,7 +156,7 @@ export function buildSession(items: readonly VocabularyItem[], progress: Readonl
       return Number(isDifficult(pb)) - Number(isDifficult(pa)) || pa.box - pb.box || pa.dueAt - pb.dueAt
     })
   const fresh = pool
-    .filter((i) => !progress.has(i.id) && (topic || (i.unit ?? 0) <= currentUnit))
+    .filter((i) => !progress.has(i.id) && (chosen || (i.unit ?? 0) <= currentUnit))
     .sort((a, b) => (a.unit ?? 0) - (b.unit ?? 0) || a.difficulty - b.difficulty)
   const session = due.slice(0, size)
   for (const i of fresh) {

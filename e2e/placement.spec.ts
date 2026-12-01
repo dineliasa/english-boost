@@ -3,6 +3,11 @@ import { answerCurrent, createProfile, expectNoA11yViolations, loadExercises } f
 
 const lib = loadExercises()
 
+// Außerhalb jeder Klassenarbeit: sonst ersetzt die Prüfungskarte den Hinweis auf den Einstufungstest
+test.beforeEach(async ({ page }) => {
+  await page.clock.setFixedTime(new Date('2026-10-01T10:00:00+02:00'))
+})
+
 test('Profil anlegen und leeres Dashboard ohne Fake-Daten', async ({ page }) => {
   await createProfile(page)
   await expect(page.getByText('Heute noch nicht gelernt.')).toBeVisible()

@@ -103,6 +103,8 @@ export const VocabularyItem = z.object({
   difficulty: Difficulty,
   partOfSpeech: z.enum(['noun', 'verb', 'adjective', 'adverb', 'phrase', 'other']),
   ipa: z.string().optional(),
+  /** provisional = vom unscharfen Foto der Word bank gelesen, im Buch gegenprüfen */
+  status: ContentStatus.default('confirmed'),
 })
 export type VocabularyItem = z.infer<typeof VocabularyItem>
 

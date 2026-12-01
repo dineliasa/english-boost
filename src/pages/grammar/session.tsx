@@ -1,7 +1,8 @@
-import { ArrowRight, Check, X } from 'lucide-react'
+import { ArrowRight, X } from 'lucide-react'
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router'
 import { ExercisePlayer } from '@/components/learning/exercise-player'
+import { SolutionList } from '@/components/learning/solution-list'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { Card, CardTitle } from '@/components/ui/card'
@@ -9,10 +10,9 @@ import { Progress } from '@/components/ui/progress'
 import { getExercise } from '@/content/library'
 import type { Exercise, GrammarModule } from '@/content/schema'
 import { finishSession, recordAttempt, startSession } from '@/db/repo'
-import { evaluateCheck, passMark, solutionOf } from '@/engine/grammar'
+import { evaluateCheck, passMark } from '@/engine/grammar'
 import { getModule } from '@/lib/grammar-data'
 import { useProfile } from '@/lib/hooks'
-import { cn } from '@/lib/cn'
 
 type Mode = 'practice' | 'check'
 
@@ -184,35 +184,7 @@ function CheckResult({ module, answers, onAgain, onBack }: { module: GrammarModu
 
       <Card aria-labelledby="solutions">
         <CardTitle id="solutions">Die Auflösung</CardTitle>
-        <ol className="mt-3 flex flex-col divide-y divide-line">
-          {answers.map((a, i) => (
-            <li key={a.exercise.id} className="py-4">
-              <p className="flex items-start gap-2">
-                <span
-                  className={cn('mt-0.5 grid size-6 shrink-0 place-items-center rounded-pill', a.correct ? 'bg-correct-surface text-correct' : 'bg-wrong-surface text-wrong')}
-                >
-                  {a.correct ? <Check className="size-4" aria-hidden /> : <X className="size-4" aria-hidden />}
-                </span>
-                <span className="sr-only">{a.correct ? 'Richtig:' : 'Falsch:'}</span>
-                <span>
-                  <span className="text-small text-fg-muted">Frage {i + 1}</span>
-                  <span lang="en" className="block font-semibold">{a.exercise.prompt.replace('___', '…')}</span>
-                </span>
-              </p>
-              <div className="mt-2 pl-8 text-small">
-                {!a.correct && (
-                  <p>
-                    Deine Antwort: <span lang="en" className="font-semibold">{a.answer}</span>
-                  </p>
-                )}
-                <p>
-                  Richtig: <span lang="en" className="font-semibold">{solutionOf(a.exercise)}</span>
-                </p>
-                {!a.correct && <p className="mt-1 text-fg-muted">{a.exercise.explanation}</p>}
-              </div>
-            </li>
-          ))}
-        </ol>
+        <SolutionList answers={answers} />
       </Card>
 
       <div className="flex flex-col gap-3">

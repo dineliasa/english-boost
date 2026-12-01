@@ -27,6 +27,10 @@ export function VocabularySessionPage() {
   const navigate = useNavigate()
   const [params] = useSearchParams()
   const topic = params.get('thema') ?? undefined
+  const unitParam = params.get('unit') ?? ''
+  const units = useMemo(() => unitParam.split(',').filter(Boolean).map(Number).filter((n) => Number.isInteger(n) && n >= 0 && n <= 6), [unitParam])
+  const back = params.get('zurueck') === 'arbeit' ? '/arbeit' : '/vokabeln'
+  const title = topic ? topicLabel(topic) : units.length ? `Vokabeln Unit ${units.join(' und ')}` : 'Vokabeln'
   const [queue, setQueue] = useState<Card[] | null>(null)
   const [index, setIndex] = useState(0)
   const [sessionId, setSessionId] = useState<string | null>(null)
@@ -39,7 +43,7 @@ export function VocabularySessionPage() {
     let cancelled = false
     ;(async () => {
       const progress = new Map((await db.vocabProgress.toArray()).map((p) => [p.itemId, p] as const))
-      const items = buildSession(library.vocabulary, progress, { now: Date.now(), currentUnit: profile.currentUnit, topic })
+      const items = buildSession(library.vocabulary, progress, { now: Date.now(), currentUnit: profile.currentUnit, topic, units })
       if (cancelled) return
       setQueue(items.map((item) => ({ item, mode: modeForBox(progress.get(item.id)?.box), retry: false })))
       setIndex(0)
@@ -49,7 +53,7 @@ export function VocabularySessionPage() {
     return () => {
       cancelled = true
     }
-  }, [profile?.id, topic, round]) // eslint-disable-line react-hooks/exhaustive-deps
+  }, [profile?.id, topic, unitParam, round]) // eslint-disable-line react-hooks/exhaustive-deps
 
   const card = queue?.[index]
   const exercise = useMemo(() => (card ? toExercise(card.item, card.mode, library.vocabulary) : null), [card])
@@ -59,7 +63,7 @@ export function VocabularySessionPage() {
 
   async function ensureSession(): Promise<string> {
     if (sessionId) return sessionId
-    const id = await startSession('vocabulary', topic)
+    const id = await startSession('vocabulary', topic ?? (units.length ? `unit:${units.join(',')}` : undefined))
     setSessionId(id)
     return id
   }
@@ -69,11 +73,11 @@ export function VocabularySessionPage() {
       <header className="mb-6">
         <div className="flex items-center justify-between gap-3">
           <p className="text-small font-semibold">
-            {topic ? topicLabel(topic) : 'Vokabeln'}
+            {title}
             {!done && queue.length > 0 && ` · ${index + 1} von ${queue.length}`}
           </p>
           <Button asChild variant="ghost">
-            <Link to="/vokabeln" onClick={() => sessionId && finishSession(sessionId)}>
+            <Link to={back} onClick={() => sessionId && finishSession(sessionId)}>
               <X aria-hidden /> Beenden
             </Link>
           </Button>
@@ -86,11 +90,11 @@ export function VocabularySessionPage() {
           <CardTitle>Gerade nichts zu lernen</CardTitle>
           <p className="mt-2 text-fg-muted">In diesem Bereich ist heute nichts fällig. Such dir ein anderes Thema aus.</p>
           <Button asChild size="lg" className="mt-6">
-            <Link to="/vokabeln">Zur Übersicht</Link>
+            <Link to={back}>Zur Übersicht</Link>
           </Button>
         </Card>
       ) : done ? (
-        <Summary results={results} onAgain={() => setRound((r) => r + 1)} onDone={() => navigate('/vokabeln')} />
+        <Summary results={results} onAgain={() => setRound((r) => r + 1)} onDone={() => navigate(back)} backLabel={back === '/arbeit' ? 'Zurück zur Klassenarbeit' : 'Zurück zu den Vokabeln'} />
       ) : (
         exercise &&
         card && (
@@ -124,7 +128,7 @@ export function VocabularySessionPage() {
   )
 }
 
-function Summary({ results, onAgain, onDone }: { results: { item: VocabularyItem; correct: boolean }[]; onAgain: () => void; onDone: () => void }) {
+function Summary({ results, onAgain, onDone, backLabel }: { results: { item: VocabularyItem; correct: boolean }[]; onAgain: () => void; onDone: () => void; backLabel: string }) {
   const right = results.filter((r) => r.correct).length
   const wrong = results.filter((r) => !r.correct)
   return (
@@ -152,7 +156,7 @@ function Summary({ results, onAgain, onDone }: { results: { item: VocabularyItem
           Noch eine Runde <ArrowRight aria-hidden />
         </Button>
         <Button size="lg" variant="secondary" block onClick={onDone}>
-          Zurück zu den Vokabeln
+          {backLabel}
         </Button>
       </div>
     </div>

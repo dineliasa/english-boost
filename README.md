@@ -7,8 +7,9 @@ Englisch lernen für Klasse 5 bis 8. Erst einmal für die 6. Klasse, passend zu 
 - Funktioniert nach dem ersten Öffnen auch offline.
 - Alle Lerndaten bleiben auf dem Gerät.
 
-> Stand: **Phase 5, Teil 1**. Einrichtung, Startseite, Einstufungstest und Vokabeltrainer funktionieren.
-> Neu: Grammatik Klasse 6 mit allen 16 Themen aus Green Line 2 in Buchreihenfolge, dazu die 10 Wiederholungsthemen aus Klasse 5. Jedes Thema: Regel, 12 Übungen, Lernkontrolle mit 8 Fragen.
+> Stand: **Phase 6**. Einrichtung, Startseite, Einstufungstest, Vokabeltrainer und Grammatik funktionieren.
+> Neu: Klassenarbeits-Modus. Die Startseite zeigt einen Countdown bis zur Arbeit, unter „Lernplan“ steht für jeden Tag, was dran ist. Dazu eine Probearbeit mit 30 Aufgaben und Auswertung nach Bereich, eine Schreibaufgabe mit Beispieltext und nach der Arbeit die Frage „Was war schwer?“. Erste Arbeit: Unit 1 und 2, Freitag 04.12.2026.
+> Grammatik Klasse 6 mit allen 16 Themen aus Green Line 2 in Buchreihenfolge, dazu die 10 Wiederholungsthemen aus Klasse 5. Jedes Thema: Regel, 12 Übungen, Lernkontrolle mit 8 Fragen.
 > Klasse 6 bis 8, Lesen, Hören und Schreiben folgen in den nächsten Schritten.
 
 ## Auf dem iPhone installieren
@@ -64,6 +65,10 @@ Hauptverzeichnis, vor dem Build `BASE_PATH=/unterordner/` setzen.
 | Vokabeln | Vokabel-Karte | Wortliste |
 |---|---|---|
 | ![](docs/screenshots/iphone-30-vokabeln.png) | ![](docs/screenshots/iphone-32-vokabel-feedback.png) | ![](docs/screenshots/iphone-33-vokabel-thema.png) |
+
+| Klassenarbeit | Lernplan | Probearbeit | Schreiben |
+|---|---|---|---|
+| ![](docs/screenshots/iphone-50-start-klassenarbeit.png) | ![](docs/screenshots/iphone-51-arbeit-plan.png) | ![](docs/screenshots/iphone-52-probe-frage.png) | ![](docs/screenshots/iphone-54-schreiben.png) |
 
 ## Dokumentation
 
