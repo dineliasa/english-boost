@@ -137,7 +137,7 @@ describe('Vokabel als Aufgabe', () => {
         }
       }
     }
-  })
+  }, 30_000) // alle Vokabeln mal alle Abfragearten, in CI langsamer als 5 s
 })
 
 describe('Tagesgrenze neue Wörter', () => {
