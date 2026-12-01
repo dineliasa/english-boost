@@ -1,0 +1,5742 @@
+[
+  {
+    "id": "g6.simple-past.p01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.simple-past",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Yesterday I ___ football with my friends.",
+    "options": [
+      "play",
+      "played",
+      "plays"
+    ],
+    "correctIndex": 1,
+    "explanation": "yesterday zeigt die Vergangenheit: played.",
+    "errorTag": "past.use",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past.p02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.simple-past",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "We ___ to the zoo last Saturday.",
+    "options": [
+      "goed",
+      "went",
+      "go"
+    ],
+    "correctIndex": 1,
+    "explanation": "go ist unregelmäßig: went.",
+    "errorTag": "past.irregular",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past.p03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.simple-past",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "My dad ___ the car two days ago.",
+    "options": [
+      "washed",
+      "washs",
+      "washd"
+    ],
+    "correctIndex": 0,
+    "explanation": "Regelmäßig: wash plus -ed.",
+    "errorTag": "past.regular",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past.p04",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.simple-past",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "The film ___ really funny.",
+    "options": [
+      "were",
+      "was",
+      "be"
+    ],
+    "correctIndex": 1,
+    "explanation": "Zu the film (it) gehört was.",
+    "errorTag": "past.irregular",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past.p05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.simple-past",
+    "difficulty": 2,
+    "instruction": "Schreib die Simple-Past-Form.",
+    "prompt": "stop",
+    "answers": [
+      "stopped"
+    ],
+    "caseSensitive": false,
+    "explanation": "Kurzer Vokal plus ein Konsonant: Das p wird verdoppelt.",
+    "errorTag": "past.regular",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past.p06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.simple-past",
+    "difficulty": 2,
+    "instruction": "Schreib die Simple-Past-Form.",
+    "prompt": "try",
+    "answers": [
+      "tried"
+    ],
+    "caseSensitive": false,
+    "explanation": "Konsonant plus y: aus y wird -ied.",
+    "errorTag": "past.regular",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past.p07",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.simple-past",
+    "difficulty": 2,
+    "instruction": "Schreib die Simple-Past-Form.",
+    "prompt": "see",
+    "answers": [
+      "saw"
+    ],
+    "caseSensitive": false,
+    "explanation": "see ist unregelmäßig: saw.",
+    "errorTag": "past.irregular",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past.p08",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.simple-past",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Last week Emma ___ a new bike. (buy)",
+    "answers": [
+      "bought"
+    ],
+    "caseSensitive": false,
+    "explanation": "buy ist unregelmäßig: bought.",
+    "errorTag": "past.irregular",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past.p09",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.simple-past",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "We ___ pizza at the party yesterday. (eat)",
+    "answers": [
+      "ate"
+    ],
+    "caseSensitive": false,
+    "explanation": "eat ist unregelmäßig: ate.",
+    "errorTag": "past.irregular",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past.p10",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.simple-past",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "The children ___ in the garden all afternoon. (be)",
+    "answers": [
+      "were"
+    ],
+    "caseSensitive": false,
+    "explanation": "Mehrere Personen: were.",
+    "errorTag": "past.irregular",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past.p11",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.simple-past",
+    "difficulty": 3,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Welcher Satz ist richtig?",
+    "options": [
+      "I have seen a fox last night.",
+      "I saw a fox last night.",
+      "I see a fox last night."
+    ],
+    "correctIndex": 1,
+    "explanation": "last night ist vorbei: Simple Past saw. Nicht have seen.",
+    "errorTag": "past.use",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past.p12",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.simple-past",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Wir haben gestern unsere Oma besucht.",
+    "tokens": [
+      "We",
+      "visited",
+      "our",
+      "gran",
+      "yesterday"
+    ],
+    "alternatives": [
+      "Yesterday we visited our gran"
+    ],
+    "explanation": "Deutsches Perfekt, englisches Simple Past: visited.",
+    "errorTag": "past.use",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past.k01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.simple-past",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Ravi ___ his homework after school.",
+    "options": [
+      "did",
+      "doed",
+      "done"
+    ],
+    "correctIndex": 0,
+    "explanation": "do ist unregelmäßig: did.",
+    "errorTag": "past.irregular",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past.k02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.simple-past",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "The girls ___ very happy.",
+    "options": [
+      "was",
+      "were",
+      "is"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mehrere Personen in der Vergangenheit: were.",
+    "errorTag": "past.irregular",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past.k03",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.simple-past",
+    "difficulty": 2,
+    "instruction": "Schreib die Simple-Past-Form.",
+    "prompt": "like",
+    "answers": [
+      "liked"
+    ],
+    "caseSensitive": false,
+    "explanation": "Stummes -e: nur -d anhängen.",
+    "errorTag": "past.regular",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past.k04",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.simple-past",
+    "difficulty": 2,
+    "instruction": "Schreib die Simple-Past-Form.",
+    "prompt": "carry",
+    "answers": [
+      "carried"
+    ],
+    "caseSensitive": false,
+    "explanation": "Konsonant plus y: aus y wird -ied.",
+    "errorTag": "past.regular",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past.k05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.simple-past",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Two years ago my family ___ to Bremen. (move)",
+    "answers": [
+      "moved"
+    ],
+    "caseSensitive": false,
+    "explanation": "Stummes -e: nur -d anhängen.",
+    "errorTag": "past.regular",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past.k06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.simple-past",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "I ___ a great idea this morning. (have)",
+    "answers": [
+      "had"
+    ],
+    "caseSensitive": false,
+    "explanation": "have ist unregelmäßig: had.",
+    "errorTag": "past.irregular",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past.k07",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.simple-past",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Welcher Satz stimmt?",
+    "options": [
+      "Last year we go to Spain.",
+      "Last year we went to Spain.",
+      "Last year we have gone to Spain."
+    ],
+    "correctIndex": 1,
+    "explanation": "last year: Simple Past went.",
+    "errorTag": "past.use",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past.k08",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.simple-past",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Sie hat letzte Woche einen Kuchen gemacht.",
+    "tokens": [
+      "She",
+      "made",
+      "a",
+      "cake",
+      "last",
+      "week"
+    ],
+    "alternatives": [
+      "Last week she made a cake"
+    ],
+    "explanation": "make ist unregelmäßig: made.",
+    "errorTag": "past.irregular",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past-questions.p01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.simple-past-questions",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "___ you like the film?",
+    "options": [
+      "Do",
+      "Did",
+      "Was"
+    ],
+    "correctIndex": 1,
+    "explanation": "Frage in der Vergangenheit mit Vollverb: Did.",
+    "errorTag": "past-q.did",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past-questions.p02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.simple-past-questions",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Did she ___ the bus?",
+    "options": [
+      "missed",
+      "miss",
+      "misses"
+    ],
+    "correctIndex": 1,
+    "explanation": "Nach did steht die Grundform: miss.",
+    "errorTag": "past-q.base",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past-questions.p03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.simple-past-questions",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "We ___ go out because it was raining.",
+    "options": [
+      "didn't",
+      "don't",
+      "wasn't"
+    ],
+    "correctIndex": 0,
+    "explanation": "Verneinung in der Vergangenheit: didn't plus Grundform.",
+    "errorTag": "past-q.negation",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past-questions.p04",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.simple-past-questions",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "___ the shops open on Sunday?",
+    "options": [
+      "Did",
+      "Was",
+      "Were"
+    ],
+    "correctIndex": 2,
+    "explanation": "the shops ist Mehrzahl, und be braucht kein did: Were.",
+    "errorTag": "past-q.was",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past-questions.p05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.simple-past-questions",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Where ___ you go last weekend? (did)",
+    "answers": [
+      "did"
+    ],
+    "caseSensitive": false,
+    "explanation": "Fragewort plus did plus Subjekt plus Grundform.",
+    "errorTag": "past-q.did",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past-questions.p06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.simple-past-questions",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "I didn't ___ my homework yesterday. (do)",
+    "answers": [
+      "do"
+    ],
+    "caseSensitive": false,
+    "explanation": "Nach didn't steht die Grundform: do.",
+    "errorTag": "past-q.base",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past-questions.p07",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.simple-past-questions",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Did Max ___ you the news? (tell)",
+    "answers": [
+      "tell"
+    ],
+    "caseSensitive": false,
+    "explanation": "Nach did steht die Grundform: tell.",
+    "errorTag": "past-q.base",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past-questions.p08",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.simple-past-questions",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Leo ___ at school on Monday. He was ill. (war nicht)",
+    "answers": [
+      "was not",
+      "wasn't"
+    ],
+    "caseSensitive": false,
+    "explanation": "Verneinung von was: was not.",
+    "errorTag": "past-q.was",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past-questions.p09",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.simple-past-questions",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Did you enjoy the trip? Yes, I ___.",
+    "answers": [
+      "did"
+    ],
+    "caseSensitive": false,
+    "explanation": "Kurzantwort: Yes, I did.",
+    "errorTag": "past-q.did",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past-questions.p10",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.simple-past-questions",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Welche Frage ist richtig?",
+    "options": [
+      "What did you bought?",
+      "What did you buy?",
+      "What you bought?"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fragewort, did, Subjekt, Grundform: What did you buy?",
+    "errorTag": "past-q.base",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past-questions.p11",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.simple-past-questions",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Sie hat mich nicht angerufen.",
+    "tokens": [
+      "She",
+      "didn't",
+      "call",
+      "me"
+    ],
+    "alternatives": [],
+    "explanation": "didn't plus Grundform call.",
+    "errorTag": "past-q.negation",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past-questions.p12",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.simple-past-questions",
+    "difficulty": 3,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Wann bist du nach Hause gekommen?",
+    "tokens": [
+      "When",
+      "did",
+      "you",
+      "come",
+      "home"
+    ],
+    "alternatives": [],
+    "explanation": "Fragewort, did, Subjekt, Grundform.",
+    "errorTag": "past-q.did",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past-questions.k01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.simple-past-questions",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Did they ___ the match?",
+    "options": [
+      "won",
+      "win",
+      "wins"
+    ],
+    "correctIndex": 1,
+    "explanation": "Nach did steht die Grundform: win.",
+    "errorTag": "past-q.base",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past-questions.k02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.simple-past-questions",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "___ it cold yesterday?",
+    "options": [
+      "Did",
+      "Was",
+      "Were"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bei be kein did. it gehört zu was: Was it cold?",
+    "errorTag": "past-q.was",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past-questions.k03",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.simple-past-questions",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "My parents ___ the noise. They were asleep. (hörten nicht)",
+    "answers": [
+      "didn't hear",
+      "did not hear"
+    ],
+    "caseSensitive": false,
+    "explanation": "Verneinung: didn't plus Grundform hear.",
+    "errorTag": "past-q.negation",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past-questions.k04",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.simple-past-questions",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "What time ___ the film start? (did)",
+    "answers": [
+      "did"
+    ],
+    "caseSensitive": false,
+    "explanation": "Frage mit Fragewort: What time did …?",
+    "errorTag": "past-q.did",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past-questions.k05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.simple-past-questions",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Ella didn't ___ to the party. (come)",
+    "answers": [
+      "come"
+    ],
+    "caseSensitive": false,
+    "explanation": "Nach didn't steht die Grundform: come.",
+    "errorTag": "past-q.base",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past-questions.k06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.simple-past-questions",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Were you tired? No, I ___.",
+    "answers": [
+      "was not",
+      "wasn't"
+    ],
+    "caseSensitive": false,
+    "explanation": "Kurzantwort zu Were you …?: No, I wasn't.",
+    "errorTag": "past-q.was",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past-questions.k07",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.simple-past-questions",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Welcher Satz ist richtig?",
+    "options": [
+      "He didn't went to school.",
+      "He didn't go to school.",
+      "He not went to school."
+    ],
+    "correctIndex": 1,
+    "explanation": "didn't plus Grundform: didn't go.",
+    "errorTag": "past-q.base",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.simple-past-questions.k08",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.simple-past-questions",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Hast du gestern Tennis gespielt?",
+    "tokens": [
+      "Did",
+      "you",
+      "play",
+      "tennis",
+      "yesterday"
+    ],
+    "alternatives": [],
+    "explanation": "Did plus Subjekt plus Grundform.",
+    "errorTag": "past-q.did",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.comparison.p01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.comparison",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "A cat is ___ than an elephant.",
+    "options": [
+      "small",
+      "smaller",
+      "smallest"
+    ],
+    "correctIndex": 1,
+    "explanation": "Vergleich zwischen zwei Dingen: Komparativ smaller.",
+    "errorTag": "comp.er-est",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.comparison.p02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.comparison",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "This is the ___ book in the library.",
+    "options": [
+      "more interesting",
+      "most interesting",
+      "interestingest"
+    ],
+    "correctIndex": 1,
+    "explanation": "Langes Adjektiv, Superlativ: the most interesting.",
+    "errorTag": "comp.more-most",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.comparison.p03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.comparison",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "My marks are ___ than last year.",
+    "options": [
+      "gooder",
+      "better",
+      "best"
+    ],
+    "correctIndex": 1,
+    "explanation": "good ist unregelmäßig: better.",
+    "errorTag": "comp.irregular",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.comparison.p04",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.comparison",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Tom is as tall ___ his dad.",
+    "options": [
+      "than",
+      "as",
+      "like"
+    ],
+    "correctIndex": 1,
+    "explanation": "Gleich groß: as tall as.",
+    "errorTag": "comp.than-as",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.comparison.p05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.comparison",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "big: Our new flat is ___ than the old one.",
+    "answers": [
+      "bigger"
+    ],
+    "caseSensitive": false,
+    "explanation": "Kurzer Vokal plus ein Konsonant: g wird verdoppelt.",
+    "errorTag": "comp.er-est",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.comparison.p06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.comparison",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "happy: Saturday is the ___ day of the week.",
+    "answers": [
+      "happiest"
+    ],
+    "caseSensitive": false,
+    "explanation": "Konsonant plus y: aus y wird -iest.",
+    "errorTag": "comp.er-est",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.comparison.p07",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.comparison",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "expensive: This phone is ___ than mine.",
+    "answers": [
+      "more expensive"
+    ],
+    "caseSensitive": false,
+    "explanation": "Langes Adjektiv: more expensive.",
+    "errorTag": "comp.more-most",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.comparison.p08",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.comparison",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "bad: That was the ___ film I have ever seen.",
+    "answers": [
+      "worst"
+    ],
+    "caseSensitive": false,
+    "explanation": "bad, worse, the worst.",
+    "errorTag": "comp.irregular",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.comparison.p09",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.comparison",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Ella is older ___ her cousin. (als)",
+    "answers": [
+      "than"
+    ],
+    "caseSensitive": false,
+    "explanation": "als beim Vergleich heißt than.",
+    "errorTag": "comp.than-as",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.comparison.p10",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.comparison",
+    "difficulty": 3,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Welcher Satz ist richtig?",
+    "options": [
+      "Maths is more easier than French.",
+      "Maths is easier than French.",
+      "Maths is more easy than French."
+    ],
+    "correctIndex": 1,
+    "explanation": "easy endet auf -y: easier. Nie more und -er zusammen.",
+    "errorTag": "comp.er-est",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.comparison.p11",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.comparison",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Der Hund ist so laut wie die Katze.",
+    "tokens": [
+      "The",
+      "dog",
+      "is",
+      "as",
+      "loud",
+      "as",
+      "the",
+      "cat"
+    ],
+    "alternatives": [],
+    "explanation": "Gleich laut: as loud as.",
+    "errorTag": "comp.than-as",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.comparison.p12",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.comparison",
+    "difficulty": 3,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Das ist der schönste Strand in Cornwall.",
+    "tokens": [
+      "This",
+      "is",
+      "the",
+      "most",
+      "beautiful",
+      "beach",
+      "in",
+      "Cornwall"
+    ],
+    "alternatives": [],
+    "explanation": "beautiful ist lang: the most beautiful.",
+    "errorTag": "comp.more-most",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.comparison.k01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.comparison",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Today is ___ than yesterday.",
+    "options": [
+      "hot",
+      "hotter",
+      "hottest"
+    ],
+    "correctIndex": 1,
+    "explanation": "Vergleich zweier Tage: hotter, mit doppeltem t.",
+    "errorTag": "comp.er-est",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.comparison.k02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.comparison",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Who is the ___ player in your team?",
+    "options": [
+      "best",
+      "goodest",
+      "better"
+    ],
+    "correctIndex": 0,
+    "explanation": "good, better, the best.",
+    "errorTag": "comp.irregular",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.comparison.k03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.comparison",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "My bag is ___ than yours.",
+    "options": [
+      "heavyer",
+      "heavier",
+      "more heavy"
+    ],
+    "correctIndex": 1,
+    "explanation": "Konsonant plus y: heavier.",
+    "errorTag": "comp.er-est",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.comparison.k04",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.comparison",
+    "difficulty": 3,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "famous: She is ___ than her sister.",
+    "answers": [
+      "more famous"
+    ],
+    "caseSensitive": false,
+    "explanation": "famous hat zwei Silben ohne -y: more famous.",
+    "errorTag": "comp.more-most",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.comparison.k05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.comparison",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "bad: My cold is ___ today than yesterday.",
+    "answers": [
+      "worse"
+    ],
+    "caseSensitive": false,
+    "explanation": "bad, worse, the worst.",
+    "errorTag": "comp.irregular",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.comparison.k06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.comparison",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "nice: This is the ___ café in town.",
+    "answers": [
+      "nicest"
+    ],
+    "caseSensitive": false,
+    "explanation": "Stummes -e: nur -st anhängen.",
+    "errorTag": "comp.er-est",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.comparison.k07",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.comparison",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Leo is not as fast ___ Ravi.",
+    "options": [
+      "than",
+      "as",
+      "then"
+    ],
+    "correctIndex": 1,
+    "explanation": "not as … as: nicht so schnell wie.",
+    "errorTag": "comp.than-as",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.comparison.k08",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.comparison",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Mein Zimmer ist kleiner als deins.",
+    "tokens": [
+      "My",
+      "room",
+      "is",
+      "smaller",
+      "than",
+      "yours"
+    ],
+    "alternatives": [],
+    "explanation": "Komparativ plus than.",
+    "errorTag": "comp.than-as",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.relative-clauses.p01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.relative-clauses",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "The girl ___ sits next to me is from Leeds.",
+    "options": [
+      "who",
+      "which",
+      "what"
+    ],
+    "correctIndex": 0,
+    "explanation": "Person: who.",
+    "errorTag": "rel.who",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.relative-clauses.p02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.relative-clauses",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "This is the bike ___ I got for my birthday.",
+    "options": [
+      "who",
+      "which",
+      "what"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ding: which.",
+    "errorTag": "rel.which",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.relative-clauses.p03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.relative-clauses",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "I have a friend ___ speaks three languages.",
+    "options": [
+      "which",
+      "who",
+      "where"
+    ],
+    "correctIndex": 1,
+    "explanation": "Person: who.",
+    "errorTag": "rel.who",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.relative-clauses.p04",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.relative-clauses",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "That is the dog ___ always barks at me.",
+    "options": [
+      "who",
+      "which",
+      "whose"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tiere bekommen which.",
+    "errorTag": "rel.which",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.relative-clauses.p05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.relative-clauses",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "The teacher ___ helped me is really nice. (Person)",
+    "answers": [
+      "who",
+      "that"
+    ],
+    "bookForm": "who",
+    "caseSensitive": false,
+    "explanation": "Person: who oder that.",
+    "errorTag": "rel.who",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.relative-clauses.p06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.relative-clauses",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "We watched a film ___ was very scary. (Ding)",
+    "answers": [
+      "which",
+      "that"
+    ],
+    "bookForm": "which",
+    "caseSensitive": false,
+    "explanation": "Ding: which oder that.",
+    "errorTag": "rel.which",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.relative-clauses.p07",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.relative-clauses",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Where is the cake ___ Mum made? (Ding)",
+    "answers": [
+      "which",
+      "that"
+    ],
+    "bookForm": "which",
+    "caseSensitive": false,
+    "explanation": "Ding: which oder that.",
+    "errorTag": "rel.which",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.relative-clauses.p08",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.relative-clauses",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "He is the boy ___ won the race. (Person)",
+    "answers": [
+      "who",
+      "that"
+    ],
+    "bookForm": "who",
+    "caseSensitive": false,
+    "explanation": "Person: who oder that.",
+    "errorTag": "rel.who",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.relative-clauses.p09",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.relative-clauses",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Which word fits for people AND things?",
+    "options": [
+      "who",
+      "which",
+      "that"
+    ],
+    "correctIndex": 2,
+    "explanation": "that passt für Personen und Dinge.",
+    "errorTag": "rel.that",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.relative-clauses.p10",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.relative-clauses",
+    "difficulty": 3,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Welcher Satz ist richtig?",
+    "options": [
+      "The man, who lives there, is old.",
+      "The man who lives there is old.",
+      "The man which lives there is old."
+    ],
+    "correctIndex": 1,
+    "explanation": "Person: who, und kein Komma.",
+    "errorTag": "rel.order",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.relative-clauses.p11",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.relative-clauses",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Das ist das Mädchen, das in meiner Klasse ist.",
+    "tokens": [
+      "That",
+      "is",
+      "the",
+      "girl",
+      "who",
+      "is",
+      "in",
+      "my",
+      "class"
+    ],
+    "alternatives": [],
+    "explanation": "who steht direkt hinter the girl.",
+    "errorTag": "rel.order",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.relative-clauses.p12",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.relative-clauses",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Ich mag Bücher, die lustig sind.",
+    "tokens": [
+      "I",
+      "like",
+      "books",
+      "which",
+      "are",
+      "funny"
+    ],
+    "alternatives": [],
+    "explanation": "which steht direkt hinter books.",
+    "errorTag": "rel.order",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.relative-clauses.k01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.relative-clauses",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "The woman ___ lives upstairs is a doctor.",
+    "options": [
+      "which",
+      "who",
+      "what"
+    ],
+    "correctIndex": 1,
+    "explanation": "Person: who.",
+    "errorTag": "rel.who",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.relative-clauses.k02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.relative-clauses",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "I lost the key ___ opens the shed.",
+    "options": [
+      "who",
+      "which",
+      "where"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ding: which.",
+    "errorTag": "rel.which",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.relative-clauses.k03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.relative-clauses",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "The horse ___ won the race is called Lucky.",
+    "options": [
+      "who",
+      "that",
+      "what"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tier: which oder that. who passt nicht.",
+    "errorTag": "rel.that",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.relative-clauses.k04",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.relative-clauses",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Do you know the boy ___ is talking to Mia? (Person)",
+    "answers": [
+      "who",
+      "that"
+    ],
+    "bookForm": "who",
+    "caseSensitive": false,
+    "explanation": "Person: who oder that.",
+    "errorTag": "rel.who",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.relative-clauses.k05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.relative-clauses",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "I need a pen ___ works. (Ding)",
+    "answers": [
+      "which",
+      "that"
+    ],
+    "bookForm": "which",
+    "caseSensitive": false,
+    "explanation": "Ding: which oder that.",
+    "errorTag": "rel.which",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.relative-clauses.k06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.relative-clauses",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Kids ___ play sport are often fit. (Personen)",
+    "answers": [
+      "who",
+      "that"
+    ],
+    "bookForm": "who",
+    "caseSensitive": false,
+    "explanation": "Personen: who oder that.",
+    "errorTag": "rel.who",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.relative-clauses.k07",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.relative-clauses",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Welcher Satz stimmt?",
+    "options": [
+      "I have a cat who is black.",
+      "I have a cat which is black.",
+      "I have a cat what is black."
+    ],
+    "correctIndex": 1,
+    "explanation": "Tiere: which oder that.",
+    "errorTag": "rel.which",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.relative-clauses.k08",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.relative-clauses",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Das ist der Lehrer, der Deutsch unterrichtet.",
+    "tokens": [
+      "That",
+      "is",
+      "the",
+      "teacher",
+      "who",
+      "teaches",
+      "German"
+    ],
+    "alternatives": [],
+    "explanation": "who steht direkt hinter the teacher.",
+    "errorTag": "rel.order",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.contact-clauses.p01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.contact-clauses",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "In which sentence can you leave out \"that\"?",
+    "options": [
+      "The bus that goes to town is late.",
+      "The song that we sang was nice.",
+      "The man that called is my uncle."
+    ],
+    "correctIndex": 1,
+    "explanation": "Nach that kommt we, also ein Subjekt. Dann darf that weg.",
+    "errorTag": "contact.when",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.contact-clauses.p02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.contact-clauses",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "In which sentence must \"who\" stay?",
+    "options": [
+      "The girl who I saw was Mia.",
+      "The boy who sits there is Ben.",
+      "The man who we met was nice."
+    ],
+    "correctIndex": 1,
+    "explanation": "Nach who kommt sits, ein Verb. who ist hier Subjekt und muss bleiben.",
+    "errorTag": "contact.when",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.contact-clauses.p03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.contact-clauses",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Welcher Satz ist richtig?",
+    "options": [
+      "The pizza we ordered was cold.",
+      "The pizza was we ordered cold.",
+      "The pizza ordered we was cold."
+    ],
+    "correctIndex": 0,
+    "explanation": "Der Relativsatz we ordered steht direkt hinter the pizza.",
+    "errorTag": "contact.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.contact-clauses.p04",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.contact-clauses",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Welcher Satz stimmt?",
+    "options": [
+      "The dog lives next door is cute.",
+      "The dog that lives next door is cute.",
+      "The dog lives that next door is cute."
+    ],
+    "correctIndex": 1,
+    "explanation": "Nach dem Pronomen kommt lives, ein Verb. Also muss that bleiben.",
+    "errorTag": "contact.when",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.contact-clauses.p05",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.contact-clauses",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Can you leave out the pronoun? \"The game which I bought is fun.\"",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nach which kommt I, ein Subjekt. Also: The game I bought is fun.",
+    "errorTag": "contact.when",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.contact-clauses.p06",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.contact-clauses",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Can you leave out the pronoun? \"The boy who won the prize is in Year 6.\"",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "correctIndex": 1,
+    "explanation": "Nach who kommt won, ein Verb. Das Pronomen muss bleiben.",
+    "errorTag": "contact.when",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.contact-clauses.p07",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.contact-clauses",
+    "difficulty": 3,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "The present ___ you gave me is lovely. Which word does NOT fit?",
+    "options": [
+      "that",
+      "which",
+      "who"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ein Geschenk ist ein Ding, also kein who. Passend sind that, which oder gar kein Wort, weil danach you kommt.",
+    "errorTag": "contact.when",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.contact-clauses.p08",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.contact-clauses",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "The woman ___ works here is my mum.",
+    "options": [
+      "who",
+      "kein Wort",
+      "which"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nach der Lücke kommt works, ein Verb. Das Pronomen muss bleiben: who.",
+    "errorTag": "contact.when",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.contact-clauses.p09",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.contact-clauses",
+    "difficulty": 3,
+    "instruction": "Lass das Relativpronomen weg und schreib den Satz neu.",
+    "prompt": "Shorten the sentence: The shoes that I bought are too small.",
+    "answers": [
+      "The shoes I bought are too small"
+    ],
+    "caseSensitive": false,
+    "explanation": "that fällt weg, weil danach I kommt.",
+    "errorTag": "contact.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.contact-clauses.p10",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.contact-clauses",
+    "difficulty": 3,
+    "instruction": "Lass das Relativpronomen weg und schreib den Satz neu.",
+    "prompt": "Shorten the sentence: The song which we heard was cool.",
+    "answers": [
+      "The song we heard was cool"
+    ],
+    "caseSensitive": false,
+    "explanation": "which fällt weg, weil danach we kommt.",
+    "errorTag": "contact.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.contact-clauses.p11",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.contact-clauses",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Der Film, den wir gesehen haben, war lustig.",
+    "tokens": [
+      "The",
+      "film",
+      "we",
+      "saw",
+      "was",
+      "funny"
+    ],
+    "alternatives": [],
+    "explanation": "Ohne Pronomen: the film we saw.",
+    "errorTag": "contact.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.contact-clauses.p12",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.contact-clauses",
+    "difficulty": 3,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Das ist der Junge, den ich im Park getroffen habe.",
+    "tokens": [
+      "That",
+      "is",
+      "the",
+      "boy",
+      "I",
+      "met",
+      "in",
+      "the",
+      "park"
+    ],
+    "alternatives": [],
+    "explanation": "Ohne Pronomen: the boy I met.",
+    "errorTag": "contact.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.contact-clauses.k01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.contact-clauses",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "In which sentence can you leave out \"which\"?",
+    "options": [
+      "The phone which is on the table is mine.",
+      "The phone which I found is old.",
+      "The phone which rang was loud."
+    ],
+    "correctIndex": 1,
+    "explanation": "Nach which kommt I, ein Subjekt. Dann darf which weg.",
+    "errorTag": "contact.when",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.contact-clauses.k02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.contact-clauses",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Welcher Satz ist korrekt?",
+    "options": [
+      "The cake Mum made was delicious.",
+      "The cake made Mum was delicious.",
+      "The cake Mum was made delicious."
+    ],
+    "correctIndex": 0,
+    "explanation": "Kurzer Relativsatz Mum made direkt hinter the cake.",
+    "errorTag": "contact.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.contact-clauses.k03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.contact-clauses",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Welcher Satz passt?",
+    "options": [
+      "The girl plays the piano is my sister.",
+      "The girl who plays the piano is my sister.",
+      "The girl plays who the piano is my sister."
+    ],
+    "correctIndex": 1,
+    "explanation": "Nach who kommt plays, ein Verb. who muss bleiben.",
+    "errorTag": "contact.when",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.contact-clauses.k04",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.contact-clauses",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Can you leave out the pronoun? \"The man that we asked was friendly.\"",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nach that kommt we, ein Subjekt. Also: The man we asked was friendly.",
+    "errorTag": "contact.when",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.contact-clauses.k05",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.contact-clauses",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "The bus ___ goes to the station is late.",
+    "options": [
+      "kein Wort",
+      "which",
+      "who"
+    ],
+    "correctIndex": 1,
+    "explanation": "Nach der Lücke kommt goes, ein Verb. Das Pronomen muss bleiben: which.",
+    "errorTag": "contact.when",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.contact-clauses.k06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.contact-clauses",
+    "difficulty": 3,
+    "instruction": "Lass das Relativpronomen weg und schreib den Satz neu.",
+    "prompt": "Shorten the sentence: The people that we met were nice.",
+    "answers": [
+      "The people we met were nice"
+    ],
+    "caseSensitive": false,
+    "explanation": "that fällt weg, weil danach we kommt.",
+    "errorTag": "contact.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.contact-clauses.k07",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.contact-clauses",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Das Spiel, das ich mag, heißt Minecraft.",
+    "tokens": [
+      "The",
+      "game",
+      "I",
+      "like",
+      "is",
+      "called",
+      "Minecraft"
+    ],
+    "alternatives": [],
+    "explanation": "Ohne Pronomen: the game I like.",
+    "errorTag": "contact.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.contact-clauses.k08",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.contact-clauses",
+    "difficulty": 3,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Die Jacke, die du trägst, ist schön.",
+    "tokens": [
+      "The",
+      "jacket",
+      "you",
+      "are",
+      "wearing",
+      "is",
+      "nice"
+    ],
+    "alternatives": [],
+    "explanation": "Ohne Pronomen: the jacket you are wearing.",
+    "errorTag": "contact.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.past-progressive.p01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.past-progressive",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "At 9 pm I ___ a film.",
+    "options": [
+      "was watching",
+      "were watching",
+      "watching"
+    ],
+    "correctIndex": 0,
+    "explanation": "I: was plus -ing.",
+    "errorTag": "past-prog.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.past-progressive.p02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.past-progressive",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "The kids ___ in the garden.",
+    "options": [
+      "was playing",
+      "were playing",
+      "played playing"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mehrere Personen: were plus -ing.",
+    "errorTag": "past-prog.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.past-progressive.p03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.past-progressive",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "I was reading when my phone ___.",
+    "options": [
+      "was ringing",
+      "rang",
+      "ring"
+    ],
+    "correctIndex": 1,
+    "explanation": "Das Klingeln unterbricht: Simple Past rang.",
+    "errorTag": "past-prog.vs-simple",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.past-progressive.p04",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.past-progressive",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "___ I was cooking, the cat stole a fish.",
+    "options": [
+      "When",
+      "While",
+      "Then"
+    ],
+    "correctIndex": 1,
+    "explanation": "Während etwas lief: while plus Past Progressive.",
+    "errorTag": "past-prog.while-when",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.past-progressive.p05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.past-progressive",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Mum ___ when I got home. (sleep)",
+    "answers": [
+      "was sleeping"
+    ],
+    "caseSensitive": false,
+    "explanation": "Sie war mitten im Schlafen: was sleeping.",
+    "errorTag": "past-prog.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.past-progressive.p06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.past-progressive",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "We ___ football when it started to rain. (play)",
+    "answers": [
+      "were playing"
+    ],
+    "caseSensitive": false,
+    "explanation": "we: were plus -ing.",
+    "errorTag": "past-prog.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.past-progressive.p07",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.past-progressive",
+    "difficulty": 3,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Ben ___ off his bike while he was riding home. (fall)",
+    "answers": [
+      "fell"
+    ],
+    "caseSensitive": false,
+    "explanation": "Das Hinfallen passiert plötzlich: Simple Past fell.",
+    "errorTag": "past-prog.vs-simple",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.past-progressive.p08",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.past-progressive",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "What ___ you doing at 7 o’clock yesterday? (waren)",
+    "answers": [
+      "were"
+    ],
+    "caseSensitive": false,
+    "explanation": "Frage: were plus you plus -ing.",
+    "errorTag": "past-prog.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.past-progressive.p09",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.past-progressive",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "I ___ listening, sorry! (war nicht)",
+    "answers": [
+      "was not",
+      "wasn't"
+    ],
+    "caseSensitive": false,
+    "explanation": "Verneinung: was not, kurz wasn't.",
+    "errorTag": "past-prog.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.past-progressive.p10",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.past-progressive",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "We were having lunch ___ the fire alarm went off.",
+    "options": [
+      "while",
+      "when",
+      "as long"
+    ],
+    "correctIndex": 1,
+    "explanation": "Der Alarm unterbricht: when plus Simple Past.",
+    "errorTag": "past-prog.while-when",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.past-progressive.p11",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.past-progressive",
+    "difficulty": 3,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Welcher Satz ist richtig?",
+    "options": [
+      "I was walking to school when I saw a fox.",
+      "I walked to school when I was seeing a fox.",
+      "I was walk to school when I saw a fox."
+    ],
+    "correctIndex": 0,
+    "explanation": "Die lange Handlung im Past Progressive, die kurze im Simple Past.",
+    "errorTag": "past-prog.vs-simple",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.past-progressive.p12",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.past-progressive",
+    "difficulty": 3,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Sie telefonierte gerade, als ich hereinkam.",
+    "tokens": [
+      "She",
+      "was",
+      "talking",
+      "on",
+      "the",
+      "phone",
+      "when",
+      "I",
+      "came",
+      "in"
+    ],
+    "alternatives": [],
+    "explanation": "Laufende Handlung: was talking. Neue Handlung: came in.",
+    "errorTag": "past-prog.vs-simple",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.past-progressive.k01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.past-progressive",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "It ___ when we left the house.",
+    "options": [
+      "was snowing",
+      "were snowing",
+      "snowing"
+    ],
+    "correctIndex": 0,
+    "explanation": "it: was plus -ing.",
+    "errorTag": "past-prog.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.past-progressive.k02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.past-progressive",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "While I was doing my homework, my brother ___ the TV on.",
+    "options": [
+      "was turning",
+      "turned",
+      "turns"
+    ],
+    "correctIndex": 1,
+    "explanation": "Das Einschalten passiert plötzlich: turned.",
+    "errorTag": "past-prog.vs-simple",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.past-progressive.k03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.past-progressive",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Ella cut her finger ___ she was making a salad.",
+    "options": [
+      "while",
+      "than",
+      "then"
+    ],
+    "correctIndex": 0,
+    "explanation": "Während sie den Salat machte: while.",
+    "errorTag": "past-prog.while-when",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.past-progressive.k04",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.past-progressive",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "They ___ to music when the teacher came in. (listen)",
+    "answers": [
+      "were listening"
+    ],
+    "caseSensitive": false,
+    "explanation": "they: were plus -ing.",
+    "errorTag": "past-prog.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.past-progressive.k05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.past-progressive",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "I was having a shower when somebody ___ at the door. (knock)",
+    "answers": [
+      "knocked"
+    ],
+    "caseSensitive": false,
+    "explanation": "Das Klopfen unterbricht: Simple Past knocked.",
+    "errorTag": "past-prog.vs-simple",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.past-progressive.k06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.past-progressive",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "___ Leo sleeping when you called? (War)",
+    "answers": [
+      "was"
+    ],
+    "caseSensitive": false,
+    "explanation": "Frage: Was plus Leo plus -ing.",
+    "errorTag": "past-prog.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.past-progressive.k07",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.past-progressive",
+    "difficulty": 3,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Welcher Satz stimmt?",
+    "options": [
+      "When I was arriving, they ate.",
+      "When I arrived, they were eating.",
+      "When I arrived, they was eating."
+    ],
+    "correctIndex": 1,
+    "explanation": "Das Essen lief schon: were eating. Das Ankommen ist kurz: arrived.",
+    "errorTag": "past-prog.vs-simple",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.past-progressive.k08",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.past-progressive",
+    "difficulty": 3,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Wir warteten gerade auf den Bus, als es anfing zu schneien.",
+    "tokens": [
+      "We",
+      "were",
+      "waiting",
+      "for",
+      "the",
+      "bus",
+      "when",
+      "it",
+      "started",
+      "to",
+      "snow"
+    ],
+    "alternatives": [],
+    "explanation": "Laufende Handlung: were waiting. Neue Handlung: started.",
+    "errorTag": "past-prog.vs-simple",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.going-to.p01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.going-to",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "I ___ going to buy a new game.",
+    "options": [
+      "am",
+      "is",
+      "are"
+    ],
+    "correctIndex": 0,
+    "explanation": "I: am going to.",
+    "errorTag": "going-to.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.going-to.p02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.going-to",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "My sister ___ going to learn Spanish.",
+    "options": [
+      "am",
+      "is",
+      "are"
+    ],
+    "correctIndex": 1,
+    "explanation": "she: is going to.",
+    "errorTag": "going-to.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.going-to.p03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.going-to",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "We are going to ___ a cake.",
+    "options": [
+      "baking",
+      "bake",
+      "baked"
+    ],
+    "correctIndex": 1,
+    "explanation": "Nach going to steht die Grundform.",
+    "errorTag": "going-to.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.going-to.p04",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.going-to",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Look out! You ___ fall!",
+    "options": [
+      "are going to",
+      "going to",
+      "are go to"
+    ],
+    "correctIndex": 0,
+    "explanation": "Man sieht es kommen: are going to.",
+    "errorTag": "going-to.use",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.going-to.p05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.going-to",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "They ___ watch the match tonight. (werden)",
+    "answers": [
+      "are going to"
+    ],
+    "caseSensitive": false,
+    "explanation": "they: are going to.",
+    "errorTag": "going-to.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.going-to.p06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.going-to",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Leo ___ play football. He is ill. (wird nicht)",
+    "answers": [
+      "is not going to",
+      "isn't going to"
+    ],
+    "caseSensitive": false,
+    "explanation": "Verneinung: is not going to, kurz isn't going to.",
+    "errorTag": "going-to.question-neg",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.going-to.p07",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.going-to",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "___ you going to come to my party? (Wirst)",
+    "answers": [
+      "are"
+    ],
+    "caseSensitive": false,
+    "explanation": "Frage: Are you going to …?",
+    "errorTag": "going-to.question-neg",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.going-to.p08",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.going-to",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "What ___ she going to wear? (wird)",
+    "answers": [
+      "is"
+    ],
+    "caseSensitive": false,
+    "explanation": "Frage mit Fragewort: What is she going to …?",
+    "errorTag": "going-to.question-neg",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.going-to.p09",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.going-to",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "I'm tired. I ___ go to bed early. (werde)",
+    "answers": [
+      "am going to",
+      "'m going to"
+    ],
+    "bookForm": "am going to",
+    "caseSensitive": false,
+    "explanation": "Fester Plan: I am going to.",
+    "errorTag": "going-to.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.going-to.p10",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.going-to",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "The sky is dark. Which sentence fits?",
+    "options": [
+      "It's going to rain.",
+      "It rains every day.",
+      "It rained."
+    ],
+    "correctIndex": 0,
+    "explanation": "Man sieht den Regen kommen: going to.",
+    "errorTag": "going-to.use",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.going-to.p11",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.going-to",
+    "difficulty": 3,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Wir werden im Sommer nach Schottland fahren.",
+    "tokens": [
+      "We",
+      "are",
+      "going",
+      "to",
+      "travel",
+      "to",
+      "Scotland",
+      "in",
+      "the",
+      "summer"
+    ],
+    "alternatives": [
+      "In the summer we are going to travel to Scotland"
+    ],
+    "explanation": "Fester Plan: are going to plus Grundform.",
+    "errorTag": "going-to.use",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.going-to.p12",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.going-to",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Wirst du dein Zimmer aufräumen?",
+    "tokens": [
+      "Are",
+      "you",
+      "going",
+      "to",
+      "tidy",
+      "your",
+      "room"
+    ],
+    "alternatives": [],
+    "explanation": "Frage: Are you going to plus Grundform.",
+    "errorTag": "going-to.question-neg",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.going-to.k01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.going-to",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Ben and Max ___ going to stay at home.",
+    "options": [
+      "is",
+      "are",
+      "am"
+    ],
+    "correctIndex": 1,
+    "explanation": "Zwei Personen: are going to.",
+    "errorTag": "going-to.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.going-to.k02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.going-to",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "She is going to ___ a doctor one day.",
+    "options": [
+      "be",
+      "being",
+      "is"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nach going to steht die Grundform: be.",
+    "errorTag": "going-to.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.going-to.k03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.going-to",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "The glass is at the edge of the table. It ___ fall.",
+    "options": [
+      "is going to",
+      "goes to",
+      "going to"
+    ],
+    "correctIndex": 0,
+    "explanation": "Man sieht es kommen: is going to.",
+    "errorTag": "going-to.use",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.going-to.k04",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.going-to",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "I ___ eat any sweets this week. (werde nicht)",
+    "answers": [
+      "am not going to",
+      "'m not going to"
+    ],
+    "bookForm": "am not going to",
+    "caseSensitive": false,
+    "explanation": "Verneinung: am not going to.",
+    "errorTag": "going-to.question-neg",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.going-to.k05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.going-to",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "___ your parents going to buy a dog? (Werden)",
+    "answers": [
+      "are"
+    ],
+    "caseSensitive": false,
+    "explanation": "Frage: Are your parents going to …?",
+    "errorTag": "going-to.question-neg",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.going-to.k06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.going-to",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Mia ___ visit her cousin in May. (wird)",
+    "answers": [
+      "is going to"
+    ],
+    "caseSensitive": false,
+    "explanation": "she: is going to.",
+    "errorTag": "going-to.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.going-to.k07",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.going-to",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Welcher Satz ist richtig?",
+    "options": [
+      "He going to call you.",
+      "He is going to call you.",
+      "He is going call you."
+    ],
+    "correctIndex": 1,
+    "explanation": "Form: is going to plus Grundform.",
+    "errorTag": "going-to.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.going-to.k08",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.going-to",
+    "difficulty": 3,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Was wirst du am Samstag machen?",
+    "tokens": [
+      "What",
+      "are",
+      "you",
+      "going",
+      "to",
+      "do",
+      "on",
+      "Saturday"
+    ],
+    "alternatives": [],
+    "explanation": "Fragewort, are, you, going to, Grundform.",
+    "errorTag": "going-to.question-neg",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.some-any.p01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.some-any",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "I have got ___ sweets in my bag.",
+    "options": [
+      "some",
+      "any",
+      "no one"
+    ],
+    "correctIndex": 0,
+    "explanation": "Aussage: some.",
+    "errorTag": "some-any.some",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.some-any.p02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.some-any",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "We haven't got ___ milk.",
+    "options": [
+      "some",
+      "any",
+      "no"
+    ],
+    "correctIndex": 1,
+    "explanation": "Verneinung mit not: any.",
+    "errorTag": "some-any.any",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.some-any.p03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.some-any",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Have you got ___ brothers or sisters?",
+    "options": [
+      "some",
+      "any",
+      "every"
+    ],
+    "correctIndex": 1,
+    "explanation": "Normale Frage: any.",
+    "errorTag": "some-any.any",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.some-any.p04",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.some-any",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Would you like ___ juice?",
+    "options": [
+      "any",
+      "some",
+      "no"
+    ],
+    "correctIndex": 1,
+    "explanation": "Angebot: some, auch in der Frage.",
+    "errorTag": "some-any.some",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.some-any.p05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.some-any",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Is there ___ in the kitchen? I heard a noise. (jemand)",
+    "answers": [
+      "anybody",
+      "anyone"
+    ],
+    "bookForm": "anybody",
+    "caseSensitive": false,
+    "explanation": "Frage, Person: anybody oder anyone.",
+    "errorTag": "some-any.compound",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.some-any.p06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.some-any",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "I'm hungry. I want ___ to eat. (etwas)",
+    "answers": [
+      "something"
+    ],
+    "caseSensitive": false,
+    "explanation": "Aussage, Ding: something.",
+    "errorTag": "some-any.compound",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.some-any.p07",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.some-any",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "I looked for my keys ___. (überall)",
+    "answers": [
+      "everywhere"
+    ],
+    "caseSensitive": false,
+    "explanation": "überall: everywhere.",
+    "errorTag": "some-any.every-no",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.some-any.p08",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.some-any",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "___ was at home, so I went back. (Niemand)",
+    "answers": [
+      "nobody",
+      "no one"
+    ],
+    "bookForm": "nobody",
+    "caseSensitive": false,
+    "explanation": "niemand: nobody, ohne not.",
+    "errorTag": "some-any.every-no",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.some-any.p09",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.some-any",
+    "difficulty": 3,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "I didn't buy ___ at the market. (nichts)",
+    "answers": [
+      "anything"
+    ],
+    "caseSensitive": false,
+    "explanation": "Es gibt schon didn't. Dann: anything.",
+    "errorTag": "some-any.compound",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.some-any.p10",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.some-any",
+    "difficulty": 3,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Welcher Satz ist richtig?",
+    "options": [
+      "I didn't see nobody.",
+      "I didn't see anybody.",
+      "I didn't see somebody."
+    ],
+    "correctIndex": 1,
+    "explanation": "Nur eine Verneinung: didn't … anybody. Oder: I saw nobody.",
+    "errorTag": "some-any.compound",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.some-any.p11",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.some-any",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Alle mögen unsere neue Lehrerin.",
+    "tokens": [
+      "Everybody",
+      "likes",
+      "our",
+      "new",
+      "teacher"
+    ],
+    "alternatives": [],
+    "explanation": "everybody steht mit Verb im Singular: likes.",
+    "errorTag": "some-any.every-no",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.some-any.p12",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.some-any",
+    "difficulty": 3,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Ich möchte irgendwo hingehen, wo es warm ist.",
+    "tokens": [
+      "I",
+      "want",
+      "to",
+      "go",
+      "somewhere",
+      "warm"
+    ],
+    "alternatives": [],
+    "explanation": "Aussage, Ort: somewhere.",
+    "errorTag": "some-any.compound",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.some-any.k01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.some-any",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "There are ___ biscuits on the plate.",
+    "options": [
+      "any",
+      "some",
+      "nothing"
+    ],
+    "correctIndex": 1,
+    "explanation": "Aussage: some.",
+    "errorTag": "some-any.some",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.some-any.k02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.some-any",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Are there ___ good films on TV tonight?",
+    "options": [
+      "any",
+      "some",
+      "no"
+    ],
+    "correctIndex": 0,
+    "explanation": "Normale Frage: any.",
+    "errorTag": "some-any.any",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.some-any.k03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.some-any",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Can I have ___ water, please?",
+    "options": [
+      "any",
+      "some",
+      "every"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bitte: some.",
+    "errorTag": "some-any.some",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.some-any.k04",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.some-any",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Is there ___ I can help you with? (etwas)",
+    "answers": [
+      "anything"
+    ],
+    "caseSensitive": false,
+    "explanation": "Frage, Ding: anything.",
+    "errorTag": "some-any.compound",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.some-any.k05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.some-any",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "___ in our class has got a phone. (Jeder)",
+    "answers": [
+      "everybody",
+      "everyone"
+    ],
+    "bookForm": "everybody",
+    "caseSensitive": false,
+    "explanation": "alle, jeder: everybody, Verb im Singular.",
+    "errorTag": "some-any.every-no",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.some-any.k06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.some-any",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "There is ___ in the box. It is empty. (nichts)",
+    "answers": [
+      "nothing"
+    ],
+    "caseSensitive": false,
+    "explanation": "nichts: nothing, ohne not.",
+    "errorTag": "some-any.every-no",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.some-any.k07",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.some-any",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Welcher Satz stimmt?",
+    "options": [
+      "We haven't got some bread.",
+      "We haven't got any bread.",
+      "We haven't got nothing bread."
+    ],
+    "correctIndex": 1,
+    "explanation": "Verneinung mit not: any.",
+    "errorTag": "some-any.any",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.some-any.k08",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.some-any",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Jemand hat mein Fahrrad genommen.",
+    "tokens": [
+      "Somebody",
+      "took",
+      "my",
+      "bike"
+    ],
+    "alternatives": [],
+    "explanation": "Aussage, Person: somebody.",
+    "errorTag": "some-any.compound",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.adverbs.p01",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.adverbs",
+    "difficulty": 1,
+    "instruction": "Bilde das Adverb.",
+    "prompt": "quick",
+    "answers": [
+      "quickly"
+    ],
+    "caseSensitive": false,
+    "explanation": "Meist einfach -ly anhängen.",
+    "errorTag": "adverb.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.adverbs.p02",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.adverbs",
+    "difficulty": 2,
+    "instruction": "Bilde das Adverb.",
+    "prompt": "easy",
+    "answers": [
+      "easily"
+    ],
+    "caseSensitive": false,
+    "explanation": "Aus -y wird -ily.",
+    "errorTag": "adverb.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.adverbs.p03",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.adverbs",
+    "difficulty": 2,
+    "instruction": "Bilde das Adverb.",
+    "prompt": "terrible",
+    "answers": [
+      "terribly"
+    ],
+    "caseSensitive": false,
+    "explanation": "Aus -le wird -ly.",
+    "errorTag": "adverb.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.adverbs.p04",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.adverbs",
+    "difficulty": 2,
+    "instruction": "Bilde das Adverb.",
+    "prompt": "good",
+    "answers": [
+      "well"
+    ],
+    "caseSensitive": false,
+    "explanation": "good ist besonders: well.",
+    "errorTag": "adverb.irregular",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.adverbs.p05",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.adverbs",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Please speak ___. The baby is asleep.",
+    "options": [
+      "quiet",
+      "quietly",
+      "quieter"
+    ],
+    "correctIndex": 1,
+    "explanation": "Wie sprechen? Adverb: quietly.",
+    "errorTag": "adverb.use",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.adverbs.p06",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.adverbs",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Ella is a ___ runner.",
+    "options": [
+      "fast",
+      "fastly",
+      "fastely"
+    ],
+    "correctIndex": 0,
+    "explanation": "Beschreibt runner, ein Nomen: Adjektiv fast. fastly gibt es nicht.",
+    "errorTag": "adverb.irregular",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.adverbs.p07",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.adverbs",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Ravi plays the piano very ___.",
+    "options": [
+      "good",
+      "well",
+      "goodly"
+    ],
+    "correctIndex": 1,
+    "explanation": "Wie spielt er? Adverb: well.",
+    "errorTag": "adverb.irregular",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.adverbs.p08",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.adverbs",
+    "difficulty": 3,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "This soup tastes ___.",
+    "options": [
+      "wonderful",
+      "wonderfully",
+      "wonder"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nach taste steht das Adjektiv.",
+    "errorTag": "adverb.use",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.adverbs.p09",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.adverbs",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "The dog barked ___. (laut, loud)",
+    "answers": [
+      "loudly"
+    ],
+    "caseSensitive": false,
+    "explanation": "Wie bellte er? Adverb: loudly.",
+    "errorTag": "adverb.use",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.adverbs.p10",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.adverbs",
+    "difficulty": 3,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "We worked ___ all day. (hart, hard)",
+    "answers": [
+      "hard"
+    ],
+    "caseSensitive": false,
+    "explanation": "hard bleibt hard. hardly heißt kaum.",
+    "errorTag": "adverb.irregular",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.adverbs.p11",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.adverbs",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Welcher Satz ist richtig?",
+    "options": [
+      "She smiled happy.",
+      "She smiled happily.",
+      "She smiled happyly."
+    ],
+    "correctIndex": 1,
+    "explanation": "Wie lächelte sie? Adverb: happily.",
+    "errorTag": "adverb.use",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.adverbs.p12",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.adverbs",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Er öffnete langsam die Tür.",
+    "tokens": [
+      "He",
+      "opened",
+      "the",
+      "door",
+      "slowly"
+    ],
+    "alternatives": [
+      "He slowly opened the door"
+    ],
+    "explanation": "Das Adverb steht meist am Ende: slowly.",
+    "errorTag": "adverb.use",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.adverbs.k01",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.adverbs",
+    "difficulty": 1,
+    "instruction": "Bilde das Adverb.",
+    "prompt": "careful",
+    "answers": [
+      "carefully"
+    ],
+    "caseSensitive": false,
+    "explanation": "Einfach -ly anhängen: carefully.",
+    "errorTag": "adverb.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.adverbs.k02",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.adverbs",
+    "difficulty": 2,
+    "instruction": "Bilde das Adverb.",
+    "prompt": "angry",
+    "answers": [
+      "angrily"
+    ],
+    "caseSensitive": false,
+    "explanation": "Aus -y wird -ily.",
+    "errorTag": "adverb.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.adverbs.k03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.adverbs",
+    "difficulty": 3,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "You look ___ today. Are you OK?",
+    "options": [
+      "sadly",
+      "sad",
+      "sadder"
+    ],
+    "correctIndex": 1,
+    "explanation": "Nach look steht das Adjektiv: sad.",
+    "errorTag": "adverb.use",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.adverbs.k04",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.adverbs",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Mia sings ___.",
+    "options": [
+      "beautiful",
+      "beautifully",
+      "beautifuly"
+    ],
+    "correctIndex": 1,
+    "explanation": "Wie singt sie? Adverb: beautifully.",
+    "errorTag": "adverb.use",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.adverbs.k05",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.adverbs",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Our team played ___ yesterday.",
+    "options": [
+      "bad",
+      "badly",
+      "badder"
+    ],
+    "correctIndex": 1,
+    "explanation": "Wie spielten sie? Adverb: badly.",
+    "errorTag": "adverb.use",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.adverbs.k06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.adverbs",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Tom did ___ in the test. He got an A. (gut)",
+    "answers": [
+      "well"
+    ],
+    "caseSensitive": false,
+    "explanation": "Wie hat er es gemacht? Adverb: well.",
+    "errorTag": "adverb.irregular",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.adverbs.k07",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.adverbs",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "The train was late, so we walked ___.",
+    "options": [
+      "fast",
+      "fastly",
+      "faster than"
+    ],
+    "correctIndex": 0,
+    "explanation": "fast bleibt auch als Adverb fast.",
+    "errorTag": "adverb.irregular",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.adverbs.k08",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.adverbs",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Bitte schreib deutlich.",
+    "tokens": [
+      "Please",
+      "write",
+      "clearly"
+    ],
+    "alternatives": [],
+    "explanation": "Wie schreiben? Adverb: clearly.",
+    "errorTag": "adverb.use",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect.p01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "I ___ just finished my homework.",
+    "options": [
+      "has",
+      "have",
+      "am"
+    ],
+    "correctIndex": 1,
+    "explanation": "I: have plus 3. Form.",
+    "errorTag": "pp.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect.p02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Ella ___ lost her phone.",
+    "options": [
+      "have",
+      "has",
+      "is"
+    ],
+    "correctIndex": 1,
+    "explanation": "she: has plus 3. Form.",
+    "errorTag": "pp.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect.p03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Have you ever ___ a horse?",
+    "options": [
+      "ride",
+      "rode",
+      "ridden"
+    ],
+    "correctIndex": 2,
+    "explanation": "ride, rode, ridden: die 3. Form ist ridden.",
+    "errorTag": "pp.participle",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect.p04",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "We haven't eaten ___.",
+    "options": [
+      "already",
+      "yet",
+      "ever"
+    ],
+    "correctIndex": 1,
+    "explanation": "In der Verneinung am Satzende: yet.",
+    "errorTag": "pp.signal",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect.p05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect",
+    "difficulty": 2,
+    "instruction": "Schreib das Partizip (3. Form).",
+    "prompt": "see",
+    "answers": [
+      "seen"
+    ],
+    "caseSensitive": false,
+    "explanation": "see, saw, seen.",
+    "errorTag": "pp.participle",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect.p06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect",
+    "difficulty": 2,
+    "instruction": "Schreib das Partizip (3. Form).",
+    "prompt": "write",
+    "answers": [
+      "written"
+    ],
+    "caseSensitive": false,
+    "explanation": "write, wrote, written.",
+    "errorTag": "pp.participle",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect.p07",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect",
+    "difficulty": 2,
+    "instruction": "Schreib das Partizip (3. Form).",
+    "prompt": "go",
+    "answers": [
+      "gone"
+    ],
+    "caseSensitive": false,
+    "explanation": "go, went, gone. Für war schon mal dort steht been.",
+    "errorTag": "pp.participle",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect.p08",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "The film ___ already started. (hat)",
+    "answers": [
+      "has",
+      "'s"
+    ],
+    "bookForm": "has",
+    "caseSensitive": false,
+    "explanation": "it: has plus 3. Form.",
+    "errorTag": "pp.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect.p09",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "I ___ my keys. I can’t open the door. (habe verloren)",
+    "answers": [
+      "have lost",
+      "'ve lost"
+    ],
+    "bookForm": "have lost",
+    "caseSensitive": false,
+    "explanation": "have plus 3. Form lost.",
+    "errorTag": "pp.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect.p10",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect",
+    "difficulty": 3,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "My dad ___ been to New York. (noch nie)",
+    "answers": [
+      "has never",
+      "'s never"
+    ],
+    "bookForm": "has never",
+    "caseSensitive": false,
+    "explanation": "never steht vor der 3. Form.",
+    "errorTag": "pp.signal",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect.p11",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect",
+    "difficulty": 3,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Hast du schon deine Hausaufgaben gemacht?",
+    "tokens": [
+      "Have",
+      "you",
+      "done",
+      "your",
+      "homework",
+      "yet"
+    ],
+    "alternatives": [],
+    "explanation": "Frage: Have vorn, yet am Ende.",
+    "errorTag": "pp.signal",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect.p12",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Wir sind gerade angekommen.",
+    "tokens": [
+      "We",
+      "have",
+      "just",
+      "arrived"
+    ],
+    "alternatives": [],
+    "explanation": "just steht zwischen have und der 3. Form.",
+    "errorTag": "pp.signal",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect.k01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "They ___ never been to Scotland.",
+    "options": [
+      "has",
+      "have",
+      "are"
+    ],
+    "correctIndex": 1,
+    "explanation": "they: have plus 3. Form.",
+    "errorTag": "pp.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect.k02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Has Max ___ his room yet?",
+    "options": [
+      "tidy",
+      "tidied",
+      "tidies"
+    ],
+    "correctIndex": 1,
+    "explanation": "Regelmäßig: tidied. Konsonant plus y wird -ied.",
+    "errorTag": "pp.participle",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect.k03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "I have ___ seen that film. It was great.",
+    "options": [
+      "yet",
+      "already",
+      "ever"
+    ],
+    "correctIndex": 1,
+    "explanation": "In der Aussage: already, vor der 3. Form.",
+    "errorTag": "pp.signal",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect.k04",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect",
+    "difficulty": 2,
+    "instruction": "Schreib das Partizip (3. Form).",
+    "prompt": "eat",
+    "answers": [
+      "eaten"
+    ],
+    "caseSensitive": false,
+    "explanation": "eat, ate, eaten.",
+    "errorTag": "pp.participle",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect.k05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect",
+    "difficulty": 2,
+    "instruction": "Schreib das Partizip (3. Form).",
+    "prompt": "buy",
+    "answers": [
+      "bought"
+    ],
+    "caseSensitive": false,
+    "explanation": "buy, bought, bought.",
+    "errorTag": "pp.participle",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect.k06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect",
+    "difficulty": 3,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "She ___ the news yet. (hat nicht gehört)",
+    "answers": [
+      "hasn't heard",
+      "has not heard"
+    ],
+    "caseSensitive": false,
+    "explanation": "Verneinung: has not plus 3. Form heard.",
+    "errorTag": "pp.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect.k07",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Welcher Satz ist richtig?",
+    "options": [
+      "Have you ever eat sushi?",
+      "Have you ever eaten sushi?",
+      "Did you ever eaten sushi?"
+    ],
+    "correctIndex": 1,
+    "explanation": "Have plus 3. Form eaten.",
+    "errorTag": "pp.participle",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect.k08",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Ich habe gerade meine Oma angerufen.",
+    "tokens": [
+      "I",
+      "have",
+      "just",
+      "called",
+      "my",
+      "gran"
+    ],
+    "alternatives": [],
+    "explanation": "just steht zwischen have und der 3. Form.",
+    "errorTag": "pp.signal",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect-vs-past.p01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect-vs-past",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "I ___ my gran yesterday.",
+    "options": [
+      "have visited",
+      "visited",
+      "visit"
+    ],
+    "correctIndex": 1,
+    "explanation": "yesterday: Simple Past.",
+    "errorTag": "pp-past.time",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect-vs-past.p02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect-vs-past",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "I ___ never ___ a snake.",
+    "options": [
+      "have … seen",
+      "did … see",
+      "was … seen"
+    ],
+    "correctIndex": 0,
+    "explanation": "never ohne Zeitpunkt: Present Perfect.",
+    "errorTag": "pp-past.result",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect-vs-past.p03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect-vs-past",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "When ___ you get home?",
+    "options": [
+      "have",
+      "did",
+      "has"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fragen mit When: Simple Past.",
+    "errorTag": "pp-past.question",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect-vs-past.p04",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect-vs-past",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Oh no! I ___ my pencil case.",
+    "options": [
+      "have forgotten",
+      "forgot yesterday",
+      "forget"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ergebnis jetzt: Ich habe es nicht dabei. Present Perfect.",
+    "errorTag": "pp-past.result",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect-vs-past.p05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect-vs-past",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "We ___ to Italy two years ago. (go)",
+    "answers": [
+      "went"
+    ],
+    "caseSensitive": false,
+    "explanation": "ago: Simple Past went.",
+    "errorTag": "pp-past.time",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect-vs-past.p06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect-vs-past",
+    "difficulty": 3,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Ben ___ his arm. Now he can’t write. (break, Ergebnis jetzt)",
+    "answers": [
+      "has broken",
+      "'s broken"
+    ],
+    "bookForm": "has broken",
+    "caseSensitive": false,
+    "explanation": "Das Ergebnis zählt jetzt: has broken.",
+    "errorTag": "pp-past.result",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect-vs-past.p07",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect-vs-past",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "___ you ever been to a concert? (Present Perfect)",
+    "answers": [
+      "have"
+    ],
+    "caseSensitive": false,
+    "explanation": "ever ohne Zeitpunkt: Have you ever …?",
+    "errorTag": "pp-past.question",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect-vs-past.p08",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect-vs-past",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Mia ___ me a message last night. (send)",
+    "answers": [
+      "sent"
+    ],
+    "caseSensitive": false,
+    "explanation": "last night: Simple Past sent.",
+    "errorTag": "pp-past.time",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect-vs-past.p09",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect-vs-past",
+    "difficulty": 3,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "I ___ that book. Can I borrow it? (read, noch nicht)",
+    "answers": [
+      "haven't read",
+      "have not read"
+    ],
+    "caseSensitive": false,
+    "explanation": "Bis jetzt noch nicht: Present Perfect.",
+    "errorTag": "pp-past.result",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect-vs-past.p10",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect-vs-past",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Welcher Satz ist richtig?",
+    "options": [
+      "I have seen him last Monday.",
+      "I saw him last Monday.",
+      "I have saw him last Monday."
+    ],
+    "correctIndex": 1,
+    "explanation": "last Monday: Simple Past.",
+    "errorTag": "pp-past.time",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect-vs-past.p11",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect-vs-past",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Ich habe dieses Spiel schon gespielt.",
+    "tokens": [
+      "I",
+      "have",
+      "already",
+      "played",
+      "this",
+      "game"
+    ],
+    "alternatives": [],
+    "explanation": "Kein Zeitpunkt, already: Present Perfect.",
+    "errorTag": "pp-past.result",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect-vs-past.p12",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect-vs-past",
+    "difficulty": 3,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Wann hast du deinen Hund bekommen?",
+    "tokens": [
+      "When",
+      "did",
+      "you",
+      "get",
+      "your",
+      "dog"
+    ],
+    "alternatives": [],
+    "explanation": "When: Simple Past.",
+    "errorTag": "pp-past.question",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect-vs-past.k01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect-vs-past",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Leo ___ the match last Saturday.",
+    "options": [
+      "has won",
+      "won",
+      "wins"
+    ],
+    "correctIndex": 1,
+    "explanation": "last Saturday: Simple Past.",
+    "errorTag": "pp-past.time",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect-vs-past.k02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect-vs-past",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "___ you ever tried surfing?",
+    "options": [
+      "Did",
+      "Have",
+      "Are"
+    ],
+    "correctIndex": 1,
+    "explanation": "ever ohne Zeitpunkt: Have you ever …?",
+    "errorTag": "pp-past.question",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect-vs-past.k03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect-vs-past",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "When ___ the film start?",
+    "options": [
+      "has",
+      "did",
+      "have"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fragen mit When: Simple Past.",
+    "errorTag": "pp-past.question",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect-vs-past.k04",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect-vs-past",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "My parents ___ married in 2010. (get)",
+    "answers": [
+      "got"
+    ],
+    "caseSensitive": false,
+    "explanation": "in 2010: Simple Past got.",
+    "errorTag": "pp-past.time",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect-vs-past.k05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect-vs-past",
+    "difficulty": 3,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "I ___ my homework, so I can go out now. (do, schon)",
+    "answers": [
+      "have already done",
+      "'ve already done"
+    ],
+    "bookForm": "have already done",
+    "caseSensitive": false,
+    "explanation": "Ergebnis jetzt, already: Present Perfect.",
+    "errorTag": "pp-past.result",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect-vs-past.k06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect-vs-past",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "We ___ a new car three weeks ago. (buy)",
+    "answers": [
+      "bought"
+    ],
+    "caseSensitive": false,
+    "explanation": "ago: Simple Past bought.",
+    "errorTag": "pp-past.time",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect-vs-past.k07",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect-vs-past",
+    "difficulty": 3,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Welcher Satz stimmt?",
+    "options": [
+      "She has never flown before.",
+      "She never has flew before.",
+      "She did never fly before."
+    ],
+    "correctIndex": 0,
+    "explanation": "never ohne Zeitpunkt: has never flown.",
+    "errorTag": "pp-past.result",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.present-perfect-vs-past.k08",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.present-perfect-vs-past",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Wir haben letzte Woche einen Film gesehen.",
+    "tokens": [
+      "We",
+      "saw",
+      "a",
+      "film",
+      "last",
+      "week"
+    ],
+    "alternatives": [
+      "Last week we saw a film"
+    ],
+    "explanation": "last week: Simple Past.",
+    "errorTag": "pp-past.time",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.question-tags.p01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.question-tags",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "You're from Leeds, ___?",
+    "options": [
+      "aren't you",
+      "are you",
+      "don't you"
+    ],
+    "correctIndex": 0,
+    "explanation": "Positiver Satz mit are: aren't you?",
+    "errorTag": "tag.polarity",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.question-tags.p02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.question-tags",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "She can't swim, ___?",
+    "options": [
+      "can't she",
+      "can she",
+      "does she"
+    ],
+    "correctIndex": 1,
+    "explanation": "Verneinter Satz: positives Anhängsel can she?",
+    "errorTag": "tag.polarity",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.question-tags.p03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.question-tags",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Your brother plays football, ___?",
+    "options": [
+      "isn't he",
+      "doesn't he",
+      "don't he"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kein Hilfsverb, Simple Present, he: doesn't he?",
+    "errorTag": "tag.verb",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.question-tags.p04",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.question-tags",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "The film was great, ___?",
+    "options": [
+      "wasn't the film",
+      "wasn't it",
+      "didn't it"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mit Pronomen: wasn't it?",
+    "errorTag": "tag.pronoun",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.question-tags.p05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.question-tags",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "It's a nice day, ___?",
+    "answers": [
+      "isn't it"
+    ],
+    "caseSensitive": false,
+    "explanation": "it is, positiv: isn't it?",
+    "errorTag": "tag.polarity",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.question-tags.p06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.question-tags",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "You haven't got a pen, ___?",
+    "answers": [
+      "have you"
+    ],
+    "caseSensitive": false,
+    "explanation": "Verneinter Satz mit have: have you?",
+    "errorTag": "tag.polarity",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.question-tags.p07",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.question-tags",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "They went to the party, ___?",
+    "answers": [
+      "didn't they"
+    ],
+    "bookForm": "didn't they",
+    "caseSensitive": false,
+    "explanation": "Simple Past ohne Hilfsverb: didn't they?",
+    "errorTag": "tag.verb",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.question-tags.p08",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.question-tags",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Mia likes cats, ___?",
+    "answers": [
+      "doesn't she"
+    ],
+    "caseSensitive": false,
+    "explanation": "Simple Present, she: doesn't she?",
+    "errorTag": "tag.verb",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.question-tags.p09",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.question-tags",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Ben isn't at home, ___?",
+    "answers": [
+      "is he"
+    ],
+    "caseSensitive": false,
+    "explanation": "Verneinter Satz: is he? Ben wird he.",
+    "errorTag": "tag.pronoun",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.question-tags.p10",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.question-tags",
+    "difficulty": 3,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "We'll be late, ___?",
+    "answers": [
+      "won't we"
+    ],
+    "bookForm": "won't we",
+    "caseSensitive": false,
+    "explanation": "will, positiv: won't we?",
+    "errorTag": "tag.verb",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.question-tags.p11",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.question-tags",
+    "difficulty": 3,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "I'm in your team, ___?",
+    "options": [
+      "amn't I",
+      "aren't I",
+      "isn't I"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ausnahme: I am, aren't I?",
+    "errorTag": "tag.verb",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.question-tags.p12",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.question-tags",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Which sentence is correct?",
+    "options": [
+      "Lucy has got a dog, hasn't she?",
+      "Lucy has got a dog, doesn't she?",
+      "Lucy has got a dog, hasn't Lucy?"
+    ],
+    "correctIndex": 0,
+    "explanation": "has got: Hilfsverb has, Pronomen she.",
+    "errorTag": "tag.pronoun",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.question-tags.k01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.question-tags",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "You can help me, ___?",
+    "options": [
+      "can't you",
+      "can you",
+      "don't you"
+    ],
+    "correctIndex": 0,
+    "explanation": "Positiv mit can: can't you?",
+    "errorTag": "tag.polarity",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.question-tags.k02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.question-tags",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "It wasn't your fault, ___?",
+    "options": [
+      "wasn't it",
+      "was it",
+      "did it"
+    ],
+    "correctIndex": 1,
+    "explanation": "Verneinter Satz: was it?",
+    "errorTag": "tag.polarity",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.question-tags.k03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.question-tags",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Your parents work in Bremen, ___?",
+    "options": [
+      "don't they",
+      "doesn't they",
+      "aren't they"
+    ],
+    "correctIndex": 0,
+    "explanation": "Simple Present, they: don't they?",
+    "errorTag": "tag.verb",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.question-tags.k04",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.question-tags",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Tom is twelve, ___?",
+    "answers": [
+      "isn't he"
+    ],
+    "caseSensitive": false,
+    "explanation": "Positiv mit is, Tom wird he: isn't he?",
+    "errorTag": "tag.pronoun",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.question-tags.k05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.question-tags",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "You didn't call me, ___?",
+    "answers": [
+      "did you"
+    ],
+    "caseSensitive": false,
+    "explanation": "Verneinter Satz: did you?",
+    "errorTag": "tag.polarity",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.question-tags.k06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.question-tags",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "The kids are tired, ___?",
+    "answers": [
+      "aren't they"
+    ],
+    "caseSensitive": false,
+    "explanation": "the kids wird they: aren't they?",
+    "errorTag": "tag.pronoun",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.question-tags.k07",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.question-tags",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "You watched the match, ___?",
+    "answers": [
+      "didn't you"
+    ],
+    "bookForm": "didn't you",
+    "caseSensitive": false,
+    "explanation": "Simple Past ohne Hilfsverb: didn't you?",
+    "errorTag": "tag.verb",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.question-tags.k08",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.question-tags",
+    "difficulty": 3,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Ella has finished, ___?",
+    "options": [
+      "hasn't she",
+      "doesn't she",
+      "isn't she"
+    ],
+    "correctIndex": 0,
+    "explanation": "Present Perfect mit has: hasn't she?",
+    "errorTag": "tag.verb",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.modals.p01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.modals",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "She ___ speak French very well.",
+    "options": [
+      "cans",
+      "can",
+      "can to"
+    ],
+    "correctIndex": 1,
+    "explanation": "Modalverben haben kein -s und kein to.",
+    "errorTag": "modal.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.modals.p02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.modals",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "You ___ use your phone in class. It is not allowed.",
+    "options": [
+      "mustn't",
+      "don't have to",
+      "needn't"
+    ],
+    "correctIndex": 0,
+    "explanation": "Verbot: mustn't.",
+    "errorTag": "modal.mustnt",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.modals.p03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.modals",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "It's Saturday. I ___ get up early.",
+    "options": [
+      "mustn't",
+      "don't have to",
+      "can't to"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ich muss nicht: don't have to.",
+    "errorTag": "modal.mustnt",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.modals.p04",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.modals",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Last year I ___ wear glasses.",
+    "options": [
+      "must",
+      "had to",
+      "musted"
+    ],
+    "correctIndex": 1,
+    "explanation": "Vergangenheit von must: had to.",
+    "errorTag": "modal.substitute",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.modals.p05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.modals",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Can I ___ the window, please? (open)",
+    "answers": [
+      "open"
+    ],
+    "caseSensitive": false,
+    "explanation": "Nach can steht die Grundform.",
+    "errorTag": "modal.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.modals.p06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.modals",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "My little brother ___ read yet. (kann nicht)",
+    "answers": [
+      "can't",
+      "cannot"
+    ],
+    "caseSensitive": false,
+    "explanation": "nicht können: can't.",
+    "errorTag": "modal.meaning",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.modals.p07",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.modals",
+    "difficulty": 3,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Yesterday we ___ stay up late. (durften)",
+    "answers": [
+      "were allowed to"
+    ],
+    "caseSensitive": false,
+    "explanation": "dürfen in der Vergangenheit: were allowed to.",
+    "errorTag": "modal.substitute",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.modals.p08",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.modals",
+    "difficulty": 3,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Next year I will ___ swim 1,000 metres. (können)",
+    "answers": [
+      "be able to"
+    ],
+    "caseSensitive": false,
+    "explanation": "können in der Zukunft: will be able to.",
+    "errorTag": "modal.substitute",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.modals.p09",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.modals",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Mum ___ work on Sundays. (muss)",
+    "answers": [
+      "has to",
+      "must"
+    ],
+    "bookForm": "has to",
+    "caseSensitive": false,
+    "explanation": "müssen: must oder has to.",
+    "errorTag": "modal.meaning",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.modals.p10",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.modals",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Welcher Satz ist richtig?",
+    "options": [
+      "He must to go home.",
+      "He must go home.",
+      "He musts go home."
+    ],
+    "correctIndex": 1,
+    "explanation": "must plus Grundform, ohne to.",
+    "errorTag": "modal.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.modals.p11",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.modals",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Wir mussten auf den Bus warten.",
+    "tokens": [
+      "We",
+      "had",
+      "to",
+      "wait",
+      "for",
+      "the",
+      "bus"
+    ],
+    "alternatives": [],
+    "explanation": "mussten: had to.",
+    "errorTag": "modal.substitute",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.modals.p12",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.modals",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Darf ich mitkommen?",
+    "tokens": [
+      "May",
+      "I",
+      "come",
+      "with",
+      "you"
+    ],
+    "alternatives": [],
+    "explanation": "Höfliche Bitte um Erlaubnis: May I …?",
+    "errorTag": "modal.meaning",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.modals.k01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.modals",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "We ___ wear a uniform at our school. It is a rule.",
+    "options": [
+      "have to",
+      "don't have to",
+      "can"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pflicht: have to oder must.",
+    "errorTag": "modal.meaning",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.modals.k02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.modals",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "You ___ swim here. It is dangerous!",
+    "options": [
+      "don't have to",
+      "mustn't",
+      "needn't"
+    ],
+    "correctIndex": 1,
+    "explanation": "Verbot: mustn't.",
+    "errorTag": "modal.mustnt",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.modals.k03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.modals",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "When I was five, I ___ ride a bike.",
+    "options": [
+      "can",
+      "could",
+      "cans"
+    ],
+    "correctIndex": 1,
+    "explanation": "können in der Vergangenheit: could.",
+    "errorTag": "modal.substitute",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.modals.k04",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.modals",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Ravi ___ play the guitar. (kann)",
+    "answers": [
+      "can"
+    ],
+    "caseSensitive": false,
+    "explanation": "können: can, ohne -s.",
+    "errorTag": "modal.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.modals.k05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.modals",
+    "difficulty": 3,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "You ___ bring anything. We've got enough food. (musst nicht)",
+    "answers": [
+      "don't have to",
+      "do not have to",
+      "needn't",
+      "need not"
+    ],
+    "bookForm": "don't have to",
+    "caseSensitive": false,
+    "explanation": "nicht müssen: don't have to oder needn't.",
+    "errorTag": "modal.mustnt",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.modals.k06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.modals",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Last week Leo ___ help his dad in the garden. (musste)",
+    "answers": [
+      "had to"
+    ],
+    "caseSensitive": false,
+    "explanation": "musste: had to.",
+    "errorTag": "modal.substitute",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.modals.k07",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.modals",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Welcher Satz stimmt?",
+    "options": [
+      "I can to dance.",
+      "I can dance.",
+      "I can dancing."
+    ],
+    "correctIndex": 1,
+    "explanation": "can plus Grundform.",
+    "errorTag": "modal.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.modals.k08",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.modals",
+    "difficulty": 3,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Wir durften nicht ins Kino gehen.",
+    "tokens": [
+      "We",
+      "weren't",
+      "allowed",
+      "to",
+      "go",
+      "to",
+      "the",
+      "cinema"
+    ],
+    "alternatives": [],
+    "explanation": "durften nicht: weren't allowed to.",
+    "errorTag": "modal.substitute",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.will-future.p01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.will-future",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "I think it ___ rain later.",
+    "options": [
+      "will",
+      "wills",
+      "is will"
+    ],
+    "correctIndex": 0,
+    "explanation": "will ist für alle Personen gleich.",
+    "errorTag": "will.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.will-future.p02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.will-future",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "She will ___ you tomorrow.",
+    "options": [
+      "calls",
+      "call",
+      "to call"
+    ],
+    "correctIndex": 1,
+    "explanation": "Nach will steht die Grundform.",
+    "errorTag": "will.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.will-future.p03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.will-future",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Don't worry. I ___ tell anybody.",
+    "options": [
+      "won't",
+      "willn't",
+      "don't will"
+    ],
+    "correctIndex": 0,
+    "explanation": "Verneinung: won't.",
+    "errorTag": "will.negation",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.will-future.p04",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.will-future",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "I can’t open this jar. Wait, I ___ help you!",
+    "options": [
+      "'ll",
+      "'m going to",
+      "'m helping"
+    ],
+    "correctIndex": 0,
+    "explanation": "Spontane Hilfe: I'll.",
+    "errorTag": "will.vs-going-to",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.will-future.p05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.will-future",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Maybe we ___ win the match. (werden)",
+    "answers": [
+      "will"
+    ],
+    "caseSensitive": false,
+    "explanation": "Vermutung mit maybe: will.",
+    "errorTag": "will.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.will-future.p06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.will-future",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "I promise I ___ be late again. (werde nicht)",
+    "answers": [
+      "won't",
+      "will not"
+    ],
+    "caseSensitive": false,
+    "explanation": "Versprechen, verneint: won't.",
+    "errorTag": "will.negation",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.will-future.p07",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.will-future",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "___ you be at home tonight? (Wirst)",
+    "answers": [
+      "will"
+    ],
+    "caseSensitive": false,
+    "explanation": "Frage: Will you …?",
+    "errorTag": "will.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.will-future.p08",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.will-future",
+    "difficulty": 3,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "In 2050 people ___ live on Mars. (probably, wahrscheinlich)",
+    "answers": [
+      "will probably",
+      "probably will"
+    ],
+    "bookForm": "will probably",
+    "caseSensitive": false,
+    "explanation": "probably steht meist zwischen will und dem Verb.",
+    "errorTag": "will.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.will-future.p09",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.will-future",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "The test ___ be easy. Don’t worry. (wird nicht)",
+    "answers": [
+      "won't",
+      "will not"
+    ],
+    "caseSensitive": false,
+    "explanation": "Vermutung, verneint: won't.",
+    "errorTag": "will.negation",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.will-future.p10",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.will-future",
+    "difficulty": 3,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "We have already bought the tickets. We ___ see the show on Friday.",
+    "options": [
+      "will",
+      "are going to",
+      "go to"
+    ],
+    "correctIndex": 1,
+    "explanation": "Schon geplant: going to.",
+    "errorTag": "will.vs-going-to",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.will-future.p11",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.will-future",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Ich glaube, du wirst den Film mögen.",
+    "tokens": [
+      "I",
+      "think",
+      "you",
+      "will",
+      "like",
+      "the",
+      "film"
+    ],
+    "alternatives": [],
+    "explanation": "Meinung mit I think: will plus Grundform.",
+    "errorTag": "will.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.will-future.p12",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.will-future",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Er wird morgen nicht kommen.",
+    "tokens": [
+      "He",
+      "won't",
+      "come",
+      "tomorrow"
+    ],
+    "alternatives": [
+      "Tomorrow he won't come"
+    ],
+    "explanation": "won't plus Grundform.",
+    "errorTag": "will.negation",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.will-future.k01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.will-future",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "They ___ be here soon.",
+    "options": [
+      "will",
+      "wills",
+      "are will"
+    ],
+    "correctIndex": 0,
+    "explanation": "will ist für alle Personen gleich.",
+    "errorTag": "will.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.will-future.k02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.will-future",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "I ___ forget your birthday. I promise!",
+    "options": [
+      "won't",
+      "don't",
+      "willn't"
+    ],
+    "correctIndex": 0,
+    "explanation": "Versprechen, verneint: won't.",
+    "errorTag": "will.negation",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.will-future.k03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.will-future",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "It's hot in here. I ___ open the window.",
+    "options": [
+      "'ll",
+      "'m going to have",
+      "will to"
+    ],
+    "correctIndex": 0,
+    "explanation": "Spontane Entscheidung: I'll.",
+    "errorTag": "will.vs-going-to",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.will-future.k04",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.will-future",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Maybe Mia ___ come to the party. (wird)",
+    "answers": [
+      "will"
+    ],
+    "caseSensitive": false,
+    "explanation": "Vermutung mit maybe: will.",
+    "errorTag": "will.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.will-future.k05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.will-future",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Do you think it ___ snow at Christmas? (wird)",
+    "answers": [
+      "will"
+    ],
+    "caseSensitive": false,
+    "explanation": "Meinungsfrage: Do you think it will …?",
+    "errorTag": "will.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.will-future.k06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.will-future",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Ben ___ like this present. He hates pink! (wird nicht)",
+    "answers": [
+      "won't",
+      "will not"
+    ],
+    "caseSensitive": false,
+    "explanation": "Vermutung, verneint: won't.",
+    "errorTag": "will.negation",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.will-future.k07",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.will-future",
+    "difficulty": 3,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Look! I bought paint. I ___ paint my room this weekend.",
+    "options": [
+      "will",
+      "am going to",
+      "am painting to"
+    ],
+    "correctIndex": 1,
+    "explanation": "Schon geplant, Farbe ist gekauft: going to.",
+    "errorTag": "will.vs-going-to",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.will-future.k08",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.will-future",
+    "difficulty": 1,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Wirst du mir helfen?",
+    "tokens": [
+      "Will",
+      "you",
+      "help",
+      "me"
+    ],
+    "alternatives": [],
+    "explanation": "Frage: Will plus Subjekt plus Grundform.",
+    "errorTag": "will.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-1.p01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.conditional-1",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "If it ___ sunny, we will go swimming.",
+    "options": [
+      "will be",
+      "is",
+      "be"
+    ],
+    "correctIndex": 1,
+    "explanation": "Im if-Satz: Simple Present is.",
+    "errorTag": "if1.if-clause",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-1.p02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.conditional-1",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "If you help me, I ___ help you.",
+    "options": [
+      "will",
+      "would",
+      "am"
+    ],
+    "correctIndex": 0,
+    "explanation": "Im Hauptsatz: will.",
+    "errorTag": "if1.main-clause",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-1.p03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.conditional-1",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "If he ___ his homework, he can't play.",
+    "options": [
+      "won't do",
+      "doesn't do",
+      "don't do"
+    ],
+    "correctIndex": 1,
+    "explanation": "Simple Present, he: doesn't do.",
+    "errorTag": "if1.if-clause",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-1.p04",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.conditional-1",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Which sentence needs a comma?",
+    "options": [
+      "We will go out if it stops raining",
+      "If it stops raining we will go out"
+    ],
+    "correctIndex": 1,
+    "explanation": "Der if-Satz steht vorn: Komma nach raining.",
+    "errorTag": "if1.order",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-1.p05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.conditional-1",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "If we ___ now, we will catch the train. (leave)",
+    "answers": [
+      "leave"
+    ],
+    "caseSensitive": false,
+    "explanation": "Im if-Satz: Simple Present leave.",
+    "errorTag": "if1.if-clause",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-1.p06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.conditional-1",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "If Mia ___ the test, she will be happy. (pass)",
+    "answers": [
+      "passes"
+    ],
+    "caseSensitive": false,
+    "explanation": "Simple Present, she: passes.",
+    "errorTag": "if1.if-clause",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-1.p07",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.conditional-1",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "If you eat all those sweets, you ___ sick. (be)",
+    "answers": [
+      "will be"
+    ],
+    "caseSensitive": false,
+    "explanation": "Im Hauptsatz: will be.",
+    "errorTag": "if1.main-clause",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-1.p08",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.conditional-1",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "If it rains, we ___ have the picnic. (werden nicht)",
+    "answers": [
+      "won't",
+      "will not"
+    ],
+    "caseSensitive": false,
+    "explanation": "Hauptsatz, verneint: won't.",
+    "errorTag": "if1.main-clause",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-1.p09",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.conditional-1",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "My mum will be angry if I ___ home late. (come)",
+    "answers": [
+      "come"
+    ],
+    "caseSensitive": false,
+    "explanation": "Im if-Satz: Simple Present come.",
+    "errorTag": "if1.if-clause",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-1.p10",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.conditional-1",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Welcher Satz ist richtig?",
+    "options": [
+      "If it will snow, we will build a snowman.",
+      "If it snows, we will build a snowman.",
+      "If it snows, we build will a snowman."
+    ],
+    "correctIndex": 1,
+    "explanation": "Im if-Satz kein will.",
+    "errorTag": "if1.if-clause",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-1.p11",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.conditional-1",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Wir werden zu Hause bleiben, wenn es regnet.",
+    "tokens": [
+      "We",
+      "will",
+      "stay",
+      "at",
+      "home",
+      "if",
+      "it",
+      "rains"
+    ],
+    "alternatives": [],
+    "explanation": "Hauptsatz vorn, dann ohne Komma.",
+    "errorTag": "if1.order",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-1.p12",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.conditional-1",
+    "difficulty": 3,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Du wirst den Bus verpassen, wenn du dich nicht beeilst.",
+    "tokens": [
+      "You",
+      "will",
+      "miss",
+      "the",
+      "bus",
+      "if",
+      "you",
+      "don't",
+      "hurry"
+    ],
+    "alternatives": [],
+    "explanation": "Hauptsatz mit will, if-Satz im Simple Present.",
+    "errorTag": "if1.main-clause",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-1.k01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.conditional-1",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "If I ___ time, I will call you.",
+    "options": [
+      "have",
+      "will have",
+      "had"
+    ],
+    "correctIndex": 0,
+    "explanation": "Im if-Satz: Simple Present have.",
+    "errorTag": "if1.if-clause",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-1.k02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.conditional-1",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "If you touch the dog, it ___ bite you.",
+    "options": [
+      "will",
+      "would",
+      "is"
+    ],
+    "correctIndex": 0,
+    "explanation": "Im Hauptsatz: will.",
+    "errorTag": "if1.main-clause",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-1.k03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.conditional-1",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Which sentence is correct?",
+    "options": [
+      "If you are hungry, I will make a sandwich.",
+      "If you are hungry I will, make a sandwich.",
+      "If you will be hungry, I make a sandwich."
+    ],
+    "correctIndex": 0,
+    "explanation": "if-Satz vorn mit Komma, Simple Present, Hauptsatz mit will.",
+    "errorTag": "if1.order",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-1.k04",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.conditional-1",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "If Leo ___ early, he will see the sunrise. (get up)",
+    "answers": [
+      "gets up"
+    ],
+    "caseSensitive": false,
+    "explanation": "Simple Present, he: gets up.",
+    "errorTag": "if1.if-clause",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-1.k05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.conditional-1",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "If you ask him nicely, he ___ you. (help)",
+    "answers": [
+      "will help"
+    ],
+    "caseSensitive": false,
+    "explanation": "Im Hauptsatz: will plus Grundform.",
+    "errorTag": "if1.main-clause",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-1.k06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.conditional-1",
+    "difficulty": 3,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "We will be late if we ___ hurry. (nicht)",
+    "answers": [
+      "don't",
+      "do not"
+    ],
+    "caseSensitive": false,
+    "explanation": "Im if-Satz: Simple Present, verneint don't.",
+    "errorTag": "if1.if-clause",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-1.k07",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.conditional-1",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Welcher Satz stimmt?",
+    "options": [
+      "If she will come, we will play.",
+      "If she comes, we will play.",
+      "If she come, we play will."
+    ],
+    "correctIndex": 1,
+    "explanation": "Im if-Satz Simple Present comes, Hauptsatz will play.",
+    "errorTag": "if1.if-clause",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-1.k08",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.conditional-1",
+    "difficulty": 3,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Ich schicke dir eine Nachricht, wenn ich mich verspäte.",
+    "tokens": [
+      "I",
+      "will",
+      "send",
+      "you",
+      "a",
+      "message",
+      "if",
+      "I",
+      "am",
+      "late"
+    ],
+    "alternatives": [],
+    "explanation": "Hauptsatz vorn, dann ohne Komma.",
+    "errorTag": "if1.order",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-2.p01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.conditional-2",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "If I ___ a lot of money, I would travel the world.",
+    "options": [
+      "have",
+      "had",
+      "would have"
+    ],
+    "correctIndex": 1,
+    "explanation": "Im if-Satz Typ 2: Simple Past had.",
+    "errorTag": "if2.if-clause",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-2.p02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.conditional-2",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "If we lived by the sea, we ___ swim every day.",
+    "options": [
+      "will",
+      "would",
+      "are"
+    ],
+    "correctIndex": 1,
+    "explanation": "Im Hauptsatz Typ 2: would.",
+    "errorTag": "if2.main-clause",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-2.p03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.conditional-2",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "If I ___ you, I would tell the teacher.",
+    "options": [
+      "am",
+      "were",
+      "would be"
+    ],
+    "correctIndex": 1,
+    "explanation": "If I were you: Wenn ich du wäre.",
+    "errorTag": "if2.if-clause",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-2.p04",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.conditional-2",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Which sentence is type 2?",
+    "options": [
+      "If it rains, we will stay in.",
+      "If it rained, we would stay in.",
+      "If it rains, we stay in."
+    ],
+    "correctIndex": 1,
+    "explanation": "Typ 2: Simple Past plus would.",
+    "errorTag": "if2.type",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-2.p05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.conditional-2",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "If I ___ a dog, I would call it Max. (have)",
+    "answers": [
+      "had"
+    ],
+    "caseSensitive": false,
+    "explanation": "Im if-Satz: Simple Past had.",
+    "errorTag": "if2.if-clause",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-2.p06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.conditional-2",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "If she knew the answer, she ___ it. (say)",
+    "answers": [
+      "would say",
+      "'d say"
+    ],
+    "bookForm": "would say",
+    "caseSensitive": false,
+    "explanation": "Im Hauptsatz: would plus Grundform.",
+    "errorTag": "if2.main-clause",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-2.p07",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.conditional-2",
+    "difficulty": 3,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "If we ___ a car, we would drive to the beach. (have, nicht)",
+    "answers": [
+      "didn't have",
+      "did not have"
+    ],
+    "caseSensitive": false,
+    "explanation": "Simple Past, verneint: didn't have.",
+    "errorTag": "if2.if-clause",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-2.p08",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.conditional-2",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "I would be happy if my best friend ___ next door. (live)",
+    "answers": [
+      "lived"
+    ],
+    "caseSensitive": false,
+    "explanation": "Im if-Satz: Simple Past lived.",
+    "errorTag": "if2.if-clause",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-2.p09",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.conditional-2",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "If I could fly, I ___ go to school. (würde nicht)",
+    "answers": [
+      "wouldn't",
+      "would not"
+    ],
+    "caseSensitive": false,
+    "explanation": "Hauptsatz, verneint: wouldn't.",
+    "errorTag": "if2.main-clause",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-2.p10",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.conditional-2",
+    "difficulty": 3,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Welcher Satz ist richtig?",
+    "options": [
+      "If I would have time, I would help you.",
+      "If I had time, I would help you.",
+      "If I had time, I will help you."
+    ],
+    "correctIndex": 1,
+    "explanation": "if-Satz Simple Past, Hauptsatz would. Kein would im if-Satz.",
+    "errorTag": "if2.if-clause",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-2.p11",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.conditional-2",
+    "difficulty": 3,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Wenn ich du wäre, würde ich das nicht essen.",
+    "tokens": [
+      "If",
+      "I",
+      "were",
+      "you",
+      "I",
+      "wouldn't",
+      "eat",
+      "that"
+    ],
+    "alternatives": [],
+    "explanation": "If I were you plus would. Komma lassen wir hier weg.",
+    "errorTag": "if2.main-clause",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-2.p12",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.conditional-2",
+    "difficulty": 3,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Ich würde ein Haus kaufen, wenn ich reich wäre.",
+    "tokens": [
+      "I",
+      "would",
+      "buy",
+      "a",
+      "house",
+      "if",
+      "I",
+      "were",
+      "rich"
+    ],
+    "alternatives": [],
+    "explanation": "Hauptsatz vorn ohne Komma, if-Satz mit were.",
+    "errorTag": "if2.if-clause",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-2.k01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.conditional-2",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "If my dad ___ more time, he would play with us.",
+    "options": [
+      "has",
+      "had",
+      "would have"
+    ],
+    "correctIndex": 1,
+    "explanation": "Im if-Satz Typ 2: had.",
+    "errorTag": "if2.if-clause",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-2.k02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.conditional-2",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "If I won the lottery, I ___ buy a big house.",
+    "options": [
+      "would",
+      "will",
+      "did"
+    ],
+    "correctIndex": 0,
+    "explanation": "Im Hauptsatz Typ 2: would.",
+    "errorTag": "if2.main-clause",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-2.k03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.conditional-2",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Which sentence is type 1?",
+    "options": [
+      "If I see Ben, I will tell him.",
+      "If I saw Ben, I would tell him.",
+      "If I were Ben, I would tell him."
+    ],
+    "correctIndex": 0,
+    "explanation": "Typ 1: Simple Present plus will.",
+    "errorTag": "if2.type",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-2.k04",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.conditional-2",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "If it ___ warmer, we could go outside. (be)",
+    "answers": [
+      "were",
+      "was"
+    ],
+    "bookForm": "were",
+    "caseSensitive": false,
+    "explanation": "Bei be: were, im Alltag auch was.",
+    "errorTag": "if2.if-clause",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-2.k05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.conditional-2",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "If you asked her, she ___ you. (help)",
+    "answers": [
+      "would help",
+      "'d help"
+    ],
+    "bookForm": "would help",
+    "caseSensitive": false,
+    "explanation": "Im Hauptsatz: would plus Grundform.",
+    "errorTag": "if2.main-clause",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-2.k06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.conditional-2",
+    "difficulty": 3,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "If I ___ so tired, I would watch the film. (be, nicht)",
+    "answers": [
+      "weren't",
+      "were not",
+      "wasn't",
+      "was not"
+    ],
+    "bookForm": "weren't",
+    "caseSensitive": false,
+    "explanation": "Verneint: weren't, im Alltag auch wasn't.",
+    "errorTag": "if2.if-clause",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-2.k07",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.conditional-2",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Welcher Satz stimmt?",
+    "options": [
+      "If we had a garden, we would get a rabbit.",
+      "If we would have a garden, we would get a rabbit.",
+      "If we have a garden, we would get a rabbit."
+    ],
+    "correctIndex": 0,
+    "explanation": "Simple Past plus would.",
+    "errorTag": "if2.if-clause",
+    "status": "confirmed"
+  },
+  {
+    "id": "g6.conditional-2.k08",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.conditional-2",
+    "difficulty": 3,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Was würdest du machen, wenn du ein Pferd hättest?",
+    "tokens": [
+      "What",
+      "would",
+      "you",
+      "do",
+      "if",
+      "you",
+      "had",
+      "a",
+      "horse"
+    ],
+    "alternatives": [],
+    "explanation": "would im Hauptsatz, Simple Past im if-Satz.",
+    "errorTag": "if2.main-clause",
+    "status": "confirmed"
+  }
+]

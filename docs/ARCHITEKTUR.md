@@ -136,7 +136,7 @@ Summe der Antwortzeiten, pro Antwort höchstens 2 Minuten. So zählt eine liegen
 | 2 | Profil, Dashboard | erledigt |
 | 3 | Einstufungstest mit Kompetenzprofil | erledigt |
 | 4 | Vokabeln mit Leitner-System | erledigt |
-| 5 | Grammatik-Module (40 für Klasse 5 bis 8) | in Arbeit: Klasse 5 fertig (10 Module, 200 Aufgaben) |
+| 5 | Grammatik-Module (40 für Klasse 5 bis 8) | in Arbeit: Klasse 5 (10 Module, 200 Aufgaben) und Klasse 6 (16 Module, 320 Aufgaben) fertig |
 | 6 | Klassenarbeits-Modus | offen |
 | 7 | Lesen, Hören, Schreiben | offen |
 | 8 | Lernlogik, Empfehlung, Fortschritt | offen |

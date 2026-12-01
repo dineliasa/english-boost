@@ -92,7 +92,8 @@ function Block({ block: b }: { block: z.infer<typeof ExplanationBlock> }) {
       )
     case 'table':
       return (
-        <div className="-mx-1 overflow-x-auto">
+        // Breite Tabellen scrollen auf dem iPhone seitlich: per Tastatur erreichbar machen (axe scrollable-region-focusable)
+        <div className="-mx-1 overflow-x-auto" tabIndex={0} role="region" aria-label={`Tabelle: ${b.head.filter(Boolean).join(', ')}`}>
           <table className="w-full border-collapse text-left text-body">
             <thead>
               <tr>

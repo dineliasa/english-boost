@@ -127,4 +127,14 @@ describe('Grammatikmodule', () => {
     const g5 = Object.entries(TOPICS as Record<string, TopicInfo>).filter(([k, t]) => k.startsWith('grammar.') && t.grade === 5).map(([k]) => k)
     expect(lib.grammar.filter((m) => m.grade === 5).map((m) => m.topic).sort()).toEqual(g5.sort())
   })
+  it('Klasse 6 hat alle 16 Themen aus Green Line 2, Unit wie im Themenverzeichnis', () => {
+    const g6 = lib.grammar.filter((m) => m.grade === 6)
+    expect(g6).toHaveLength(16)
+    const topics = Object.entries(TOPICS as Record<string, TopicInfo>).filter(([k, t]) => k.startsWith('grammar.') && t.grade === 6).map(([k]) => k)
+    expect(g6.map((m) => m.topic).sort()).toEqual(topics.sort())
+    for (const m of g6) expect(m.unit, m.id).toBe((TOPICS as Record<string, TopicInfo>)[m.topic]!.unit)
+    // Buchreihenfolge: Units steigen nie ab
+    const units = [...g6].sort((a, b) => a.order - b.order).map((m) => m.unit!)
+    expect(units).toEqual([...units].sort((a, b) => a - b))
+  })
 })

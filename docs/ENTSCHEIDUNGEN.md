@@ -86,3 +86,11 @@ Am Ende gibt es die Auflösung und eine Auswertung nach Fehlerart.
 ## 019 Kein „Fast richtig“ in der Grammatik
 **Entscheidung:** Die Tippfehler-Toleranz der Vokabeln gilt in der Grammatik nicht.
 **Grund:** In der Grammatik ist der kleine Unterschied oft genau der Fehler (`play` statt `plays`).
+
+## 020 Klasse 6 in 16 Modulen, if-Sätze Typ 2 dabei
+**Entscheidung:** Ein Modul pro Thema aus dem Inhaltsverzeichnis von Green Line 2, Unit am Modul gespeichert. Unit 1 Simple Past, Fragen und Verneinung, Steigerung. Unit 2 Relativsätze, Contact clauses, Past Progressive mit Abgrenzung zum Simple Past. Unit 3 going to, some/any/every/no, Adverbien. Unit 4 Present Perfect, Present Perfect oder Simple Past. Unit 5 Question tags, Modalverben mit Ersatzformen. Unit 6 will-future, if Typ 1, if Typ 2. Bei if Typ 2 gilt were als Buchform, was wird akzeptiert.
+**Grund:** Buchreihenfolge passt zum Unterricht. if Typ 2 ist im Buch freiwillig, Dionysos wollte es trotzdem (01.12.2026). Die Aufteilung auf Module ist eine Interpretation und beim Gegenlesen zu prüfen.
+
+## 021 Breite Tabellen per Tastatur scrollbar
+**Entscheidung:** Der seitliche Scrollbereich von Regeltabellen bekommt tabIndex 0, role region und einen Namen.
+**Grund:** Vierspaltige Tabellen passen nicht aufs iPhone. Ohne Fokus ist der Bereich per Tastatur nicht erreichbar (axe: scrollable-region-focusable).

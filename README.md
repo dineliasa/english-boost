@@ -8,7 +8,7 @@ Englisch lernen für Klasse 5 bis 8. Erst einmal für die 6. Klasse, passend zu 
 - Alle Lerndaten bleiben auf dem Gerät.
 
 > Stand: **Phase 5, Teil 1**. Einrichtung, Startseite, Einstufungstest und Vokabeltrainer funktionieren.
-> Neu: Grammatik mit den 10 Themen der Klasse 5 (Regel, 12 Übungen, Lernkontrolle mit 8 Fragen).
+> Neu: Grammatik Klasse 6 mit allen 16 Themen aus Green Line 2 in Buchreihenfolge, dazu die 10 Wiederholungsthemen aus Klasse 5. Jedes Thema: Regel, 12 Übungen, Lernkontrolle mit 8 Fragen.
 > Klasse 6 bis 8, Lesen, Hören und Schreiben folgen in den nächsten Schritten.
 
 ## Auf dem iPhone installieren

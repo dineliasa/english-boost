@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test'
+import { readFileSync } from 'node:fs'
 import { answerCurrent, createProfile, expectNoA11yViolations, fillCurrent, loadExercises } from './helpers'
 
 const lib = loadExercises()
@@ -18,7 +19,7 @@ test('Grammatik: Übersicht, Regel, Üben mit Wiederholung', async ({ page }) =>
   await nav.getByRole('link', { name: 'Grammatik' }).click()
   await expect(page.getByRole('heading', { name: 'Grammatik', level: 1 })).toBeVisible()
   await expect(page.getByRole('heading', { name: 'Klasse 5' })).toBeVisible()
-  await expect(page.getByText('0 von 10 Themen geschafft')).toBeVisible()
+  await expect(page.getByText('0 von 16 Themen geschafft')).toBeVisible()
   await expect(page.locator('#grammar-next')).toHaveText('Pronomen')
   await expectNoA11yViolations(page)
 
@@ -72,6 +73,37 @@ test('Grammatik: Lernkontrolle ohne Zwischenfeedback, Auswertung nach Fehlerart,
   await expect(page.getByText(/8 von 8 richtig\./)).toBeVisible()
 
   await page.getByRole('link', { name: 'Zur Grammatik-Übersicht' }).click()
-  await expect(page.getByText('1 von 10 Themen geschafft')).toBeVisible()
+  await expect(page.getByText('1 von 16 Themen geschafft')).toBeVisible()
   await expect(page.getByRole('link', { name: /to be: am, is, are/ })).toContainText('geschafft')
+})
+
+test('Grammatik Klasse 6: Units bis zur aktuellen sichtbar, Rest „kommt noch“, Kontrolle bestehen', async ({ page }) => {
+  // Profil: Klasse 6, Unit 2 → Kl. 6 Unit 1 und 2 (6 Module) sind dran, Unit 3 bis 6 (10 Module) kommen noch
+  await createProfile(page)
+  await page.goto('/#/grammatik')
+  await expect(page.getByRole('heading', { name: 'Klasse 6' })).toBeVisible()
+  await expect(page.getByRole('link', { name: /Past Progressive und Simple Past/ })).toBeVisible()
+  await expect(page.getByRole('link', { name: /if-Sätze Typ 2/ })).toContainText('kommt noch')
+  await expectNoA11yViolations(page)
+
+  await page.goto('/#/grammatik/g6.simple-past-questions')
+  await expect(page.getByRole('heading', { name: 'Simple Past: Fragen und Verneinung', level: 1 })).toBeVisible()
+  await expect(page.getByRole('table')).toBeVisible()
+  await expectNoA11yViolations(page)
+
+  await page.goto('/#/grammatik/g6.simple-past-questions/kontrolle')
+  for (let i = 1; i <= 8; i++) await checkStep(page, i, true)
+  await expect(page.getByRole('heading', { name: 'Geschafft!' })).toBeVisible()
+  await expectNoA11yViolations(page)
+})
+
+test('Grammatik Klasse 6: alle 16 Modulseiten laden ohne Barrierefehler', async ({ page }) => {
+  await createProfile(page)
+  const modules = JSON.parse(readFileSync('src/content/data/grammar.year6.json', 'utf8')) as { id: string; titleDe: string }[]
+  expect(modules).toHaveLength(16)
+  for (const m of modules) {
+    await page.goto(`/#/grammatik/${m.id}`)
+    await expect(page.getByRole('heading', { name: m.titleDe, level: 1 })).toBeVisible()
+    await expectNoA11yViolations(page)
+  }
 })

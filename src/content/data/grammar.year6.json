@@ -1,0 +1,1556 @@
+[
+  {
+    "id": "g6.simple-past",
+    "title": "Simple Past",
+    "titleDe": "Simple Past: Aussagen",
+    "order": 1,
+    "grade": 6,
+    "unit": 1,
+    "topic": "grammar.simple-past",
+    "errorTags": {
+      "past.regular": "Regelmäßige Verben (-ed)",
+      "past.irregular": "Unregelmäßige Verben",
+      "past.use": "Wann Simple Past?"
+    },
+    "status": "confirmed",
+    "summary": "Erzählen, was gestern oder letztes Jahr passiert ist.",
+    "explanation": [
+      {
+        "kind": "text",
+        "de": "Mit dem Simple Past erzählst du, was in der Vergangenheit passiert und vorbei ist. Die Form ist für alle Personen gleich."
+      },
+      {
+        "kind": "rule",
+        "de": "Regelmäßige Verben bekommen -ed: play wird played, watch wird watched."
+      },
+      {
+        "kind": "table",
+        "head": [
+          "Regel",
+          "Beispiel"
+        ],
+        "rows": [
+          [
+            "nur -d nach stummem -e",
+            "like, liked"
+          ],
+          [
+            "Konsonant + y wird -ied",
+            "try, tried"
+          ],
+          [
+            "kurzer Vokal + ein Konsonant: verdoppeln",
+            "stop, stopped"
+          ],
+          [
+            "Vokal + y bleibt",
+            "play, played"
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "de": "Viele wichtige Verben sind unregelmäßig. Die lernst du am besten wie Vokabeln: go, went · see, saw · have, had · get, got · make, made · eat, ate · buy, bought."
+      },
+      {
+        "kind": "rule",
+        "de": "to be hat zwei Formen: I, he, she, it was. You, we, they were."
+      },
+      {
+        "kind": "example",
+        "en": "Last summer we went to Cornwall. We stayed in a tent and played on the beach.",
+        "de": "Letzten Sommer sind wir nach Cornwall gefahren. Wir haben im Zelt gewohnt und am Strand gespielt."
+      },
+      {
+        "kind": "text",
+        "de": "Signalwörter: yesterday, last week, last year, two days ago, in 2020, when I was little."
+      },
+      {
+        "kind": "warning",
+        "de": "Im Deutschen sagt man oft „ich habe gespielt“. Im Englischen steht trotzdem das Simple Past: I played."
+      }
+    ],
+    "practice": [
+      "g6.simple-past.p01",
+      "g6.simple-past.p02",
+      "g6.simple-past.p03",
+      "g6.simple-past.p04",
+      "g6.simple-past.p05",
+      "g6.simple-past.p06",
+      "g6.simple-past.p07",
+      "g6.simple-past.p08",
+      "g6.simple-past.p09",
+      "g6.simple-past.p10",
+      "g6.simple-past.p11",
+      "g6.simple-past.p12"
+    ],
+    "check": [
+      "g6.simple-past.k01",
+      "g6.simple-past.k02",
+      "g6.simple-past.k03",
+      "g6.simple-past.k04",
+      "g6.simple-past.k05",
+      "g6.simple-past.k06",
+      "g6.simple-past.k07",
+      "g6.simple-past.k08"
+    ]
+  },
+  {
+    "id": "g6.simple-past-questions",
+    "title": "Simple Past: questions and negatives",
+    "titleDe": "Simple Past: Fragen und Verneinung",
+    "order": 2,
+    "grade": 6,
+    "unit": 1,
+    "topic": "grammar.simple-past-questions",
+    "errorTags": {
+      "past-q.did": "Fragen mit did",
+      "past-q.base": "Grundform nach did und didn’t",
+      "past-q.negation": "Verneinung mit didn’t",
+      "past-q.was": "Fragen und Verneinung mit was, were"
+    },
+    "status": "confirmed",
+    "summary": "Did you …? und didn’t: Fragen und Verneinung in der Vergangenheit.",
+    "explanation": [
+      {
+        "kind": "text",
+        "de": "Fragen und Verneinung bildest du im Simple Past mit did. Das Hauptverb steht dann in der Grundform."
+      },
+      {
+        "kind": "table",
+        "head": [
+          "",
+          "Beispiel"
+        ],
+        "rows": [
+          [
+            "Frage",
+            "Did you see the match?"
+          ],
+          [
+            "Fragewort",
+            "Where did you go?"
+          ],
+          [
+            "Verneinung",
+            "I didn't see it."
+          ],
+          [
+            "Kurzantwort",
+            "Yes, I did. No, I didn't."
+          ]
+        ]
+      },
+      {
+        "kind": "rule",
+        "de": "did trägt schon die Vergangenheit. Deshalb: did plus Grundform. Did you go? und nicht Did you went?"
+      },
+      {
+        "kind": "example",
+        "en": "We didn't have time, so we didn't watch the film.",
+        "de": "Wir hatten keine Zeit, also haben wir den Film nicht geschaut."
+      },
+      {
+        "kind": "text",
+        "de": "Bei was und were brauchst du kein did. Die Verbform rückt einfach nach vorn, und not steht dahinter."
+      },
+      {
+        "kind": "example",
+        "en": "Were you at home? No, I wasn't.",
+        "de": "Warst du zu Hause? Nein."
+      },
+      {
+        "kind": "warning",
+        "de": "Fragen nach dem Subjekt (Wer? Was?) brauchen kein did: Who called you? What happened?"
+      }
+    ],
+    "practice": [
+      "g6.simple-past-questions.p01",
+      "g6.simple-past-questions.p02",
+      "g6.simple-past-questions.p03",
+      "g6.simple-past-questions.p04",
+      "g6.simple-past-questions.p05",
+      "g6.simple-past-questions.p06",
+      "g6.simple-past-questions.p07",
+      "g6.simple-past-questions.p08",
+      "g6.simple-past-questions.p09",
+      "g6.simple-past-questions.p10",
+      "g6.simple-past-questions.p11",
+      "g6.simple-past-questions.p12"
+    ],
+    "check": [
+      "g6.simple-past-questions.k01",
+      "g6.simple-past-questions.k02",
+      "g6.simple-past-questions.k03",
+      "g6.simple-past-questions.k04",
+      "g6.simple-past-questions.k05",
+      "g6.simple-past-questions.k06",
+      "g6.simple-past-questions.k07",
+      "g6.simple-past-questions.k08"
+    ]
+  },
+  {
+    "id": "g6.comparison",
+    "title": "Comparison of adjectives",
+    "titleDe": "Steigerung und Vergleich",
+    "order": 3,
+    "grade": 6,
+    "unit": 1,
+    "topic": "grammar.comparison",
+    "errorTags": {
+      "comp.er-est": "Steigerung mit -er und -est",
+      "comp.more-most": "Steigerung mit more und most",
+      "comp.irregular": "Unregelmäßige Steigerung",
+      "comp.than-as": "Vergleich mit than und as … as"
+    },
+    "status": "confirmed",
+    "summary": "big, bigger, the biggest: Dinge und Menschen vergleichen.",
+    "explanation": [
+      {
+        "kind": "text",
+        "de": "Mit der Steigerung vergleichst du: groß, größer, am größten."
+      },
+      {
+        "kind": "table",
+        "head": [
+          "Adjektiv",
+          "Komparativ",
+          "Superlativ"
+        ],
+        "rows": [
+          [
+            "small",
+            "smaller",
+            "the smallest"
+          ],
+          [
+            "nice",
+            "nicer",
+            "the nicest"
+          ],
+          [
+            "big",
+            "bigger",
+            "the biggest"
+          ],
+          [
+            "happy",
+            "happier",
+            "the happiest"
+          ],
+          [
+            "interesting",
+            "more interesting",
+            "the most interesting"
+          ]
+        ]
+      },
+      {
+        "kind": "rule",
+        "de": "Kurze Adjektive (eine Silbe und solche auf -y) bekommen -er und -est. Lange Adjektive bekommen more und most."
+      },
+      {
+        "kind": "table",
+        "head": [
+          "Adjektiv",
+          "Komparativ",
+          "Superlativ"
+        ],
+        "rows": [
+          [
+            "good",
+            "better",
+            "the best"
+          ],
+          [
+            "bad",
+            "worse",
+            "the worst"
+          ]
+        ]
+      },
+      {
+        "kind": "example",
+        "en": "My brother is taller than me, but I am as fast as him.",
+        "de": "Mein Bruder ist größer als ich, aber ich bin so schnell wie er."
+      },
+      {
+        "kind": "warning",
+        "de": "als heißt than, nicht then. Und gleich viel heißt as … as."
+      }
+    ],
+    "practice": [
+      "g6.comparison.p01",
+      "g6.comparison.p02",
+      "g6.comparison.p03",
+      "g6.comparison.p04",
+      "g6.comparison.p05",
+      "g6.comparison.p06",
+      "g6.comparison.p07",
+      "g6.comparison.p08",
+      "g6.comparison.p09",
+      "g6.comparison.p10",
+      "g6.comparison.p11",
+      "g6.comparison.p12"
+    ],
+    "check": [
+      "g6.comparison.k01",
+      "g6.comparison.k02",
+      "g6.comparison.k03",
+      "g6.comparison.k04",
+      "g6.comparison.k05",
+      "g6.comparison.k06",
+      "g6.comparison.k07",
+      "g6.comparison.k08"
+    ]
+  },
+  {
+    "id": "g6.relative-clauses",
+    "title": "Defining relative clauses",
+    "titleDe": "Relativsätze mit who, which, that",
+    "order": 4,
+    "grade": 6,
+    "unit": 2,
+    "topic": "grammar.relative-clauses",
+    "errorTags": {
+      "rel.who": "who für Personen",
+      "rel.which": "which für Dinge und Tiere",
+      "rel.that": "that für beides",
+      "rel.order": "Satzbau im Relativsatz"
+    },
+    "status": "confirmed",
+    "summary": "Genauer sagen, wen oder was du meinst: the girl who …, the bike which …",
+    "explanation": [
+      {
+        "kind": "text",
+        "de": "Ein Relativsatz sagt genauer, wen oder was du meinst. Er steht direkt hinter dem Nomen."
+      },
+      {
+        "kind": "table",
+        "head": [
+          "Für",
+          "Relativpronomen",
+          "Beispiel"
+        ],
+        "rows": [
+          [
+            "Personen",
+            "who",
+            "the boy who lives next door"
+          ],
+          [
+            "Dinge und Tiere",
+            "which",
+            "the dog which barks all night"
+          ],
+          [
+            "beides",
+            "that",
+            "the film that we saw"
+          ]
+        ]
+      },
+      {
+        "kind": "rule",
+        "de": "who für Personen, which für Dinge und Tiere. that passt immer."
+      },
+      {
+        "kind": "example",
+        "en": "The woman who works at the shop is my aunt.",
+        "de": "Die Frau, die im Laden arbeitet, ist meine Tante."
+      },
+      {
+        "kind": "example",
+        "en": "I like songs which make me happy.",
+        "de": "Ich mag Lieder, die mich glücklich machen."
+      },
+      {
+        "kind": "warning",
+        "de": "Diese Relativsätze stehen ohne Komma. Im Deutschen setzt man eins."
+      }
+    ],
+    "practice": [
+      "g6.relative-clauses.p01",
+      "g6.relative-clauses.p02",
+      "g6.relative-clauses.p03",
+      "g6.relative-clauses.p04",
+      "g6.relative-clauses.p05",
+      "g6.relative-clauses.p06",
+      "g6.relative-clauses.p07",
+      "g6.relative-clauses.p08",
+      "g6.relative-clauses.p09",
+      "g6.relative-clauses.p10",
+      "g6.relative-clauses.p11",
+      "g6.relative-clauses.p12"
+    ],
+    "check": [
+      "g6.relative-clauses.k01",
+      "g6.relative-clauses.k02",
+      "g6.relative-clauses.k03",
+      "g6.relative-clauses.k04",
+      "g6.relative-clauses.k05",
+      "g6.relative-clauses.k06",
+      "g6.relative-clauses.k07",
+      "g6.relative-clauses.k08"
+    ]
+  },
+  {
+    "id": "g6.contact-clauses",
+    "title": "Contact clauses",
+    "titleDe": "Relativsätze ohne Relativpronomen",
+    "order": 5,
+    "grade": 6,
+    "unit": 2,
+    "topic": "grammar.contact-clauses",
+    "errorTags": {
+      "contact.when": "Wann darf das Pronomen wegfallen?",
+      "contact.form": "Satzbau ohne Pronomen"
+    },
+    "status": "confirmed",
+    "summary": "the film we saw: Wann du who, which und that weglassen kannst.",
+    "explanation": [
+      {
+        "kind": "text",
+        "de": "Manchmal kannst du who, which oder that einfach weglassen. Das heißt dann contact clause."
+      },
+      {
+        "kind": "rule",
+        "de": "Weglassen geht nur, wenn direkt nach dem Pronomen ein neues Subjekt kommt (I, you, Mum …)."
+      },
+      {
+        "kind": "table",
+        "head": [
+          "mit Pronomen",
+          "ohne Pronomen"
+        ],
+        "rows": [
+          [
+            "the film that we saw",
+            "the film we saw"
+          ],
+          [
+            "the girl who I met",
+            "the girl I met"
+          ],
+          [
+            "the cake which Mum made",
+            "the cake Mum made"
+          ]
+        ]
+      },
+      {
+        "kind": "example",
+        "en": "The book I am reading is great.",
+        "de": "Das Buch, das ich gerade lese, ist toll."
+      },
+      {
+        "kind": "warning",
+        "de": "Kommt nach dem Pronomen gleich ein Verb, muss es bleiben: the boy who lives here. Nicht: the boy lives here."
+      }
+    ],
+    "practice": [
+      "g6.contact-clauses.p01",
+      "g6.contact-clauses.p02",
+      "g6.contact-clauses.p03",
+      "g6.contact-clauses.p04",
+      "g6.contact-clauses.p05",
+      "g6.contact-clauses.p06",
+      "g6.contact-clauses.p07",
+      "g6.contact-clauses.p08",
+      "g6.contact-clauses.p09",
+      "g6.contact-clauses.p10",
+      "g6.contact-clauses.p11",
+      "g6.contact-clauses.p12"
+    ],
+    "check": [
+      "g6.contact-clauses.k01",
+      "g6.contact-clauses.k02",
+      "g6.contact-clauses.k03",
+      "g6.contact-clauses.k04",
+      "g6.contact-clauses.k05",
+      "g6.contact-clauses.k06",
+      "g6.contact-clauses.k07",
+      "g6.contact-clauses.k08"
+    ]
+  },
+  {
+    "id": "g6.past-progressive",
+    "title": "Past Progressive",
+    "titleDe": "Past Progressive und Simple Past",
+    "order": 6,
+    "grade": 6,
+    "unit": 2,
+    "topic": "grammar.past-progressive",
+    "errorTags": {
+      "past-prog.form": "Form: was oder were plus -ing",
+      "past-prog.vs-simple": "Past Progressive oder Simple Past",
+      "past-prog.while-when": "while und when"
+    },
+    "status": "confirmed",
+    "summary": "Was gerade lief, als etwas passierte: I was reading when the phone rang.",
+    "explanation": [
+      {
+        "kind": "text",
+        "de": "Das Past Progressive beschreibt, was zu einem Zeitpunkt in der Vergangenheit gerade im Gange war."
+      },
+      {
+        "kind": "table",
+        "head": [
+          "Person",
+          "Form",
+          "Verneinung"
+        ],
+        "rows": [
+          [
+            "I, he, she, it",
+            "was reading",
+            "wasn't reading"
+          ],
+          [
+            "you, we, they",
+            "were reading",
+            "weren't reading"
+          ]
+        ]
+      },
+      {
+        "kind": "example",
+        "en": "At eight o’clock I was having breakfast.",
+        "de": "Um acht Uhr war ich gerade beim Frühstück."
+      },
+      {
+        "kind": "rule",
+        "de": "Eine Handlung läuft (Past Progressive), eine neue kommt dazu (Simple Past)."
+      },
+      {
+        "kind": "example",
+        "en": "I was watching TV when the phone rang.",
+        "de": "Ich sah gerade fern, als das Telefon klingelte."
+      },
+      {
+        "kind": "text",
+        "de": "while steht meist beim Past Progressive (während), when beim Simple Past (als)."
+      },
+      {
+        "kind": "example",
+        "en": "While we were walking home, it started to rain.",
+        "de": "Während wir nach Hause liefen, fing es an zu regnen."
+      }
+    ],
+    "practice": [
+      "g6.past-progressive.p01",
+      "g6.past-progressive.p02",
+      "g6.past-progressive.p03",
+      "g6.past-progressive.p04",
+      "g6.past-progressive.p05",
+      "g6.past-progressive.p06",
+      "g6.past-progressive.p07",
+      "g6.past-progressive.p08",
+      "g6.past-progressive.p09",
+      "g6.past-progressive.p10",
+      "g6.past-progressive.p11",
+      "g6.past-progressive.p12"
+    ],
+    "check": [
+      "g6.past-progressive.k01",
+      "g6.past-progressive.k02",
+      "g6.past-progressive.k03",
+      "g6.past-progressive.k04",
+      "g6.past-progressive.k05",
+      "g6.past-progressive.k06",
+      "g6.past-progressive.k07",
+      "g6.past-progressive.k08"
+    ]
+  },
+  {
+    "id": "g6.going-to",
+    "title": "going to-future",
+    "titleDe": "Zukunft mit going to",
+    "order": 7,
+    "grade": 6,
+    "unit": 3,
+    "topic": "grammar.going-to",
+    "errorTags": {
+      "going-to.form": "Form: am, is, are going to",
+      "going-to.question-neg": "Fragen und Verneinung",
+      "going-to.use": "Pläne und Vorhersagen"
+    },
+    "status": "confirmed",
+    "summary": "Pläne und sichere Vorhersagen: I’m going to visit my gran.",
+    "explanation": [
+      {
+        "kind": "text",
+        "de": "Mit going to sprichst du über Pläne, die schon feststehen, und über Dinge, die man schon kommen sieht."
+      },
+      {
+        "kind": "table",
+        "head": [
+          "Person",
+          "Form"
+        ],
+        "rows": [
+          [
+            "I",
+            "am going to, kurz I'm going to"
+          ],
+          [
+            "he, she, it",
+            "is going to"
+          ],
+          [
+            "you, we, they",
+            "are going to"
+          ]
+        ]
+      },
+      {
+        "kind": "rule",
+        "de": "Form von be plus going to plus Grundform."
+      },
+      {
+        "kind": "example",
+        "en": "We're going to visit my gran at the weekend.",
+        "de": "Wir besuchen am Wochenende meine Oma. (Das ist schon geplant.)"
+      },
+      {
+        "kind": "example",
+        "en": "Look at those clouds! It's going to rain.",
+        "de": "Schau dir die Wolken an! Es wird gleich regnen."
+      },
+      {
+        "kind": "text",
+        "de": "Frage: Form von be nach vorn. Verneinung: not hinter am, is, are."
+      },
+      {
+        "kind": "example",
+        "en": "Are you going to play? No, I'm not going to play today.",
+        "de": "Spielst du mit? Nein, heute nicht."
+      }
+    ],
+    "practice": [
+      "g6.going-to.p01",
+      "g6.going-to.p02",
+      "g6.going-to.p03",
+      "g6.going-to.p04",
+      "g6.going-to.p05",
+      "g6.going-to.p06",
+      "g6.going-to.p07",
+      "g6.going-to.p08",
+      "g6.going-to.p09",
+      "g6.going-to.p10",
+      "g6.going-to.p11",
+      "g6.going-to.p12"
+    ],
+    "check": [
+      "g6.going-to.k01",
+      "g6.going-to.k02",
+      "g6.going-to.k03",
+      "g6.going-to.k04",
+      "g6.going-to.k05",
+      "g6.going-to.k06",
+      "g6.going-to.k07",
+      "g6.going-to.k08"
+    ]
+  },
+  {
+    "id": "g6.some-any",
+    "title": "some, any, every, no",
+    "titleDe": "some, any, every, no",
+    "order": 8,
+    "grade": 6,
+    "unit": 3,
+    "topic": "grammar.some-any",
+    "errorTags": {
+      "some-any.some": "some in Aussagen und Angeboten",
+      "some-any.any": "any in Fragen und Verneinung",
+      "some-any.every-no": "every und no",
+      "some-any.compound": "Zusammensetzungen (-body, -thing, -where)"
+    },
+    "status": "confirmed",
+    "summary": "somebody, anything, everywhere, nothing: Wann nimmt man was?",
+    "explanation": [
+      {
+        "kind": "text",
+        "de": "some und any heißen beide etwas oder einige. Es kommt auf die Satzart an."
+      },
+      {
+        "kind": "table",
+        "head": [
+          "",
+          "some",
+          "any"
+        ],
+        "rows": [
+          [
+            "Satzart",
+            "Aussagen, Bitten, Angebote",
+            "Fragen, Verneinung"
+          ],
+          [
+            "Beispiel",
+            "I've got some apples.",
+            "Have you got any apples? I haven't got any."
+          ]
+        ]
+      },
+      {
+        "kind": "text",
+        "de": "Genauso funktionieren die Zusammensetzungen mit -body (Person), -thing (Ding) und -where (Ort)."
+      },
+      {
+        "kind": "table",
+        "head": [
+          "",
+          "-body",
+          "-thing",
+          "-where"
+        ],
+        "rows": [
+          [
+            "some",
+            "somebody (jemand)",
+            "something (etwas)",
+            "somewhere (irgendwo)"
+          ],
+          [
+            "any",
+            "anybody",
+            "anything",
+            "anywhere"
+          ],
+          [
+            "every",
+            "everybody (alle)",
+            "everything (alles)",
+            "everywhere (überall)"
+          ],
+          [
+            "no",
+            "nobody (niemand)",
+            "nothing (nichts)",
+            "nowhere (nirgends)"
+          ]
+        ]
+      },
+      {
+        "kind": "rule",
+        "de": "nobody, nothing, nowhere haben die Verneinung schon in sich. Kein not dazu."
+      },
+      {
+        "kind": "example",
+        "en": "There's nothing in the fridge. = There isn't anything in the fridge.",
+        "de": "Im Kühlschrank ist nichts."
+      },
+      {
+        "kind": "warning",
+        "de": "Bei Angeboten und Bitten steht some, auch in Fragen: Would you like some tea?"
+      }
+    ],
+    "practice": [
+      "g6.some-any.p01",
+      "g6.some-any.p02",
+      "g6.some-any.p03",
+      "g6.some-any.p04",
+      "g6.some-any.p05",
+      "g6.some-any.p06",
+      "g6.some-any.p07",
+      "g6.some-any.p08",
+      "g6.some-any.p09",
+      "g6.some-any.p10",
+      "g6.some-any.p11",
+      "g6.some-any.p12"
+    ],
+    "check": [
+      "g6.some-any.k01",
+      "g6.some-any.k02",
+      "g6.some-any.k03",
+      "g6.some-any.k04",
+      "g6.some-any.k05",
+      "g6.some-any.k06",
+      "g6.some-any.k07",
+      "g6.some-any.k08"
+    ]
+  },
+  {
+    "id": "g6.adverbs",
+    "title": "Adverbs of manner",
+    "titleDe": "Adverbien der Art und Weise",
+    "order": 9,
+    "grade": 6,
+    "unit": 3,
+    "topic": "grammar.adverbs",
+    "errorTags": {
+      "adverb.form": "Bildung mit -ly",
+      "adverb.use": "Adjektiv oder Adverb?",
+      "adverb.irregular": "Besondere Adverbien (well, fast, hard)"
+    },
+    "status": "confirmed",
+    "summary": "quiet oder quietly? Wie jemand etwas tut.",
+    "explanation": [
+      {
+        "kind": "text",
+        "de": "Ein Adjektiv beschreibt ein Nomen: a quiet girl. Ein Adverb beschreibt, wie jemand etwas tut: She speaks quietly."
+      },
+      {
+        "kind": "table",
+        "head": [
+          "Regel",
+          "Adjektiv",
+          "Adverb"
+        ],
+        "rows": [
+          [
+            "meist -ly",
+            "slow",
+            "slowly"
+          ],
+          [
+            "-y wird -ily",
+            "happy",
+            "happily"
+          ],
+          [
+            "-le wird -ly",
+            "terrible",
+            "terribly"
+          ],
+          [
+            "-ic wird -ically",
+            "fantastic",
+            "fantastically"
+          ]
+        ]
+      },
+      {
+        "kind": "table",
+        "head": [
+          "Adjektiv",
+          "Adverb"
+        ],
+        "rows": [
+          [
+            "good",
+            "well"
+          ],
+          [
+            "fast",
+            "fast"
+          ],
+          [
+            "hard",
+            "hard"
+          ],
+          [
+            "late",
+            "late"
+          ]
+        ]
+      },
+      {
+        "kind": "rule",
+        "de": "Nach to be, look, feel, sound, taste, smell steht das Adjektiv: You look tired. The cake tastes good."
+      },
+      {
+        "kind": "example",
+        "en": "Zara is a careful driver. She drives carefully.",
+        "de": "Zara ist eine vorsichtige Fahrerin. Sie fährt vorsichtig."
+      },
+      {
+        "kind": "warning",
+        "de": "Im Deutschen sieht beides gleich aus (langsam). Im Englischen nicht: a slow car, but drive slowly."
+      }
+    ],
+    "practice": [
+      "g6.adverbs.p01",
+      "g6.adverbs.p02",
+      "g6.adverbs.p03",
+      "g6.adverbs.p04",
+      "g6.adverbs.p05",
+      "g6.adverbs.p06",
+      "g6.adverbs.p07",
+      "g6.adverbs.p08",
+      "g6.adverbs.p09",
+      "g6.adverbs.p10",
+      "g6.adverbs.p11",
+      "g6.adverbs.p12"
+    ],
+    "check": [
+      "g6.adverbs.k01",
+      "g6.adverbs.k02",
+      "g6.adverbs.k03",
+      "g6.adverbs.k04",
+      "g6.adverbs.k05",
+      "g6.adverbs.k06",
+      "g6.adverbs.k07",
+      "g6.adverbs.k08"
+    ]
+  },
+  {
+    "id": "g6.present-perfect",
+    "title": "Present Perfect",
+    "titleDe": "Present Perfect",
+    "order": 10,
+    "grade": 6,
+    "unit": 4,
+    "topic": "grammar.present-perfect",
+    "errorTags": {
+      "pp.form": "Form: have oder has plus 3. Form",
+      "pp.participle": "Partizip (3. Form)",
+      "pp.signal": "Signalwörter (just, already, yet, ever, never)"
+    },
+    "status": "confirmed",
+    "summary": "Was schon passiert ist und jetzt noch zählt: I have just finished.",
+    "explanation": [
+      {
+        "kind": "text",
+        "de": "Das Present Perfect verbindet Vergangenheit und Gegenwart. Wann genau etwas passiert ist, spielt keine Rolle. Wichtig ist das Ergebnis jetzt."
+      },
+      {
+        "kind": "table",
+        "head": [
+          "Person",
+          "Form",
+          "Verneinung"
+        ],
+        "rows": [
+          [
+            "I, you, we, they",
+            "have played, kurz I've played",
+            "haven't played"
+          ],
+          [
+            "he, she, it",
+            "has played, kurz she's played",
+            "hasn't played"
+          ]
+        ]
+      },
+      {
+        "kind": "rule",
+        "de": "have oder has plus 3. Form. Regelmäßige Verben: -ed (played). Unregelmäßige lernst du: go, went, gone · see, saw, seen · eat, ate, eaten · do, did, done · write, wrote, written."
+      },
+      {
+        "kind": "table",
+        "head": [
+          "Signalwort",
+          "Bedeutung",
+          "Stellung"
+        ],
+        "rows": [
+          [
+            "just",
+            "gerade eben",
+            "vor der 3. Form"
+          ],
+          [
+            "already",
+            "schon",
+            "vor der 3. Form"
+          ],
+          [
+            "ever",
+            "jemals (Frage)",
+            "vor der 3. Form"
+          ],
+          [
+            "never",
+            "noch nie",
+            "vor der 3. Form"
+          ],
+          [
+            "yet",
+            "schon (Frage), noch nicht (Verneinung)",
+            "am Satzende"
+          ]
+        ]
+      },
+      {
+        "kind": "example",
+        "en": "I've just had lunch, but I haven't done my homework yet.",
+        "de": "Ich habe gerade gegessen, aber meine Hausaufgaben habe ich noch nicht gemacht."
+      },
+      {
+        "kind": "example",
+        "en": "Have you ever been to London? No, I have never been there.",
+        "de": "Warst du schon einmal in London? Nein, noch nie."
+      },
+      {
+        "kind": "warning",
+        "de": "Kurzform he’s kann he is oder he has heißen. In he’s gone ist es he has."
+      }
+    ],
+    "practice": [
+      "g6.present-perfect.p01",
+      "g6.present-perfect.p02",
+      "g6.present-perfect.p03",
+      "g6.present-perfect.p04",
+      "g6.present-perfect.p05",
+      "g6.present-perfect.p06",
+      "g6.present-perfect.p07",
+      "g6.present-perfect.p08",
+      "g6.present-perfect.p09",
+      "g6.present-perfect.p10",
+      "g6.present-perfect.p11",
+      "g6.present-perfect.p12"
+    ],
+    "check": [
+      "g6.present-perfect.k01",
+      "g6.present-perfect.k02",
+      "g6.present-perfect.k03",
+      "g6.present-perfect.k04",
+      "g6.present-perfect.k05",
+      "g6.present-perfect.k06",
+      "g6.present-perfect.k07",
+      "g6.present-perfect.k08"
+    ]
+  },
+  {
+    "id": "g6.present-perfect-vs-past",
+    "title": "Present Perfect or Simple Past",
+    "titleDe": "Present Perfect oder Simple Past",
+    "order": 11,
+    "grade": 6,
+    "unit": 4,
+    "topic": "grammar.present-perfect-vs-past",
+    "errorTags": {
+      "pp-past.time": "Zeitangabe in der Vergangenheit",
+      "pp-past.result": "Ergebnis oder Erfahrung bis jetzt",
+      "pp-past.question": "Fragen mit When? und ever"
+    },
+    "status": "confirmed",
+    "summary": "I have been to London oder I went to London last year?",
+    "explanation": [
+      {
+        "kind": "text",
+        "de": "Beide Zeiten sprechen über Vergangenes. Entscheidend ist: Wird ein Zeitpunkt in der Vergangenheit genannt oder nicht?"
+      },
+      {
+        "kind": "table",
+        "head": [
+          "Simple Past",
+          "Present Perfect"
+        ],
+        "rows": [
+          [
+            "Zeitpunkt ist vorbei und genannt",
+            "kein Zeitpunkt, Ergebnis zählt jetzt"
+          ],
+          [
+            "yesterday, last week, in 2020, ago, When …?",
+            "just, already, yet, ever, never, so far"
+          ],
+          [
+            "I saw the film last week.",
+            "I've seen the film. (Ich kenne ihn.)"
+          ]
+        ]
+      },
+      {
+        "kind": "rule",
+        "de": "Steht yesterday, last, ago oder eine Jahreszahl im Satz, nimm das Simple Past."
+      },
+      {
+        "kind": "example",
+        "en": "I've been to London. I went there last summer.",
+        "de": "Ich war schon in London. Ich bin letzten Sommer hingefahren."
+      },
+      {
+        "kind": "example",
+        "en": "Have you ever met a famous person? Yes. When did you meet her?",
+        "de": "Hast du je einen Promi getroffen? Ja. Wann hast du sie getroffen?"
+      },
+      {
+        "kind": "warning",
+        "de": "Fragen mit When …? stehen immer im Simple Past: When did you arrive? Nie: When have you arrived?"
+      }
+    ],
+    "practice": [
+      "g6.present-perfect-vs-past.p01",
+      "g6.present-perfect-vs-past.p02",
+      "g6.present-perfect-vs-past.p03",
+      "g6.present-perfect-vs-past.p04",
+      "g6.present-perfect-vs-past.p05",
+      "g6.present-perfect-vs-past.p06",
+      "g6.present-perfect-vs-past.p07",
+      "g6.present-perfect-vs-past.p08",
+      "g6.present-perfect-vs-past.p09",
+      "g6.present-perfect-vs-past.p10",
+      "g6.present-perfect-vs-past.p11",
+      "g6.present-perfect-vs-past.p12"
+    ],
+    "check": [
+      "g6.present-perfect-vs-past.k01",
+      "g6.present-perfect-vs-past.k02",
+      "g6.present-perfect-vs-past.k03",
+      "g6.present-perfect-vs-past.k04",
+      "g6.present-perfect-vs-past.k05",
+      "g6.present-perfect-vs-past.k06",
+      "g6.present-perfect-vs-past.k07",
+      "g6.present-perfect-vs-past.k08"
+    ]
+  },
+  {
+    "id": "g6.question-tags",
+    "title": "Question tags",
+    "titleDe": "Frageanhängsel",
+    "order": 12,
+    "grade": 6,
+    "unit": 5,
+    "topic": "grammar.question-tags",
+    "errorTags": {
+      "tag.polarity": "Plus wird Minus, Minus wird Plus",
+      "tag.verb": "Richtiges Hilfsverb",
+      "tag.pronoun": "Pronomen im Anhängsel"
+    },
+    "status": "confirmed",
+    "summary": "…, isn’t it? und …, don’t you? Kleine Fragen am Satzende.",
+    "explanation": [
+      {
+        "kind": "text",
+        "de": "Ein question tag ist eine kleine Frage am Satzende, wie „…, oder?“ oder „…, nicht wahr?“."
+      },
+      {
+        "kind": "rule",
+        "de": "Positiver Satz, verneintes Anhängsel. Verneinter Satz, positives Anhängsel."
+      },
+      {
+        "kind": "table",
+        "head": [
+          "Satz",
+          "Anhängsel"
+        ],
+        "rows": [
+          [
+            "It's cold,",
+            "isn't it?"
+          ],
+          [
+            "You can swim,",
+            "can't you?"
+          ],
+          [
+            "She isn't here,",
+            "is she?"
+          ],
+          [
+            "You like pizza,",
+            "don't you?"
+          ],
+          [
+            "Tom played well,",
+            "didn't he?"
+          ]
+        ]
+      },
+      {
+        "kind": "rule",
+        "de": "Im Anhängsel steht das Hilfsverb aus dem Satz (is, can, have …). Gibt es keins, nimm do, does oder did."
+      },
+      {
+        "kind": "rule",
+        "de": "Im Anhängsel steht immer ein Pronomen: Tom wird he, the film wird it."
+      },
+      {
+        "kind": "warning",
+        "de": "Bei I am heißt das Anhängsel aren't I: I'm late, aren't I?"
+      }
+    ],
+    "practice": [
+      "g6.question-tags.p01",
+      "g6.question-tags.p02",
+      "g6.question-tags.p03",
+      "g6.question-tags.p04",
+      "g6.question-tags.p05",
+      "g6.question-tags.p06",
+      "g6.question-tags.p07",
+      "g6.question-tags.p08",
+      "g6.question-tags.p09",
+      "g6.question-tags.p10",
+      "g6.question-tags.p11",
+      "g6.question-tags.p12"
+    ],
+    "check": [
+      "g6.question-tags.k01",
+      "g6.question-tags.k02",
+      "g6.question-tags.k03",
+      "g6.question-tags.k04",
+      "g6.question-tags.k05",
+      "g6.question-tags.k06",
+      "g6.question-tags.k07",
+      "g6.question-tags.k08"
+    ]
+  },
+  {
+    "id": "g6.modals",
+    "title": "Modal verbs and substitutes",
+    "titleDe": "Modalverben und Ersatzformen",
+    "order": 13,
+    "grade": 6,
+    "unit": 5,
+    "topic": "grammar.modals",
+    "errorTags": {
+      "modal.form": "Modalverb plus Grundform",
+      "modal.meaning": "Bedeutung (müssen, dürfen, können)",
+      "modal.substitute": "Ersatzformen (be able to, have to, be allowed to)",
+      "modal.mustnt": "mustn’t oder don’t have to"
+    },
+    "status": "confirmed",
+    "summary": "can, must, may und was man statt ihnen sagt: be able to, have to, be allowed to.",
+    "explanation": [
+      {
+        "kind": "text",
+        "de": "Modalverben haben für alle Personen dieselbe Form und stehen immer mit der Grundform: She can swim. Kein -s, kein to."
+      },
+      {
+        "kind": "table",
+        "head": [
+          "Modalverb",
+          "Bedeutung",
+          "Ersatzform"
+        ],
+        "rows": [
+          [
+            "can",
+            "können",
+            "be able to"
+          ],
+          [
+            "must",
+            "müssen",
+            "have to"
+          ],
+          [
+            "may / can",
+            "dürfen",
+            "be allowed to"
+          ],
+          [
+            "mustn't",
+            "nicht dürfen",
+            "not be allowed to"
+          ]
+        ]
+      },
+      {
+        "kind": "rule",
+        "de": "Ersatzformen brauchst du für andere Zeiten: I could swim. I had to wait. We were allowed to stay up. I will be able to come."
+      },
+      {
+        "kind": "example",
+        "en": "Yesterday I had to tidy my room, but today I don't have to.",
+        "de": "Gestern musste ich mein Zimmer aufräumen, heute muss ich nicht."
+      },
+      {
+        "kind": "warning",
+        "de": "Achtung, falscher Freund: mustn't heißt nicht dürfen. nicht müssen heißt don't have to oder needn't."
+      }
+    ],
+    "practice": [
+      "g6.modals.p01",
+      "g6.modals.p02",
+      "g6.modals.p03",
+      "g6.modals.p04",
+      "g6.modals.p05",
+      "g6.modals.p06",
+      "g6.modals.p07",
+      "g6.modals.p08",
+      "g6.modals.p09",
+      "g6.modals.p10",
+      "g6.modals.p11",
+      "g6.modals.p12"
+    ],
+    "check": [
+      "g6.modals.k01",
+      "g6.modals.k02",
+      "g6.modals.k03",
+      "g6.modals.k04",
+      "g6.modals.k05",
+      "g6.modals.k06",
+      "g6.modals.k07",
+      "g6.modals.k08"
+    ]
+  },
+  {
+    "id": "g6.will-future",
+    "title": "will-future",
+    "titleDe": "Zukunft mit will",
+    "order": 14,
+    "grade": 6,
+    "unit": 6,
+    "topic": "grammar.will-future",
+    "errorTags": {
+      "will.form": "Form: will plus Grundform",
+      "will.negation": "Verneinung mit won't",
+      "will.vs-going-to": "will oder going to?"
+    },
+    "status": "confirmed",
+    "summary": "Vermutungen, spontane Entscheidungen und Versprechen: I’ll help you.",
+    "explanation": [
+      {
+        "kind": "text",
+        "de": "Mit will sprichst du über die Zukunft, wenn du etwas vermutest, spontan entscheidest oder versprichst."
+      },
+      {
+        "kind": "table",
+        "head": [
+          "",
+          "Langform",
+          "Kurzform"
+        ],
+        "rows": [
+          [
+            "Aussage",
+            "I will help",
+            "I'll help"
+          ],
+          [
+            "Verneinung",
+            "I will not help",
+            "I won't help"
+          ],
+          [
+            "Frage",
+            "Will you help?",
+            ""
+          ]
+        ]
+      },
+      {
+        "kind": "rule",
+        "de": "will plus Grundform. Die Form ist für alle Personen gleich."
+      },
+      {
+        "kind": "example",
+        "en": "I think it will be sunny tomorrow.",
+        "de": "Ich glaube, morgen wird es sonnig."
+      },
+      {
+        "kind": "example",
+        "en": "The phone is ringing. I'll get it!",
+        "de": "Das Telefon klingelt. Ich geh ran! (spontan)"
+      },
+      {
+        "kind": "table",
+        "head": [
+          "will",
+          "going to"
+        ],
+        "rows": [
+          [
+            "Vermutung, Meinung (I think …, maybe, probably)",
+            "Plan, schon vorher entschieden"
+          ],
+          [
+            "spontane Entscheidung, Versprechen",
+            "man sieht es kommen"
+          ]
+        ]
+      },
+      {
+        "kind": "warning",
+        "de": "will heißt nicht will im deutschen Sinn. Ich will heißt I want to."
+      }
+    ],
+    "practice": [
+      "g6.will-future.p01",
+      "g6.will-future.p02",
+      "g6.will-future.p03",
+      "g6.will-future.p04",
+      "g6.will-future.p05",
+      "g6.will-future.p06",
+      "g6.will-future.p07",
+      "g6.will-future.p08",
+      "g6.will-future.p09",
+      "g6.will-future.p10",
+      "g6.will-future.p11",
+      "g6.will-future.p12"
+    ],
+    "check": [
+      "g6.will-future.k01",
+      "g6.will-future.k02",
+      "g6.will-future.k03",
+      "g6.will-future.k04",
+      "g6.will-future.k05",
+      "g6.will-future.k06",
+      "g6.will-future.k07",
+      "g6.will-future.k08"
+    ]
+  },
+  {
+    "id": "g6.conditional-1",
+    "title": "Conditional sentences type 1",
+    "titleDe": "if-Sätze Typ 1",
+    "order": 15,
+    "grade": 6,
+    "unit": 6,
+    "topic": "grammar.conditional-1",
+    "errorTags": {
+      "if1.if-clause": "if-Satz im Simple Present",
+      "if1.main-clause": "Hauptsatz mit will",
+      "if1.order": "Satzstellung und Komma"
+    },
+    "status": "confirmed",
+    "summary": "If it rains, we’ll stay at home: Was passiert, wenn …",
+    "explanation": [
+      {
+        "kind": "text",
+        "de": "Mit if-Sätzen vom Typ 1 sagst du, was passiert, wenn eine Bedingung erfüllt ist. Das ist gut möglich."
+      },
+      {
+        "kind": "table",
+        "head": [
+          "if-Satz",
+          "Hauptsatz"
+        ],
+        "rows": [
+          [
+            "Simple Present",
+            "will plus Grundform"
+          ],
+          [
+            "If it rains,",
+            "we'll stay at home."
+          ],
+          [
+            "If you don't hurry,",
+            "you'll miss the bus."
+          ]
+        ]
+      },
+      {
+        "kind": "rule",
+        "de": "Im if-Satz steht nie will. If it will rain ist falsch."
+      },
+      {
+        "kind": "rule",
+        "de": "Steht der if-Satz vorn, kommt ein Komma. Steht er hinten, kein Komma: We will stay at home if it rains."
+      },
+      {
+        "kind": "example",
+        "en": "If I finish my homework, I'll go to the park.",
+        "de": "Wenn ich meine Hausaufgaben schaffe, gehe ich in den Park."
+      }
+    ],
+    "practice": [
+      "g6.conditional-1.p01",
+      "g6.conditional-1.p02",
+      "g6.conditional-1.p03",
+      "g6.conditional-1.p04",
+      "g6.conditional-1.p05",
+      "g6.conditional-1.p06",
+      "g6.conditional-1.p07",
+      "g6.conditional-1.p08",
+      "g6.conditional-1.p09",
+      "g6.conditional-1.p10",
+      "g6.conditional-1.p11",
+      "g6.conditional-1.p12"
+    ],
+    "check": [
+      "g6.conditional-1.k01",
+      "g6.conditional-1.k02",
+      "g6.conditional-1.k03",
+      "g6.conditional-1.k04",
+      "g6.conditional-1.k05",
+      "g6.conditional-1.k06",
+      "g6.conditional-1.k07",
+      "g6.conditional-1.k08"
+    ]
+  },
+  {
+    "id": "g6.conditional-2",
+    "title": "Conditional sentences type 2",
+    "titleDe": "if-Sätze Typ 2",
+    "order": 16,
+    "grade": 6,
+    "unit": 6,
+    "topic": "grammar.conditional-2",
+    "errorTags": {
+      "if2.if-clause": "if-Satz im Simple Past",
+      "if2.main-clause": "Hauptsatz mit would",
+      "if2.type": "Typ 1 oder Typ 2?"
+    },
+    "status": "confirmed",
+    "summary": "If I had a million pounds, I would …: Was wäre, wenn …",
+    "explanation": [
+      {
+        "kind": "text",
+        "de": "Mit if-Sätzen vom Typ 2 stellst du dir etwas vor, das nicht so ist oder kaum passieren wird. Im Buch ist das ein freiwilliges Extra."
+      },
+      {
+        "kind": "table",
+        "head": [
+          "if-Satz",
+          "Hauptsatz"
+        ],
+        "rows": [
+          [
+            "Simple Past",
+            "would plus Grundform"
+          ],
+          [
+            "If I had a dog,",
+            "I would walk it every day."
+          ],
+          [
+            "If I didn't have school,",
+            "I'd sleep all day."
+          ]
+        ]
+      },
+      {
+        "kind": "rule",
+        "de": "Im if-Satz steht nie would. Kurzform: I would wird I’d."
+      },
+      {
+        "kind": "text",
+        "de": "Bei be steht im if-Satz oft were, auch bei I, he, she: If I were you, … (Wenn ich du wäre, …). was hört man auch, were ist die Buchform."
+      },
+      {
+        "kind": "example",
+        "en": "If I were rich, I would buy a horse.",
+        "de": "Wenn ich reich wäre, würde ich ein Pferd kaufen."
+      },
+      {
+        "kind": "table",
+        "head": [
+          "Typ 1",
+          "Typ 2"
+        ],
+        "rows": [
+          [
+            "gut möglich",
+            "nur vorgestellt, unwahrscheinlich"
+          ],
+          [
+            "If I have time, I will help.",
+            "If I had time, I would help."
+          ]
+        ]
+      }
+    ],
+    "practice": [
+      "g6.conditional-2.p01",
+      "g6.conditional-2.p02",
+      "g6.conditional-2.p03",
+      "g6.conditional-2.p04",
+      "g6.conditional-2.p05",
+      "g6.conditional-2.p06",
+      "g6.conditional-2.p07",
+      "g6.conditional-2.p08",
+      "g6.conditional-2.p09",
+      "g6.conditional-2.p10",
+      "g6.conditional-2.p11",
+      "g6.conditional-2.p12"
+    ],
+    "check": [
+      "g6.conditional-2.k01",
+      "g6.conditional-2.k02",
+      "g6.conditional-2.k03",
+      "g6.conditional-2.k04",
+      "g6.conditional-2.k05",
+      "g6.conditional-2.k06",
+      "g6.conditional-2.k07",
+      "g6.conditional-2.k08"
+    ]
+  }
+]
