@@ -9,6 +9,7 @@ import { PlacementIntroPage } from '@/pages/placement/intro'
 import { PlacementResultPage } from '@/pages/placement/result'
 import { PlacementRunPage } from '@/pages/placement/run'
 import { Placeholder } from '@/pages/placeholder'
+import { PracticePage } from '@/pages/practice/overview'
 import { ProfilePage } from '@/pages/profile'
 import { WelcomePage } from '@/pages/welcome'
 import { GrammarModulePage } from '@/pages/grammar/module'
@@ -45,7 +46,7 @@ export const router = createHashRouter([
           { path: 'vokabeln/thema/:topic', element: <VocabularyTopicPage /> },
           { path: 'grammatik', element: <GrammarOverviewPage /> },
           { path: 'grammatik/:id', element: <GrammarModulePage /> },
-          { path: 'ueben', element: <Placeholder title="Üben" phase={7} /> },
+          { path: 'ueben', element: <PracticePage /> },
           { path: 'ueben/lesen', element: <Placeholder title="Lesen & Hören" phase={7} /> },
           { path: 'ueben/schreiben', element: <Placeholder title="Schreiben" phase={7} /> },
           { path: 'fortschritt', element: <Placeholder title="Fortschritt" phase={8} /> },

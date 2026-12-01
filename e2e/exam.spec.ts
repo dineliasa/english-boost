@@ -112,3 +112,24 @@ test('Klassenarbeit: danach nur „Was war schwer?“, eine Woche später vorbei
   await page.goto('/#/arbeit')
   await expect(page.getByRole('heading', { name: 'Gerade keine Arbeit' })).toBeVisible()
 })
+
+test('Klassenarbeit: Üben zeigt Probearbeit, Schreibaufgabe und Vokabeln', async ({ page }) => {
+  await page.clock.setFixedTime(WED)
+  await createProfile(page)
+  await page.goto('/#/ueben')
+  const card = page.getByRole('region', { name: 'Für die Arbeit üben' })
+  await expect(card.getByRole('link', { name: /Probearbeit.*30 Aufgaben/ })).toBeVisible()
+  await expect(card.getByRole('link', { name: /Schreibaufgabe: My adventure weekend/ })).toBeVisible()
+  await expect(card.getByRole('link', { name: /Vokabeln Unit 1 und 2/ })).toBeVisible()
+  await expect(page.getByText('Lesen und Hören kommen noch.')).toBeVisible()
+  await expectNoA11yViolations(page)
+  await card.getByRole('link', { name: /Probearbeit/ }).click()
+  await expect(page).toHaveURL(/#\/arbeit\/probe$/)
+
+  // Ohne Arbeit nur der ehrliche Hinweis
+  await page.clock.setFixedTime(new Date('2026-10-01T10:00:00+02:00'))
+  await page.goto('/#/ueben')
+  await page.reload()
+  await expect(page.getByText('Lesen und Hören kommen noch.')).toBeVisible()
+  await expect(page.getByText('Für die Arbeit üben')).toHaveCount(0)
+})

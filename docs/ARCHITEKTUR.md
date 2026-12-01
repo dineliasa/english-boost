@@ -139,7 +139,7 @@ Summe der Antwortzeiten, pro Antwort höchstens 2 Minuten. So zählt eine liegen
 | 3 | Einstufungstest mit Kompetenzprofil | erledigt |
 | 4 | Vokabeln mit Leitner-System | erledigt |
 | 5 | Grammatik-Module (40 für Klasse 5 bis 8) | in Arbeit: Klasse 5 (10 Module, 200 Aufgaben) und Klasse 6 (16 Module, 320 Aufgaben) fertig |
-| 6 | Klassenarbeits-Modus | erledigt: Countdown, Tagesplan, Vokabeln nach Unit, Probearbeit (30 Aufgaben), Schreibaufgabe, „Was war schwer?“. Arbeit selbst eintragen folgt in Phase 9 |
+| 6 | Klassenarbeits-Modus | erledigt: Countdown, Tagesplan, Vokabeln nach Unit, Probearbeit (30 Aufgaben), Schreibaufgabe, „Was war schwer?“, Reiter Üben (ADR 024). Arbeit selbst eintragen folgt in Phase 9 |
 | 7 | Lesen, Hören, Schreiben | offen |
 | 8 | Lernlogik, Empfehlung, Fortschritt | offen |
 | 9 | Elternbereich, PIN, Backup | offen |

@@ -102,3 +102,7 @@ Am Ende gibt es die Auflösung und eine Auswertung nach Fehlerart.
 ## 023 Entwurf und „Was war schwer?“ im localStorage
 **Entscheidung:** Der Schreib-Entwurf, die Haken der Checkliste und die Antwort auf „Was war schwer?“ liegen im `localStorage`, nicht in Dexie. Erst „Fertig, Beispiel zeigen“ speichert den Text in der Tabelle `writing`.
 **Grund:** Das sind kleine Zwischenstände ohne Auswertung. Ein Entwurf soll nach jedem Tippen sofort gesichert sein, ohne Schemaänderung der Datenbank. Wichtig fürs spätere Backup (Phase 9): Diese Werte müssen mit exportiert werden.
+
+## 024 Üben zeigt vorerst die Klassenarbeit
+**Entscheidung:** Solange eine Arbeit läuft, stehen unter „Üben“ Probearbeit, Schreibaufgabe und Vokabeln der Arbeit, dazu der Link zum Lernplan. Ohne Arbeit bleibt nur der Hinweis, dass Lesen und Hören noch kommen.
+**Grund:** Dionysos (01.12.2026): „Üben ist nicht drin“. Der Reiter war bis Phase 7 leer, obwohl es mit Probearbeit und Schreibaufgabe schon echte Übungen gibt.

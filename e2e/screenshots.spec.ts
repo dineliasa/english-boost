@@ -78,6 +78,9 @@ test('Screenshots Klassenarbeit', async ({ page }, info) => {
   await page.goto('/#/arbeit')
   await expect(page.getByRole('heading', { name: 'Dein Plan' })).toBeVisible()
   await page.screenshot({ path: `${dir}/${p}-51-arbeit-plan.png`, fullPage: true })
+  await page.goto('/#/ueben')
+  await expect(page.getByText('Für die Arbeit üben')).toBeVisible()
+  await page.screenshot({ path: `${dir}/${p}-56-ueben.png`, fullPage: true })
 
   await page.goto('/#/arbeit/probe')
   await expect(page.getByText('1 von 30')).toBeVisible()
