@@ -14,3 +14,6 @@ playwright-report
 # Nur lokal: Anweisungen und Übergabe für Claude
 CLAUDE.md
 HANDOVER.md
+
+# Nur lokal: Generator für Inhalte (Entwurf)
+.content-gen/

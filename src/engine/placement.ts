@@ -1,5 +1,5 @@
 import { COMPETENCY_LABEL, PLACEMENT_AREAS, type Competency, type Exercise } from '@/content/schema'
-import { TOPICS, topicLabel, type TopicInfo } from '@/content/topics'
+import { DEFAULT_TOPIC_GRADE, TOPICS, topicLabel, type TopicInfo } from '@/content/topics'
 
 /**
  * Einstufungstest: regelbasiert, deterministisch, nachvollziehbar.
@@ -132,10 +132,17 @@ export interface CompetencyProfile {
   recommendations: string[]
 }
 
-/** Thema kommt laut Schulbuch erst nach der aktuellen Unit dran */
-export function isNotYetTaught(topic: string, currentUnit: number): boolean {
-  const unit = (TOPICS as Record<string, TopicInfo>)[topic]?.unit
-  return unit !== undefined && unit > currentUnit
+/** Thema kommt laut Schulbuch erst nach der aktuellen Klasse und Unit dran (ADR 009) */
+export function isNotYetTaught(topic: string, currentUnit: number, currentGrade: number = DEFAULT_TOPIC_GRADE): boolean {
+  const info = (TOPICS as Record<string, TopicInfo>)[topic]
+  if (!info) return false
+  return isLater({ grade: info.grade ?? DEFAULT_TOPIC_GRADE, unit: info.unit }, { grade: currentGrade, unit: currentUnit })
+}
+
+/** Liegt der Stoff (Klasse, Unit) nach dem aktuellen Stand im Unterricht? */
+export function isLater(stuff: { grade: number; unit?: number }, now: { grade: number; unit: number }): boolean {
+  if (stuff.grade !== now.grade) return stuff.grade > now.grade
+  return stuff.unit !== undefined && stuff.unit > now.unit
 }
 
 /**

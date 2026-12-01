@@ -105,6 +105,17 @@ Jeder Versuch speichert `engineVersion`. Wird die Logik geändert, bleibt nachvo
   nur die erste Antwort zählt für die Box.
 - Aussprache über die Sprachausgabe des Geräts. Ohne englische Stimme wird kein Vorlese-Button gezeigt.
 
+## Grammatik (src/engine/grammar.ts)
+
+- Ein Modul pro Thema: Regel mit Tabelle und Beispielen, 12 Übungen, 8 Fragen in der Lernkontrolle. Keine Überschneidung.
+- Jedes Modul hat eine Klasse (`grade` 5 bis 8) und, wenn bekannt, eine Unit. Was laut Profil noch nicht im Unterricht war,
+  steht unter „Noch nicht im Unterricht“, bleibt aber offen.
+- Üben: sofortige Rückmeldung mit Erklärung. Falsches kommt am Ende noch einmal, nur die erste Antwort zählt.
+- Lernkontrolle: keine Rückmeldung zwischendurch, Auflösung am Ende, Auswertung nach Fehlerart. Ab 80 % (7 von 8) geschafft.
+- Der Status (neu, angefangen, bereit für die Kontrolle, fast geschafft, geschafft) wird immer aus `attempts` berechnet.
+- Kein „Fast richtig“ in der Grammatik: `play` statt `plays` ist ein Grammatikfehler, kein Tippfehler.
+- Inhalte: `grammar.year5.json` (Module) und `exercises.grammar-5.json` (Aufgaben), alle selbst geschrieben.
+
 ## Lernzeit
 
 Summe der Antwortzeiten, pro Antwort höchstens 2 Minuten. So zählt eine liegengelassene Frage nicht als Lernzeit.
@@ -125,8 +136,9 @@ Summe der Antwortzeiten, pro Antwort höchstens 2 Minuten. So zählt eine liegen
 | 2 | Profil, Dashboard | erledigt |
 | 3 | Einstufungstest mit Kompetenzprofil | erledigt |
 | 4 | Vokabeln mit Leitner-System | erledigt |
-| 5 | Grammatik-Module | offen |
-| 6 | Lesen, Hören, Schreiben | offen |
-| 7 | Lernlogik, Empfehlung, Fortschritt | offen |
-| 8 | Elternbereich, PIN, Backup | offen |
-| 9 | PWA-Feinschliff, E2E-Tests, Barrierefreiheit, Veröffentlichung | offen |
+| 5 | Grammatik-Module (40 für Klasse 5 bis 8) | in Arbeit: Klasse 5 fertig (10 Module, 200 Aufgaben) |
+| 6 | Klassenarbeits-Modus | offen |
+| 7 | Lesen, Hören, Schreiben | offen |
+| 8 | Lernlogik, Empfehlung, Fortschritt | offen |
+| 9 | Elternbereich, PIN, Backup | offen |
+| 10 | PWA-Feinschliff, letzte Tests | offen |

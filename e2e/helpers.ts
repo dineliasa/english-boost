@@ -27,8 +27,8 @@ export async function createProfile(page: Page, name = 'Testkind') {
   await expect(page.getByRole('heading', { name: `Hallo, ${name}!` })).toBeVisible()
 }
 
-/** Beantwortet die angezeigte Aufgabe richtig oder bewusst falsch */
-export async function answerCurrent(page: Page, lib: Map<string, Exercise>, correct: boolean) {
+/** Trägt eine richtige oder bewusst falsche Antwort ein, ohne abzuschicken */
+export async function fillCurrent(page: Page, lib: Map<string, Exercise>, correct: boolean) {
   const form = page.locator('form[data-exercise-id]')
   const id = await form.getAttribute('data-exercise-id')
   const e = lib.get(id!)!
@@ -40,8 +40,15 @@ export async function answerCurrent(page: Page, lib: Map<string, Exercise>, corr
   } else {
     const words = form.getByLabel('Wörter', { exact: true })
     const order = correct ? e.tokens : [...e.tokens].reverse()
-    for (const t of order) await words.getByRole('button', { name: t, exact: true }).click()
+    // .first(): gleiche Wörter (z. B. zweimal "in") sind austauschbar
+    for (const t of order) await words.getByRole('button', { name: t, exact: true }).first().click()
   }
+  return e
+}
+
+/** Beantwortet die angezeigte Aufgabe richtig oder bewusst falsch */
+export async function answerCurrent(page: Page, lib: Map<string, Exercise>, correct: boolean) {
+  const e = await fillCurrent(page, lib, correct)
   await page.getByRole('button', { name: 'Antwort prüfen' }).click()
   await expect(page.getByText(correct ? 'Richtig!' : 'Noch nicht ganz.')).toBeVisible()
   return e
@@ -49,5 +56,5 @@ export async function answerCurrent(page: Page, lib: Map<string, Exercise>, corr
 
 export async function expectNoA11yViolations(page: Page) {
   const results = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa']).analyze()
-  expect(results.violations.map((v) => `${v.id}: ${v.nodes.length}× ${v.help}`)).toEqual([])
+  expect(results.violations.map((v) => `${v.id}: ${v.nodes.length}× ${v.help} ${v.nodes.map((n) => n.html.slice(0, 160)).join(" | ")}`)).toEqual([])
 }

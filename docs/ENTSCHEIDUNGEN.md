@@ -22,6 +22,8 @@ Eine echte Korrektur freier Texte ist ohne KI nicht möglich. Geführte Schreiba
 **Bestätigt durch Schulmaterial:** Simple Past (inkl. Fragen, who/what ohne did), Past Progressive,
 Steigerung von Adjektiven, Vergleich (than, as … as), Adverbien der Art und Weise.
 **Nicht bestätigt (status provisional):** Grammatik der Units 4 und 5 (Present Perfect, Modalverben, if-Sätze).
+**Nachtrag 01.12.2026:** Das Inhaltsverzeichnis von Green Line 2 bestätigt die Grammatik aller sechs Units. Klasse 5 wird als Wiederholung
+mit eigener Klasse (`grade: 5`) geführt, Klasse 7 und 8 bleiben vorläufig.
 **Urheberrecht:** Nur Themen und Regeln übernommen, keine Texte oder Beispielsätze.
 
 ## 005 Fünf Navigationspunkte
@@ -67,3 +69,20 @@ Steigerung von Adjektiven, Vergleich (than, as … as), Adverbien der Art und We
 ## 015 Tippfehler bei Vokabeln
 **Entscheidung:** Ein Tippfehler zählt als Fehler, schiebt das Wort aber nicht zurück in Box 1.
 **Grund:** Die Bedeutung war bekannt. Rechtschreibung wird morgen erneut geprüft.
+
+## 016 Klassen statt nur Units
+**Entscheidung:** Themen und Grammatikmodule tragen eine Klasse (`grade` 5 bis 8) und optional eine Unit. Ohne Angabe gilt Klasse 6.
+**Grund:** Die App soll bis Klasse 8 mitwachsen. Units allein sind nur innerhalb eines Schuljahres eindeutig.
+
+## 017 Lernkontrolle ab 80 Prozent
+**Entscheidung:** Die Lernkontrolle hat 8 Fragen ohne Rückmeldung zwischendurch. Ab 7 richtigen ist das Thema geschafft.
+Am Ende gibt es die Auflösung und eine Auswertung nach Fehlerart.
+**Grund:** Eine echte Kontrolle soll nicht beim Raten helfen. Die Fehlerart zeigt, was genau noch hakt.
+
+## 018 Grammatikstatus aus den Versuchen
+**Entscheidung:** Der Status eines Moduls wird nicht gespeichert, sondern jedes Mal aus `attempts` berechnet.
+**Grund:** Wie beim Einstufungstest: Eine Quelle der Wahrheit, nachrechenbar, auch nach Änderungen an den Regeln.
+
+## 019 Kein „Fast richtig“ in der Grammatik
+**Entscheidung:** Die Tippfehler-Toleranz der Vokabeln gilt in der Grammatik nicht.
+**Grund:** In der Grammatik ist der kleine Unterschied oft genau der Fehler (`play` statt `plays`).

@@ -1,0 +1,996 @@
+[
+  {
+    "id": "g5.pronouns",
+    "title": "Personal pronouns",
+    "titleDe": "Pronomen",
+    "order": 1,
+    "grade": 5,
+    "topic": "grammar.pronouns",
+    "errorTags": {
+      "pronouns.subject": "Subjektform (I, he, they …)",
+      "pronouns.object": "Objektform (me, him, them …)",
+      "pronouns.possessive": "Besitzform (my, his, their …)"
+    },
+    "status": "confirmed",
+    "summary": "I, me, my: Wann nimmt man welche Form?",
+    "explanation": [
+      {
+        "kind": "text",
+        "de": "Pronomen ersetzen Namen und Nomen. Im Englischen gibt es drei Formen: Subjekt (Wer tut etwas?), Objekt (Wen oder wem?) und Besitz (Wessen?)."
+      },
+      {
+        "kind": "table",
+        "head": [
+          "Subjekt",
+          "Objekt",
+          "Besitz"
+        ],
+        "rows": [
+          [
+            "I",
+            "me",
+            "my"
+          ],
+          [
+            "you",
+            "you",
+            "your"
+          ],
+          [
+            "he",
+            "him",
+            "his"
+          ],
+          [
+            "she",
+            "her",
+            "her"
+          ],
+          [
+            "it",
+            "it",
+            "its"
+          ],
+          [
+            "we",
+            "us",
+            "our"
+          ],
+          [
+            "you",
+            "you",
+            "your"
+          ],
+          [
+            "they",
+            "them",
+            "their"
+          ]
+        ]
+      },
+      {
+        "kind": "rule",
+        "de": "Nach einem Verb oder nach for, with, to steht die Objektform: Help me! This is for us."
+      },
+      {
+        "kind": "example",
+        "en": "Zara likes her new school. She likes it a lot.",
+        "de": "Zara mag ihre neue Schule. Sie mag sie sehr."
+      },
+      {
+        "kind": "warning",
+        "de": "its (sein oder ihr bei Dingen und Tieren) hat keinen Apostroph. it's bedeutet it is."
+      }
+    ],
+    "practice": [
+      "g5.pronouns.p01",
+      "g5.pronouns.p02",
+      "g5.pronouns.p03",
+      "g5.pronouns.p04",
+      "g5.pronouns.p05",
+      "g5.pronouns.p06",
+      "g5.pronouns.p07",
+      "g5.pronouns.p08",
+      "g5.pronouns.p09",
+      "g5.pronouns.p10",
+      "g5.pronouns.p11",
+      "g5.pronouns.p12"
+    ],
+    "check": [
+      "g5.pronouns.k01",
+      "g5.pronouns.k02",
+      "g5.pronouns.k03",
+      "g5.pronouns.k04",
+      "g5.pronouns.k05",
+      "g5.pronouns.k06",
+      "g5.pronouns.k07",
+      "g5.pronouns.k08"
+    ]
+  },
+  {
+    "id": "g5.to-be",
+    "title": "to be",
+    "titleDe": "to be: am, is, are",
+    "order": 2,
+    "grade": 5,
+    "topic": "grammar.to-be",
+    "errorTags": {
+      "to-be.form": "Richtige Form (am, is, are)",
+      "to-be.negation": "Verneinung",
+      "to-be.question": "Fragen und Kurzantworten"
+    },
+    "status": "confirmed",
+    "summary": "Das wichtigste Verb: sein. Formen, Verneinung und Fragen.",
+    "explanation": [
+      {
+        "kind": "text",
+        "de": "to be heißt sein. Es hat im Simple Present drei Formen."
+      },
+      {
+        "kind": "table",
+        "head": [
+          "Person",
+          "Langform",
+          "Kurzform"
+        ],
+        "rows": [
+          [
+            "I",
+            "I am",
+            "I'm"
+          ],
+          [
+            "you, we, they",
+            "you are",
+            "you're"
+          ],
+          [
+            "he, she, it",
+            "he is",
+            "he's"
+          ]
+        ]
+      },
+      {
+        "kind": "rule",
+        "de": "Verneinung: not hinter am, is, are. Frage: am, is, are nach vorn."
+      },
+      {
+        "kind": "example",
+        "en": "Leo isn't at home. Is he at school?",
+        "de": "Leo ist nicht zu Hause. Ist er in der Schule?"
+      },
+      {
+        "kind": "example",
+        "en": "Are you ready? Yes, I am.",
+        "de": "Bist du fertig? Ja."
+      },
+      {
+        "kind": "warning",
+        "de": "Mit to be braucht man kein do: Are you happy? und nicht Do you are happy?"
+      }
+    ],
+    "practice": [
+      "g5.to-be.p01",
+      "g5.to-be.p02",
+      "g5.to-be.p03",
+      "g5.to-be.p04",
+      "g5.to-be.p05",
+      "g5.to-be.p06",
+      "g5.to-be.p07",
+      "g5.to-be.p08",
+      "g5.to-be.p09",
+      "g5.to-be.p10",
+      "g5.to-be.p11",
+      "g5.to-be.p12"
+    ],
+    "check": [
+      "g5.to-be.k01",
+      "g5.to-be.k02",
+      "g5.to-be.k03",
+      "g5.to-be.k04",
+      "g5.to-be.k05",
+      "g5.to-be.k06",
+      "g5.to-be.k07",
+      "g5.to-be.k08"
+    ]
+  },
+  {
+    "id": "g5.have-got",
+    "title": "have got",
+    "titleDe": "have got: haben",
+    "order": 3,
+    "grade": 5,
+    "topic": "grammar.have-got",
+    "errorTags": {
+      "have-got.form": "Richtige Form (have oder has)",
+      "have-got.negation": "Verneinung",
+      "have-got.question": "Fragen und Kurzantworten"
+    },
+    "status": "confirmed",
+    "summary": "Sagen, was jemand hat: have got und has got.",
+    "explanation": [
+      {
+        "kind": "text",
+        "de": "Mit have got sagst du, was jemand besitzt oder wie jemand aussieht."
+      },
+      {
+        "kind": "table",
+        "head": [
+          "Person",
+          "Form",
+          "Verneinung"
+        ],
+        "rows": [
+          [
+            "I, you, we, they",
+            "have got",
+            "haven't got"
+          ],
+          [
+            "he, she, it",
+            "has got",
+            "hasn't got"
+          ]
+        ]
+      },
+      {
+        "kind": "rule",
+        "de": "Frage: Have oder Has nach vorn, got bleibt hinten. Has your school got a library?"
+      },
+      {
+        "kind": "example",
+        "en": "I've got a hamster, but I haven't got a dog.",
+        "de": "Ich habe einen Hamster, aber keinen Hund."
+      },
+      {
+        "kind": "example",
+        "en": "Has she got a brother? Yes, she has.",
+        "de": "Hat sie einen Bruder? Ja."
+      },
+      {
+        "kind": "warning",
+        "de": "he's got ist die Kurzform von he has got. he's kann aber auch he is heißen. Auf den Rest des Satzes achten."
+      }
+    ],
+    "practice": [
+      "g5.have-got.p01",
+      "g5.have-got.p02",
+      "g5.have-got.p03",
+      "g5.have-got.p04",
+      "g5.have-got.p05",
+      "g5.have-got.p06",
+      "g5.have-got.p07",
+      "g5.have-got.p08",
+      "g5.have-got.p09",
+      "g5.have-got.p10",
+      "g5.have-got.p11",
+      "g5.have-got.p12"
+    ],
+    "check": [
+      "g5.have-got.k01",
+      "g5.have-got.k02",
+      "g5.have-got.k03",
+      "g5.have-got.k04",
+      "g5.have-got.k05",
+      "g5.have-got.k06",
+      "g5.have-got.k07",
+      "g5.have-got.k08"
+    ]
+  },
+  {
+    "id": "g5.articles-plural",
+    "title": "Articles and plurals",
+    "titleDe": "Artikel und Mehrzahl",
+    "order": 4,
+    "grade": 5,
+    "topic": "grammar.articles-plural",
+    "errorTags": {
+      "articles.a-an": "a oder an",
+      "plural.s": "Mehrzahl mit -s, -es, -ies",
+      "plural.irregular": "Unregelmäßige Mehrzahl"
+    },
+    "status": "confirmed",
+    "summary": "a oder an? Und wie bildet man die Mehrzahl?",
+    "explanation": [
+      {
+        "kind": "rule",
+        "de": "a steht vor einem Konsonanten-Laut, an vor einem Vokal-Laut. Es zählt, wie das Wort klingt, nicht wie es geschrieben wird."
+      },
+      {
+        "kind": "example",
+        "en": "a dog, a university, an apple, an hour"
+      },
+      {
+        "kind": "text",
+        "de": "Die Mehrzahl bildet man meistens mit -s. Es gibt ein paar Schreibregeln."
+      },
+      {
+        "kind": "table",
+        "head": [
+          "Regel",
+          "Beispiel"
+        ],
+        "rows": [
+          [
+            "meistens -s",
+            "book, books"
+          ],
+          [
+            "nach s, x, sh, ch: -es",
+            "box, boxes"
+          ],
+          [
+            "Konsonant + y: -ies",
+            "baby, babies"
+          ],
+          [
+            "Vokal + y: nur -s",
+            "boy, boys"
+          ],
+          [
+            "oft -f, -fe: -ves",
+            "knife, knives"
+          ]
+        ]
+      },
+      {
+        "kind": "table",
+        "head": [
+          "Einzahl",
+          "Mehrzahl"
+        ],
+        "rows": [
+          [
+            "man",
+            "men"
+          ],
+          [
+            "woman",
+            "women"
+          ],
+          [
+            "child",
+            "children"
+          ],
+          [
+            "foot",
+            "feet"
+          ],
+          [
+            "tooth",
+            "teeth"
+          ],
+          [
+            "mouse",
+            "mice"
+          ]
+        ]
+      },
+      {
+        "kind": "warning",
+        "de": "the heißt der, die und das. In Einzahl und Mehrzahl bleibt es the."
+      }
+    ],
+    "practice": [
+      "g5.articles-plural.p01",
+      "g5.articles-plural.p02",
+      "g5.articles-plural.p03",
+      "g5.articles-plural.p04",
+      "g5.articles-plural.p05",
+      "g5.articles-plural.p06",
+      "g5.articles-plural.p07",
+      "g5.articles-plural.p08",
+      "g5.articles-plural.p09",
+      "g5.articles-plural.p10",
+      "g5.articles-plural.p11",
+      "g5.articles-plural.p12"
+    ],
+    "check": [
+      "g5.articles-plural.k01",
+      "g5.articles-plural.k02",
+      "g5.articles-plural.k03",
+      "g5.articles-plural.k04",
+      "g5.articles-plural.k05",
+      "g5.articles-plural.k06",
+      "g5.articles-plural.k07",
+      "g5.articles-plural.k08"
+    ]
+  },
+  {
+    "id": "g5.simple-present",
+    "title": "Simple Present",
+    "titleDe": "Simple Present: Gewohnheiten",
+    "order": 5,
+    "grade": 5,
+    "topic": "grammar.simple-present",
+    "errorTags": {
+      "simple-present.s": "he, she, it: das -s",
+      "simple-present.spelling": "Schreibung (-es, -ies, has)",
+      "simple-present.use": "Wann man es benutzt"
+    },
+    "status": "confirmed",
+    "summary": "Was jemand regelmäßig tut. Und warum he, she, it ein -s bekommen.",
+    "explanation": [
+      {
+        "kind": "text",
+        "de": "Mit dem Simple Present sagst du, was jemand regelmäßig, oft oder nie tut. Auch Fakten stehen im Simple Present."
+      },
+      {
+        "kind": "table",
+        "head": [
+          "Person",
+          "Form"
+        ],
+        "rows": [
+          [
+            "I, you, we, they",
+            "play"
+          ],
+          [
+            "he, she, it",
+            "plays"
+          ]
+        ]
+      },
+      {
+        "kind": "rule",
+        "de": "Merksatz: He, she, it, das s muss mit."
+      },
+      {
+        "kind": "table",
+        "head": [
+          "Regel",
+          "Beispiel"
+        ],
+        "rows": [
+          [
+            "meistens -s",
+            "play, plays"
+          ],
+          [
+            "nach s, sh, ch, x und o: -es",
+            "watch, watches; go, goes"
+          ],
+          [
+            "Konsonant + y: -ies",
+            "fly, flies"
+          ],
+          [
+            "unregelmäßig",
+            "have, has"
+          ]
+        ]
+      },
+      {
+        "kind": "example",
+        "en": "Zara walks to school every day.",
+        "de": "Zara geht jeden Tag zu Fuß zur Schule."
+      },
+      {
+        "kind": "rule",
+        "de": "Signalwörter: always, usually, often, sometimes, never, every day, on Mondays."
+      },
+      {
+        "kind": "warning",
+        "de": "Das -s gibt es nur bei he, she, it. I plays und they plays sind falsch."
+      }
+    ],
+    "practice": [
+      "g5.simple-present.p01",
+      "g5.simple-present.p02",
+      "g5.simple-present.p03",
+      "g5.simple-present.p04",
+      "g5.simple-present.p05",
+      "g5.simple-present.p06",
+      "g5.simple-present.p07",
+      "g5.simple-present.p08",
+      "g5.simple-present.p09",
+      "g5.simple-present.p10",
+      "g5.simple-present.p11",
+      "g5.simple-present.p12"
+    ],
+    "check": [
+      "g5.simple-present.k01",
+      "g5.simple-present.k02",
+      "g5.simple-present.k03",
+      "g5.simple-present.k04",
+      "g5.simple-present.k05",
+      "g5.simple-present.k06",
+      "g5.simple-present.k07",
+      "g5.simple-present.k08"
+    ]
+  },
+  {
+    "id": "g5.present-progressive",
+    "title": "Present Progressive",
+    "titleDe": "Present Progressive: gerade jetzt",
+    "order": 6,
+    "grade": 5,
+    "topic": "grammar.present-progressive",
+    "errorTags": {
+      "progressive.be": "Form von be (am, is, are)",
+      "progressive.ing": "Schreibung der -ing-Form",
+      "progressive.question-negation": "Fragen und Verneinung"
+    },
+    "status": "confirmed",
+    "summary": "Was gerade in diesem Moment passiert.",
+    "explanation": [
+      {
+        "kind": "text",
+        "de": "Mit dem Present Progressive sagst du, was gerade jetzt passiert."
+      },
+      {
+        "kind": "table",
+        "head": [
+          "Person",
+          "Form"
+        ],
+        "rows": [
+          [
+            "I",
+            "am reading"
+          ],
+          [
+            "he, she, it",
+            "is reading"
+          ],
+          [
+            "you, we, they",
+            "are reading"
+          ]
+        ]
+      },
+      {
+        "kind": "rule",
+        "de": "Form von be plus Verb mit -ing. Das be darf nie fehlen."
+      },
+      {
+        "kind": "table",
+        "head": [
+          "Regel",
+          "Beispiel"
+        ],
+        "rows": [
+          [
+            "meistens -ing",
+            "read, reading"
+          ],
+          [
+            "stummes -e fällt weg",
+            "make, making"
+          ],
+          [
+            "kurzer Vokal + ein Konsonant: verdoppeln",
+            "swim, swimming; sit, sitting"
+          ]
+        ]
+      },
+      {
+        "kind": "example",
+        "en": "Look! Noah is dancing.",
+        "de": "Schau! Noah tanzt gerade."
+      },
+      {
+        "kind": "example",
+        "en": "Are you listening? No, I'm not.",
+        "de": "Hörst du zu? Nein."
+      },
+      {
+        "kind": "warning",
+        "de": "Signalwörter: now, right now, at the moment, Look!, Listen!"
+      }
+    ],
+    "practice": [
+      "g5.present-progressive.p01",
+      "g5.present-progressive.p02",
+      "g5.present-progressive.p03",
+      "g5.present-progressive.p04",
+      "g5.present-progressive.p05",
+      "g5.present-progressive.p06",
+      "g5.present-progressive.p07",
+      "g5.present-progressive.p08",
+      "g5.present-progressive.p09",
+      "g5.present-progressive.p10",
+      "g5.present-progressive.p11",
+      "g5.present-progressive.p12"
+    ],
+    "check": [
+      "g5.present-progressive.k01",
+      "g5.present-progressive.k02",
+      "g5.present-progressive.k03",
+      "g5.present-progressive.k04",
+      "g5.present-progressive.k05",
+      "g5.present-progressive.k06",
+      "g5.present-progressive.k07",
+      "g5.present-progressive.k08"
+    ]
+  },
+  {
+    "id": "g5.present-vs-progressive",
+    "title": "Simple Present or Present Progressive",
+    "titleDe": "Simple Present oder Progressive?",
+    "order": 7,
+    "grade": 5,
+    "topic": "grammar.present-vs-progressive",
+    "errorTags": {
+      "tense.habit": "Gewohnheit: Simple Present",
+      "tense.now": "Gerade jetzt: Present Progressive",
+      "tense.state-verbs": "Verben ohne -ing (like, want, know)"
+    },
+    "status": "confirmed",
+    "summary": "Regelmäßig oder gerade jetzt? So findest du die richtige Zeit.",
+    "explanation": [
+      {
+        "kind": "text",
+        "de": "Beide Zeiten beschreiben die Gegenwart. Es kommt darauf an, ob etwas regelmäßig passiert oder gerade jetzt."
+      },
+      {
+        "kind": "table",
+        "head": [
+          "Simple Present",
+          "Present Progressive"
+        ],
+        "rows": [
+          [
+            "regelmäßig, Gewohnheit, Fakten",
+            "gerade jetzt, im Moment"
+          ],
+          [
+            "always, often, never, every day",
+            "now, at the moment, Look!, Listen!"
+          ],
+          [
+            "Leo plays tennis on Fridays.",
+            "Leo is playing tennis now."
+          ]
+        ]
+      },
+      {
+        "kind": "rule",
+        "de": "Erst das Signalwort suchen. Es verrät fast immer die Zeit."
+      },
+      {
+        "kind": "example",
+        "en": "I usually walk to school, but today I am taking the bus.",
+        "de": "Normalerweise gehe ich zu Fuß, aber heute nehme ich den Bus."
+      },
+      {
+        "kind": "warning",
+        "de": "like, love, hate, want, know und need stehen fast nie mit -ing. Es heißt I like pizza und nicht I am liking pizza."
+      }
+    ],
+    "practice": [
+      "g5.present-vs-progressive.p01",
+      "g5.present-vs-progressive.p02",
+      "g5.present-vs-progressive.p03",
+      "g5.present-vs-progressive.p04",
+      "g5.present-vs-progressive.p05",
+      "g5.present-vs-progressive.p06",
+      "g5.present-vs-progressive.p07",
+      "g5.present-vs-progressive.p08",
+      "g5.present-vs-progressive.p09",
+      "g5.present-vs-progressive.p10",
+      "g5.present-vs-progressive.p11",
+      "g5.present-vs-progressive.p12"
+    ],
+    "check": [
+      "g5.present-vs-progressive.k01",
+      "g5.present-vs-progressive.k02",
+      "g5.present-vs-progressive.k03",
+      "g5.present-vs-progressive.k04",
+      "g5.present-vs-progressive.k05",
+      "g5.present-vs-progressive.k06",
+      "g5.present-vs-progressive.k07",
+      "g5.present-vs-progressive.k08"
+    ]
+  },
+  {
+    "id": "g5.questions",
+    "title": "Questions",
+    "titleDe": "Fragen mit do und does",
+    "order": 8,
+    "grade": 5,
+    "topic": "grammar.questions",
+    "errorTags": {
+      "questions.do-does": "do oder does",
+      "questions.verb": "Verb nach does ohne -s",
+      "questions.question-word": "Fragewörter"
+    },
+    "status": "confirmed",
+    "summary": "Fragen im Simple Present und die wichtigsten Fragewörter.",
+    "explanation": [
+      {
+        "kind": "text",
+        "de": "Fragen im Simple Present brauchen ein Hilfsverb: do oder does. Bei be und can braucht man es nicht."
+      },
+      {
+        "kind": "table",
+        "head": [
+          "Person",
+          "Frage"
+        ],
+        "rows": [
+          [
+            "I, you, we, they",
+            "Do you like pizza?"
+          ],
+          [
+            "he, she, it",
+            "Does she like pizza?"
+          ]
+        ]
+      },
+      {
+        "kind": "rule",
+        "de": "Nach does steht das Verb ohne -s. Das -s steckt schon in does."
+      },
+      {
+        "kind": "table",
+        "head": [
+          "Fragewort",
+          "Bedeutung"
+        ],
+        "rows": [
+          [
+            "what",
+            "was"
+          ],
+          [
+            "where",
+            "wo, wohin"
+          ],
+          [
+            "when",
+            "wann"
+          ],
+          [
+            "who",
+            "wer"
+          ],
+          [
+            "why",
+            "warum"
+          ],
+          [
+            "how",
+            "wie"
+          ],
+          [
+            "how old",
+            "wie alt"
+          ],
+          [
+            "how many",
+            "wie viele"
+          ]
+        ]
+      },
+      {
+        "kind": "rule",
+        "de": "Reihenfolge: Fragewort, do oder does, Person, Verb. Where do you live?"
+      },
+      {
+        "kind": "example",
+        "en": "Does Leo play tennis? Yes, he does.",
+        "de": "Spielt Leo Tennis? Ja."
+      },
+      {
+        "kind": "warning",
+        "de": "who heißt wer, where heißt wo. Nicht verwechseln!"
+      }
+    ],
+    "practice": [
+      "g5.questions.p01",
+      "g5.questions.p02",
+      "g5.questions.p03",
+      "g5.questions.p04",
+      "g5.questions.p05",
+      "g5.questions.p06",
+      "g5.questions.p07",
+      "g5.questions.p08",
+      "g5.questions.p09",
+      "g5.questions.p10",
+      "g5.questions.p11",
+      "g5.questions.p12"
+    ],
+    "check": [
+      "g5.questions.k01",
+      "g5.questions.k02",
+      "g5.questions.k03",
+      "g5.questions.k04",
+      "g5.questions.k05",
+      "g5.questions.k06",
+      "g5.questions.k07",
+      "g5.questions.k08"
+    ]
+  },
+  {
+    "id": "g5.negations",
+    "title": "Negation",
+    "titleDe": "Verneinung mit don't und doesn't",
+    "order": 9,
+    "grade": 5,
+    "topic": "grammar.negations",
+    "errorTags": {
+      "negation.do-does": "don't oder doesn't",
+      "negation.verb": "Verb nach doesn't ohne -s",
+      "negation.be-can": "Verneinung bei be und can"
+    },
+    "status": "confirmed",
+    "summary": "Sagen, was nicht stimmt: don't, doesn't, isn't, can't.",
+    "explanation": [
+      {
+        "kind": "text",
+        "de": "Im Simple Present verneinst du mit don't oder doesn't. Bei be und can hängst du einfach not an."
+      },
+      {
+        "kind": "table",
+        "head": [
+          "Person",
+          "Verneinung"
+        ],
+        "rows": [
+          [
+            "I, you, we, they",
+            "I don't like fish."
+          ],
+          [
+            "he, she, it",
+            "He doesn't like fish."
+          ]
+        ]
+      },
+      {
+        "kind": "rule",
+        "de": "Nach doesn't steht das Verb ohne -s."
+      },
+      {
+        "kind": "table",
+        "head": [
+          "Verb",
+          "Verneinung"
+        ],
+        "rows": [
+          [
+            "am, is, are",
+            "I'm not, isn't, aren't"
+          ],
+          [
+            "can",
+            "can't"
+          ],
+          [
+            "have got",
+            "haven't got, hasn't got"
+          ]
+        ]
+      },
+      {
+        "kind": "example",
+        "en": "Zara doesn't eat meat.",
+        "de": "Zara isst kein Fleisch."
+      },
+      {
+        "kind": "warning",
+        "de": "Nicht wie im Deutschen: I not like fish ist falsch. Es heißt I don't like fish."
+      }
+    ],
+    "practice": [
+      "g5.negations.p01",
+      "g5.negations.p02",
+      "g5.negations.p03",
+      "g5.negations.p04",
+      "g5.negations.p05",
+      "g5.negations.p06",
+      "g5.negations.p07",
+      "g5.negations.p08",
+      "g5.negations.p09",
+      "g5.negations.p10",
+      "g5.negations.p11",
+      "g5.negations.p12"
+    ],
+    "check": [
+      "g5.negations.k01",
+      "g5.negations.k02",
+      "g5.negations.k03",
+      "g5.negations.k04",
+      "g5.negations.k05",
+      "g5.negations.k06",
+      "g5.negations.k07",
+      "g5.negations.k08"
+    ]
+  },
+  {
+    "id": "g5.word-order",
+    "title": "Word order",
+    "titleDe": "Satzstellung",
+    "order": 10,
+    "grade": 5,
+    "topic": "grammar.word-order",
+    "errorTags": {
+      "word-order.svo": "Subjekt, Verb, Objekt",
+      "word-order.place-time": "Ort vor Zeit",
+      "word-order.adverbs": "Stellung von always, often, never"
+    },
+    "status": "confirmed",
+    "summary": "Subjekt, Verb, Objekt. Ort vor Zeit. Und wohin always und never gehören.",
+    "explanation": [
+      {
+        "kind": "text",
+        "de": "Im Englischen ist die Reihenfolge im Satz fest. Sie ist strenger als im Deutschen."
+      },
+      {
+        "kind": "rule",
+        "de": "Subjekt, Verb, Objekt. Das gilt auch, wenn der Satz mit einer Zeit beginnt."
+      },
+      {
+        "kind": "table",
+        "head": [
+          "Subjekt",
+          "Verb",
+          "Objekt",
+          "Ort",
+          "Zeit"
+        ],
+        "rows": [
+          [
+            "I",
+            "play",
+            "football",
+            "in the park",
+            "on Sundays"
+          ],
+          [
+            "Mia",
+            "reads",
+            "books",
+            "in bed",
+            "every evening"
+          ]
+        ]
+      },
+      {
+        "kind": "rule",
+        "de": "Ort vor Zeit: erst wo, dann wann."
+      },
+      {
+        "kind": "rule",
+        "de": "always, usually, often, sometimes und never stehen vor dem Verb, aber hinter am, is, are."
+      },
+      {
+        "kind": "example",
+        "en": "On Sundays I play football.",
+        "de": "Sonntags spiele ich Fußball. Im Englischen bleibt I vor play."
+      },
+      {
+        "kind": "warning",
+        "de": "Nicht: On Sundays play I football. Das Subjekt steht immer vor dem Verb."
+      }
+    ],
+    "practice": [
+      "g5.word-order.p01",
+      "g5.word-order.p02",
+      "g5.word-order.p03",
+      "g5.word-order.p04",
+      "g5.word-order.p05",
+      "g5.word-order.p06",
+      "g5.word-order.p07",
+      "g5.word-order.p08",
+      "g5.word-order.p09",
+      "g5.word-order.p10",
+      "g5.word-order.p11",
+      "g5.word-order.p12"
+    ],
+    "check": [
+      "g5.word-order.k01",
+      "g5.word-order.k02",
+      "g5.word-order.k03",
+      "g5.word-order.k04",
+      "g5.word-order.k05",
+      "g5.word-order.k06",
+      "g5.word-order.k07",
+      "g5.word-order.k08"
+    ]
+  }
+]

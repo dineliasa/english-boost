@@ -1,13 +1,18 @@
 /**
  * Themen der Lernbibliothek. Jede Aufgabe verweist auf genau ein Thema.
- * unit: Green Line 2, 0 = Wiederholung Klasse 5.
- * confirmed: durch Schulmaterial der Familie bestätigt (Workbook, Grammatikkarte).
+ * grade: Klasse, in der das Thema drankommt. Ohne Angabe gilt Klasse 6 (Green Line 2).
+ * unit: Unit im Schulbuch dieser Klasse, 0 = Wiederholung am Schuljahresanfang.
+ * confirmed: durch Schulmaterial der Familie bestätigt (Workbook, Grammatikkarte, Inhaltsverzeichnis).
  */
 export interface TopicInfo {
   label: string
+  grade?: 5 | 6 | 7 | 8
   unit?: number
   confirmed: boolean
 }
+
+/** Klasse, auf die sich Units ohne grade-Angabe beziehen */
+export const DEFAULT_TOPIC_GRADE = 6
 
 export const TOPICS = {
   // Wortschatz
@@ -19,27 +24,29 @@ export const TOPICS = {
   'vocab.sport-health': { label: 'Sport und Gesundheit', unit: 4, confirmed: true },
   'vocab.media-communication': { label: 'Medien und Kommunikation', unit: 5, confirmed: true },
 
-  // Grammatik: Wiederholung Klasse 5
-  'grammar.to-be': { label: 'to be (am, is, are)', unit: 0, confirmed: true },
-  'grammar.have-got': { label: 'have got', unit: 0, confirmed: true },
-  'grammar.pronouns': { label: 'Personalpronomen', unit: 0, confirmed: true },
-  'grammar.articles-plural': { label: 'Artikel und Plural', unit: 0, confirmed: true },
-  'grammar.simple-present': { label: 'Simple Present', unit: 0, confirmed: true },
-  'grammar.present-progressive': { label: 'Present Progressive', unit: 0, confirmed: true },
-  'grammar.negations': { label: 'Verneinung', unit: 0, confirmed: true },
-  'grammar.questions': { label: 'Fragen', unit: 0, confirmed: true },
-  // Grammatik: Klasse 6
-  'grammar.simple-past': { label: 'Simple Past', unit: 1, confirmed: true },
-  'grammar.simple-past-questions': { label: 'Simple Past: Fragen und Verneinung', unit: 1, confirmed: true },
-  'grammar.past-progressive': { label: 'Past Progressive', unit: 2, confirmed: true },
-  'grammar.relative-clauses': { label: 'Relativsätze', unit: 2, confirmed: false },
-  'grammar.going-to': { label: 'Zukunft mit going to', unit: 3, confirmed: false },
-  'grammar.some-any': { label: 'some, any, every, no', unit: 3, confirmed: false },
-  'grammar.comparison': { label: 'Steigerung und Vergleich', confirmed: true },
-  'grammar.adverbs': { label: 'Adverbien der Art und Weise', confirmed: true },
-  'grammar.present-perfect': { label: 'Present Perfect', unit: 4, confirmed: false },
-  'grammar.modals': { label: 'Modalverben (must, can, have to)', unit: 4, confirmed: false },
-  'grammar.conditional-1': { label: 'if-Sätze (Typ 1)', unit: 5, confirmed: false },
+  // Grammatik: Klasse 5
+  'grammar.pronouns': { label: 'Personalpronomen', grade: 5, confirmed: true },
+  'grammar.to-be': { label: 'to be (am, is, are)', grade: 5, confirmed: true },
+  'grammar.have-got': { label: 'have got', grade: 5, confirmed: true },
+  'grammar.articles-plural': { label: 'Artikel und Plural', grade: 5, confirmed: true },
+  'grammar.simple-present': { label: 'Simple Present', grade: 5, confirmed: true },
+  'grammar.present-progressive': { label: 'Present Progressive', grade: 5, confirmed: true },
+  'grammar.present-vs-progressive': { label: 'Simple Present oder Present Progressive', grade: 5, confirmed: true },
+  'grammar.questions': { label: 'Fragen', grade: 5, confirmed: true },
+  'grammar.negations': { label: 'Verneinung', grade: 5, confirmed: true },
+  'grammar.word-order': { label: 'Satzstellung', grade: 5, confirmed: true },
+  // Grammatik: Klasse 6 (Green Line 2, Units laut Inhaltsverzeichnis)
+  'grammar.simple-past': { label: 'Simple Past', grade: 6, unit: 1, confirmed: true },
+  'grammar.simple-past-questions': { label: 'Simple Past: Fragen und Verneinung', grade: 6, unit: 1, confirmed: true },
+  'grammar.comparison': { label: 'Steigerung und Vergleich', grade: 6, unit: 1, confirmed: true },
+  'grammar.past-progressive': { label: 'Past Progressive', grade: 6, unit: 2, confirmed: true },
+  'grammar.relative-clauses': { label: 'Relativsätze', grade: 6, unit: 2, confirmed: true },
+  'grammar.adverbs': { label: 'Adverbien der Art und Weise', grade: 6, unit: 3, confirmed: true },
+  'grammar.some-any': { label: 'some, any, every, no', grade: 6, unit: 3, confirmed: true },
+  'grammar.going-to': { label: 'Zukunft mit going to', grade: 6, unit: 3, confirmed: true },
+  'grammar.present-perfect': { label: 'Present Perfect', grade: 6, unit: 4, confirmed: true },
+  'grammar.modals': { label: 'Modalverben (must, can, have to)', grade: 6, unit: 5, confirmed: true },
+  'grammar.conditional-1': { label: 'if-Sätze (Typ 1)', grade: 6, unit: 6, confirmed: true },
 
   // Satzbau
   'sentence.statements': { label: 'Aussagesätze bauen', confirmed: true },

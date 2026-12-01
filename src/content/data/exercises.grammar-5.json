@@ -1,0 +1,3510 @@
+[
+  {
+    "id": "g5.pronouns.p01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.pronouns",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "___ am eleven years old.",
+    "options": [
+      "I",
+      "Me",
+      "My"
+    ],
+    "correctIndex": 0,
+    "explanation": "Als Subjekt steht I. I schreibt man immer groß.",
+    "errorTag": "pronouns.subject",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.pronouns.p02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.pronouns",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Ella is my friend. ___ lives in Leeds.",
+    "options": [
+      "He",
+      "She",
+      "Her"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ella ist ein Mädchen, also she. her ist kein Subjekt.",
+    "errorTag": "pronouns.subject",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.pronouns.p03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.pronouns",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Can you help ___, please?",
+    "options": [
+      "I",
+      "me",
+      "my"
+    ],
+    "correctIndex": 1,
+    "explanation": "Nach dem Verb help steht die Objektform: me.",
+    "errorTag": "pronouns.object",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.pronouns.p04",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.pronouns",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Ben and ___ brother play football.",
+    "options": [
+      "he",
+      "him",
+      "his"
+    ],
+    "correctIndex": 2,
+    "explanation": "Wessen Bruder? Bens Bruder: his brother.",
+    "errorTag": "pronouns.possessive",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.pronouns.p05",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.pronouns",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "This is my bike. ___ is new.",
+    "options": [
+      "It",
+      "He",
+      "She"
+    ],
+    "correctIndex": 0,
+    "explanation": "Für Dinge steht it.",
+    "errorTag": "pronouns.subject",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.pronouns.p06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.pronouns",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Look at Noah and Zara. Do you know ___? (sie)",
+    "answers": [
+      "them"
+    ],
+    "caseSensitive": false,
+    "explanation": "Nach know steht die Objektform: them.",
+    "errorTag": "pronouns.object",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.pronouns.p07",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.pronouns",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "We love ___ new teacher. (unsere)",
+    "answers": [
+      "our"
+    ],
+    "caseSensitive": false,
+    "explanation": "our = unser, unsere.",
+    "errorTag": "pronouns.possessive",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.pronouns.p08",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.pronouns",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Mr Patel is nice. I like ___ a lot. (ihn)",
+    "answers": [
+      "him"
+    ],
+    "caseSensitive": false,
+    "explanation": "Die Objektform von he ist him.",
+    "errorTag": "pronouns.object",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.pronouns.p09",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.pronouns",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Lucy, is this ___ pencil case? (dein)",
+    "answers": [
+      "your"
+    ],
+    "caseSensitive": false,
+    "explanation": "your = dein, euer oder Ihr.",
+    "errorTag": "pronouns.possessive",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.pronouns.p10",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.pronouns",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "My parents are at work. ___ are back at six. (Sie)",
+    "answers": [
+      "they"
+    ],
+    "caseSensitive": false,
+    "explanation": "Mehrere Personen als Subjekt: they.",
+    "errorTag": "pronouns.subject",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.pronouns.p11",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.pronouns",
+    "difficulty": 3,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Sie gibt ihm ihr Buch.",
+    "tokens": [
+      "She",
+      "gives",
+      "him",
+      "her",
+      "book"
+    ],
+    "alternatives": [],
+    "explanation": "she ist Subjekt, him ist Objekt, her zeigt den Besitz.",
+    "errorTag": "pronouns.object",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.pronouns.p12",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.pronouns",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Wir besuchen unsere Oma.",
+    "tokens": [
+      "We",
+      "visit",
+      "our",
+      "gran"
+    ],
+    "alternatives": [],
+    "explanation": "we ist Subjekt, our zeigt den Besitz.",
+    "errorTag": "pronouns.possessive",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.pronouns.k01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.pronouns",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Max and I are in Year 6. ___ are in the same class.",
+    "options": [
+      "We",
+      "Us",
+      "Our"
+    ],
+    "correctIndex": 0,
+    "explanation": "Max und ich = we (Subjekt).",
+    "errorTag": "pronouns.subject",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.pronouns.k02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.pronouns",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Where is Aisha? I can't see ___.",
+    "options": [
+      "she",
+      "her",
+      "hers"
+    ],
+    "correctIndex": 1,
+    "explanation": "Nach see steht die Objektform: her.",
+    "errorTag": "pronouns.object",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.pronouns.k03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.pronouns",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "The children love ___ dog.",
+    "options": [
+      "their",
+      "there",
+      "they"
+    ],
+    "correctIndex": 0,
+    "explanation": "their = ihr (Besitz, Mehrzahl). there = dort.",
+    "errorTag": "pronouns.possessive",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.pronouns.k04",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.pronouns",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Tom is twelve. ___ has got a sister. (Er)",
+    "answers": [
+      "he"
+    ],
+    "caseSensitive": false,
+    "explanation": "Tom = er = he.",
+    "errorTag": "pronouns.subject",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.pronouns.k05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.pronouns",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "These sweets are for ___. (uns)",
+    "answers": [
+      "us"
+    ],
+    "caseSensitive": false,
+    "explanation": "Nach for steht die Objektform: us.",
+    "errorTag": "pronouns.object",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.pronouns.k06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.pronouns",
+    "difficulty": 3,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "The dog wants ___ ball. (seinen)",
+    "answers": [
+      "its",
+      "his"
+    ],
+    "bookForm": "its",
+    "caseSensitive": false,
+    "explanation": "Bei Tieren und Dingen steht its, ohne Apostroph. Bei einem eigenen Haustier sagen viele auch his.",
+    "errorTag": "pronouns.possessive",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.pronouns.k07",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.pronouns",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Mum, can you call ___ later? (mich)",
+    "answers": [
+      "me"
+    ],
+    "caseSensitive": false,
+    "explanation": "Nach call steht die Objektform: me.",
+    "errorTag": "pronouns.object",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.pronouns.k08",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.pronouns",
+    "difficulty": 3,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Er hilft uns bei unseren Hausaufgaben.",
+    "tokens": [
+      "He",
+      "helps",
+      "us",
+      "with",
+      "our",
+      "homework"
+    ],
+    "alternatives": [],
+    "explanation": "he ist Subjekt, us ist Objekt, our zeigt den Besitz.",
+    "errorTag": "pronouns.object",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.to-be.p01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.to-be",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "I ___ from Bremen.",
+    "options": [
+      "am",
+      "is",
+      "are"
+    ],
+    "correctIndex": 0,
+    "explanation": "Zu I gehört am.",
+    "errorTag": "to-be.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.to-be.p02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.to-be",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "My brother ___ ten.",
+    "options": [
+      "am",
+      "is",
+      "are"
+    ],
+    "correctIndex": 1,
+    "explanation": "he, she, it und eine einzelne Person: is.",
+    "errorTag": "to-be.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.to-be.p03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.to-be",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Leo and Ravi ___ in the park.",
+    "options": [
+      "is",
+      "are",
+      "am"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mehrere Personen: are.",
+    "errorTag": "to-be.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.to-be.p04",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.to-be",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "___ you tired?",
+    "options": [
+      "Is",
+      "Am",
+      "Are"
+    ],
+    "correctIndex": 2,
+    "explanation": "Frage: die Form von be steht vorn. Zu you gehört are.",
+    "errorTag": "to-be.question",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.to-be.p05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.to-be",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "It ___ cold today. (ist)",
+    "answers": [
+      "is"
+    ],
+    "caseSensitive": false,
+    "explanation": "it is, kurz it's.",
+    "errorTag": "to-be.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.to-be.p06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.to-be",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "We ___ late. Sorry! (sind)",
+    "answers": [
+      "are"
+    ],
+    "caseSensitive": false,
+    "explanation": "we are, kurz we're.",
+    "errorTag": "to-be.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.to-be.p07",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.to-be",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "She ___ at home. She is at school. (ist nicht)",
+    "answers": [
+      "is not",
+      "isn't"
+    ],
+    "caseSensitive": false,
+    "explanation": "Verneinung: is not, kurz isn't.",
+    "errorTag": "to-be.negation",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.to-be.p08",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.to-be",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "I ___ hungry. I've just had lunch. (bin nicht)",
+    "answers": [
+      "am not"
+    ],
+    "caseSensitive": false,
+    "explanation": "Bei I heißt die Verneinung am not, kurz I'm not. amn't gibt es nicht.",
+    "errorTag": "to-be.negation",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.to-be.p09",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.to-be",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "___ your sister in Year 7? (Ist)",
+    "answers": [
+      "is"
+    ],
+    "caseSensitive": false,
+    "explanation": "Frage mit he, she oder it: Is …?",
+    "errorTag": "to-be.question",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.to-be.p10",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.to-be",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Are they your friends? Yes, they ___.",
+    "options": [
+      "are",
+      "is",
+      "do"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kurzantwort: Yes, they are. Am Ende keine Kurzform.",
+    "errorTag": "to-be.question",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.to-be.p11",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.to-be",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Wir sind nicht in London.",
+    "tokens": [
+      "We",
+      "are",
+      "not",
+      "in",
+      "London"
+    ],
+    "alternatives": [],
+    "explanation": "Verneinung: not steht hinter am, is oder are.",
+    "errorTag": "to-be.negation",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.to-be.p12",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.to-be",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Ist dein Lehrer nett?",
+    "tokens": [
+      "Is",
+      "your",
+      "teacher",
+      "nice"
+    ],
+    "alternatives": [],
+    "explanation": "Frage: Is steht vorn, dann kommt die Person.",
+    "errorTag": "to-be.question",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.to-be.k01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.to-be",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "My parents ___ at work.",
+    "options": [
+      "is",
+      "are",
+      "am"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mehrere Personen: are.",
+    "errorTag": "to-be.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.to-be.k02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.to-be",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "I ___ twelve years old.",
+    "options": [
+      "is",
+      "are",
+      "am"
+    ],
+    "correctIndex": 2,
+    "explanation": "Zu I gehört am.",
+    "errorTag": "to-be.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.to-be.k03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.to-be",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "___ Mia your cousin?",
+    "options": [
+      "Are",
+      "Is",
+      "Am"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mia = she, also Is …?",
+    "errorTag": "to-be.question",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.to-be.k04",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.to-be",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "The shop ___ open on Sundays. (ist nicht)",
+    "answers": [
+      "is not",
+      "isn't"
+    ],
+    "caseSensitive": false,
+    "explanation": "Verneinung: is not, kurz isn't.",
+    "errorTag": "to-be.negation",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.to-be.k05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.to-be",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "You ___ in my team. (bist)",
+    "answers": [
+      "are"
+    ],
+    "caseSensitive": false,
+    "explanation": "Zu you gehört are.",
+    "errorTag": "to-be.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.to-be.k06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.to-be",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "___ we late? (Sind)",
+    "answers": [
+      "are"
+    ],
+    "caseSensitive": false,
+    "explanation": "Frage mit we: Are …?",
+    "errorTag": "to-be.question",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.to-be.k07",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.to-be",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Is the film good? No, it ___.",
+    "options": [
+      "isn't",
+      "aren't",
+      "doesn't"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kurzantwort zu it: No, it isn't.",
+    "errorTag": "to-be.question",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.to-be.k08",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.to-be",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Sie sind nicht meine Freunde.",
+    "tokens": [
+      "They",
+      "are",
+      "not",
+      "my",
+      "friends"
+    ],
+    "alternatives": [],
+    "explanation": "Verneinung: not hinter are.",
+    "errorTag": "to-be.negation",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.have-got.p01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.have-got",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "I ___ got a new phone.",
+    "options": [
+      "have",
+      "has",
+      "am"
+    ],
+    "correctIndex": 0,
+    "explanation": "I, you, we, they: have got.",
+    "errorTag": "have-got.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.have-got.p02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.have-got",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Noah ___ got two sisters.",
+    "options": [
+      "have",
+      "has",
+      "is"
+    ],
+    "correctIndex": 1,
+    "explanation": "he, she, it: has got.",
+    "errorTag": "have-got.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.have-got.p03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.have-got",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "___ you got a pet?",
+    "options": [
+      "Has",
+      "Have",
+      "Do"
+    ],
+    "correctIndex": 1,
+    "explanation": "Frage mit you: Have … got?",
+    "errorTag": "have-got.question",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.have-got.p04",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.have-got",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Has Lucy got a bike? Yes, she ___.",
+    "options": [
+      "has",
+      "have",
+      "is"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kurzantwort: Yes, she has.",
+    "errorTag": "have-got.question",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.have-got.p05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.have-got",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "We ___ got a big garden. (haben)",
+    "answers": [
+      "have"
+    ],
+    "caseSensitive": false,
+    "explanation": "we: have got.",
+    "errorTag": "have-got.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.have-got.p06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.have-got",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "My dad ___ got a red car. (hat)",
+    "answers": [
+      "has"
+    ],
+    "caseSensitive": false,
+    "explanation": "he: has got.",
+    "errorTag": "have-got.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.have-got.p07",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.have-got",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "I ___ got any brothers. (habe nicht)",
+    "answers": [
+      "have not",
+      "haven't"
+    ],
+    "caseSensitive": false,
+    "explanation": "Verneinung: haven't got. In der Verneinung steht oft any.",
+    "errorTag": "have-got.negation",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.have-got.p08",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.have-got",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Ravi ___ got a computer. (hat nicht)",
+    "answers": [
+      "has not",
+      "hasn't"
+    ],
+    "caseSensitive": false,
+    "explanation": "he, she, it: hasn't got.",
+    "errorTag": "have-got.negation",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.have-got.p09",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.have-got",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "___ your school got a library? (Hat)",
+    "answers": [
+      "has"
+    ],
+    "caseSensitive": false,
+    "explanation": "Die Schule = it, also Has … got?",
+    "errorTag": "have-got.question",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.have-got.p10",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.have-got",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "They ___ got time today.",
+    "options": [
+      "haven't",
+      "hasn't",
+      "aren't"
+    ],
+    "correctIndex": 0,
+    "explanation": "they: haven't got.",
+    "errorTag": "have-got.negation",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.have-got.p11",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.have-got",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Hast du einen Stift?",
+    "tokens": [
+      "Have",
+      "you",
+      "got",
+      "a",
+      "pen"
+    ],
+    "alternatives": [],
+    "explanation": "Frage: Have, dann die Person, dann got.",
+    "errorTag": "have-got.question",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.have-got.p12",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.have-got",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Sie hat lange Haare.",
+    "tokens": [
+      "She",
+      "has",
+      "got",
+      "long",
+      "hair"
+    ],
+    "alternatives": [],
+    "explanation": "she: has got. hair steht ohne a.",
+    "errorTag": "have-got.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.have-got.k01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.have-got",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "My friends ___ got a tree house.",
+    "options": [
+      "has",
+      "have",
+      "is"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mehrere Personen: have got.",
+    "errorTag": "have-got.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.have-got.k02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.have-got",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "It ___ got four legs.",
+    "options": [
+      "have",
+      "has",
+      "are"
+    ],
+    "correctIndex": 1,
+    "explanation": "it: has got.",
+    "errorTag": "have-got.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.have-got.k03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.have-got",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "___ Zara got a brother?",
+    "options": [
+      "Have",
+      "Has",
+      "Does"
+    ],
+    "correctIndex": 1,
+    "explanation": "Zara = she, also Has … got?",
+    "errorTag": "have-got.question",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.have-got.k04",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.have-got",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "I ___ got a cold. (habe)",
+    "answers": [
+      "have"
+    ],
+    "caseSensitive": false,
+    "explanation": "I: have got.",
+    "errorTag": "have-got.form",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.have-got.k05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.have-got",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Our flat ___ got a balcony. (hat nicht)",
+    "answers": [
+      "has not",
+      "hasn't"
+    ],
+    "caseSensitive": false,
+    "explanation": "Die Wohnung = it: hasn't got.",
+    "errorTag": "have-got.negation",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.have-got.k06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.have-got",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "___ they got a dog? (Haben)",
+    "answers": [
+      "have"
+    ],
+    "caseSensitive": false,
+    "explanation": "Frage mit they: Have … got?",
+    "errorTag": "have-got.question",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.have-got.k07",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.have-got",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Have you got a ruler? No, I ___.",
+    "options": [
+      "haven't",
+      "hasn't",
+      "don't"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kurzantwort: No, I haven't.",
+    "errorTag": "have-got.question",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.have-got.k08",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.have-got",
+    "difficulty": 3,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Wir haben keine Hausaufgaben.",
+    "tokens": [
+      "We",
+      "haven't",
+      "got",
+      "any",
+      "homework"
+    ],
+    "alternatives": [],
+    "explanation": "Verneinung: haven't got any.",
+    "errorTag": "have-got.negation",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.articles-plural.p01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.articles-plural",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "I have got ___ apple.",
+    "options": [
+      "a",
+      "an"
+    ],
+    "correctIndex": 1,
+    "explanation": "apple beginnt mit einem Vokal-Laut: an.",
+    "errorTag": "articles.a-an",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.articles-plural.p02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.articles-plural",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "She is ___ teacher.",
+    "options": [
+      "a",
+      "an"
+    ],
+    "correctIndex": 0,
+    "explanation": "teacher beginnt mit einem Konsonanten-Laut: a.",
+    "errorTag": "articles.a-an",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.articles-plural.p03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.articles-plural",
+    "difficulty": 3,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "The film takes ___ hour.",
+    "options": [
+      "a",
+      "an"
+    ],
+    "correctIndex": 1,
+    "explanation": "hour spricht man ohne h, also an.",
+    "errorTag": "articles.a-an",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.articles-plural.p04",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.articles-plural",
+    "difficulty": 3,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "My cousin is ___ university student.",
+    "options": [
+      "a",
+      "an"
+    ],
+    "correctIndex": 0,
+    "explanation": "university spricht man mit „ju“ am Anfang, also a.",
+    "errorTag": "articles.a-an",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.articles-plural.p05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.articles-plural",
+    "difficulty": 2,
+    "instruction": "Schreib die Mehrzahl.",
+    "prompt": "one box, two ___",
+    "answers": [
+      "boxes"
+    ],
+    "caseSensitive": false,
+    "explanation": "Nach x kommt -es.",
+    "errorTag": "plural.s",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.articles-plural.p06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.articles-plural",
+    "difficulty": 2,
+    "instruction": "Schreib die Mehrzahl.",
+    "prompt": "one baby, three ___",
+    "answers": [
+      "babies"
+    ],
+    "caseSensitive": false,
+    "explanation": "Konsonant + y wird -ies.",
+    "errorTag": "plural.s",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.articles-plural.p07",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.articles-plural",
+    "difficulty": 2,
+    "instruction": "Schreib die Mehrzahl.",
+    "prompt": "one boy, two ___",
+    "answers": [
+      "boys"
+    ],
+    "caseSensitive": false,
+    "explanation": "Vokal + y: nur -s.",
+    "errorTag": "plural.s",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.articles-plural.p08",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.articles-plural",
+    "difficulty": 2,
+    "instruction": "Schreib die Mehrzahl.",
+    "prompt": "one child, four ___",
+    "answers": [
+      "children"
+    ],
+    "caseSensitive": false,
+    "explanation": "Unregelmäßig: child, children.",
+    "errorTag": "plural.irregular",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.articles-plural.p09",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.articles-plural",
+    "difficulty": 2,
+    "instruction": "Schreib die Mehrzahl.",
+    "prompt": "one woman, two ___",
+    "answers": [
+      "women"
+    ],
+    "caseSensitive": false,
+    "explanation": "Unregelmäßig: woman, women.",
+    "errorTag": "plural.irregular",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.articles-plural.p10",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.articles-plural",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Mehrzahl.",
+    "prompt": "one mouse, two ___",
+    "options": [
+      "mouses",
+      "mice",
+      "mices"
+    ],
+    "correctIndex": 1,
+    "explanation": "Unregelmäßig: mouse, mice.",
+    "errorTag": "plural.irregular",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.articles-plural.p11",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.articles-plural",
+    "difficulty": 3,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "There are three ___ on the table.",
+    "options": [
+      "knifes",
+      "knives",
+      "knive"
+    ],
+    "correctIndex": 1,
+    "explanation": "knife endet auf -fe, Mehrzahl knives.",
+    "errorTag": "plural.irregular",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.articles-plural.p12",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.articles-plural",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "My uncle is ___ engineer. (ein)",
+    "answers": [
+      "an"
+    ],
+    "caseSensitive": false,
+    "explanation": "engineer beginnt mit einem Vokal-Laut: an.",
+    "errorTag": "articles.a-an",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.articles-plural.k01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.articles-plural",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "We have got ___ old car.",
+    "options": [
+      "a",
+      "an"
+    ],
+    "correctIndex": 1,
+    "explanation": "old beginnt mit einem Vokal-Laut: an.",
+    "errorTag": "articles.a-an",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.articles-plural.k02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.articles-plural",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "There is ___ bus stop near my house.",
+    "options": [
+      "a",
+      "an"
+    ],
+    "correctIndex": 0,
+    "explanation": "bus beginnt mit einem Konsonanten-Laut: a.",
+    "errorTag": "articles.a-an",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.articles-plural.k03",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.articles-plural",
+    "difficulty": 2,
+    "instruction": "Schreib die Mehrzahl.",
+    "prompt": "one bus, two ___",
+    "answers": [
+      "buses"
+    ],
+    "caseSensitive": false,
+    "explanation": "Nach s kommt -es.",
+    "errorTag": "plural.s",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.articles-plural.k04",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.articles-plural",
+    "difficulty": 2,
+    "instruction": "Schreib die Mehrzahl.",
+    "prompt": "one city, two ___",
+    "answers": [
+      "cities"
+    ],
+    "caseSensitive": false,
+    "explanation": "Konsonant + y wird -ies.",
+    "errorTag": "plural.s",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.articles-plural.k05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.articles-plural",
+    "difficulty": 2,
+    "instruction": "Schreib die Mehrzahl.",
+    "prompt": "one foot, two ___",
+    "answers": [
+      "feet"
+    ],
+    "caseSensitive": false,
+    "explanation": "Unregelmäßig: foot, feet.",
+    "errorTag": "plural.irregular",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.articles-plural.k06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.articles-plural",
+    "difficulty": 2,
+    "instruction": "Schreib die Mehrzahl.",
+    "prompt": "one man, five ___",
+    "answers": [
+      "men"
+    ],
+    "caseSensitive": false,
+    "explanation": "Unregelmäßig: man, men.",
+    "errorTag": "plural.irregular",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.articles-plural.k07",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.articles-plural",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "He eats ___ egg every morning.",
+    "options": [
+      "a",
+      "an"
+    ],
+    "correctIndex": 1,
+    "explanation": "egg beginnt mit einem Vokal-Laut: an.",
+    "errorTag": "articles.a-an",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.articles-plural.k08",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.articles-plural",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Mehrzahl.",
+    "prompt": "one tooth, lots of ___",
+    "options": [
+      "tooths",
+      "teeth",
+      "teeths"
+    ],
+    "correctIndex": 1,
+    "explanation": "Unregelmäßig: tooth, teeth.",
+    "errorTag": "plural.irregular",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.simple-present.p01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.simple-present",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Ben ___ football on Saturdays.",
+    "options": [
+      "play",
+      "plays",
+      "playing"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ben = he. He, she, it, das s muss mit.",
+    "errorTag": "simple-present.s",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.simple-present.p02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.simple-present",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "My friends ___ in Leeds.",
+    "options": [
+      "live",
+      "lives",
+      "living"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mehrere Personen = they, also ohne -s.",
+    "errorTag": "simple-present.s",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.simple-present.p03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.simple-present",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Mia ___ her homework after school.",
+    "options": [
+      "do",
+      "does",
+      "dos"
+    ],
+    "correctIndex": 1,
+    "explanation": "do bekommt bei he, she, it ein -es: does.",
+    "errorTag": "simple-present.spelling",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.simple-present.p04",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.simple-present",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Welcher Satz ist richtig?",
+    "options": [
+      "I gets up at seven.",
+      "I get up at seven.",
+      "I getting up at seven."
+    ],
+    "correctIndex": 1,
+    "explanation": "Zu I gehört die Grundform ohne -s.",
+    "errorTag": "simple-present.s",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.simple-present.p05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.simple-present",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Leo ___ TV every evening. (watch)",
+    "answers": [
+      "watches"
+    ],
+    "caseSensitive": false,
+    "explanation": "Nach ch kommt -es: watches.",
+    "errorTag": "simple-present.spelling",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.simple-present.p06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.simple-present",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "My mum ___ to work by bike. (go)",
+    "answers": [
+      "goes"
+    ],
+    "caseSensitive": false,
+    "explanation": "go bekommt -es: goes.",
+    "errorTag": "simple-present.spelling",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.simple-present.p07",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.simple-present",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "The bird ___ over our house every morning. (fly)",
+    "answers": [
+      "flies"
+    ],
+    "caseSensitive": false,
+    "explanation": "Konsonant + y wird -ies: flies.",
+    "errorTag": "simple-present.spelling",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.simple-present.p08",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.simple-present",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "We ___ English on Mondays. (have)",
+    "answers": [
+      "have"
+    ],
+    "caseSensitive": false,
+    "explanation": "Zu we gehört die Grundform: have.",
+    "errorTag": "simple-present.s",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.simple-present.p09",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.simple-present",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Ravi ___ a lot of books. (read)",
+    "answers": [
+      "reads"
+    ],
+    "caseSensitive": false,
+    "explanation": "Ravi = he, also reads.",
+    "errorTag": "simple-present.s",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.simple-present.p10",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.simple-present",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Aisha ___ the piano. (play)",
+    "answers": [
+      "plays"
+    ],
+    "caseSensitive": false,
+    "explanation": "Vokal + y: nur -s. Also plays.",
+    "errorTag": "simple-present.spelling",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.simple-present.p11",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.simple-present",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Welches Signalwort passt zum Simple Present?",
+    "options": [
+      "now",
+      "every day",
+      "at the moment"
+    ],
+    "correctIndex": 1,
+    "explanation": "every day zeigt, dass etwas regelmäßig passiert.",
+    "errorTag": "simple-present.use",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.simple-present.p12",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.simple-present",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Meine Schwester trinkt jeden Morgen Milch.",
+    "tokens": [
+      "My",
+      "sister",
+      "drinks",
+      "milk",
+      "every",
+      "morning"
+    ],
+    "alternatives": [
+      "Every morning my sister drinks milk"
+    ],
+    "explanation": "sister = she, also drinks.",
+    "errorTag": "simple-present.s",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.simple-present.k01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.simple-present",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Tom ___ in a big house.",
+    "options": [
+      "live",
+      "lives",
+      "living"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tom = he: lives.",
+    "errorTag": "simple-present.s",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.simple-present.k02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.simple-present",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "My grandparents ___ coffee.",
+    "options": [
+      "love",
+      "loves",
+      "loving"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mehrere Personen: ohne -s.",
+    "errorTag": "simple-present.s",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.simple-present.k03",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.simple-present",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Lucy ___ her teeth twice a day. (brush)",
+    "answers": [
+      "brushes"
+    ],
+    "caseSensitive": false,
+    "explanation": "Nach sh kommt -es: brushes.",
+    "errorTag": "simple-present.spelling",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.simple-present.k04",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.simple-present",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "The baby ___ a lot at night. (cry)",
+    "answers": [
+      "cries"
+    ],
+    "caseSensitive": false,
+    "explanation": "Konsonant + y wird -ies: cries.",
+    "errorTag": "simple-present.spelling",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.simple-present.k05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.simple-present",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "My dad ___ dinner on Fridays. (make)",
+    "answers": [
+      "makes"
+    ],
+    "caseSensitive": false,
+    "explanation": "dad = he: makes.",
+    "errorTag": "simple-present.s",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.simple-present.k06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.simple-present",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Our cat ___ a long tail. (have)",
+    "answers": [
+      "has"
+    ],
+    "caseSensitive": false,
+    "explanation": "have ist unregelmäßig. Bei he, she, it heißt es has.",
+    "errorTag": "simple-present.spelling",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.simple-present.k07",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.simple-present",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Welcher Satz beschreibt eine Gewohnheit?",
+    "options": [
+      "I usually walk to school.",
+      "I am walking to school now.",
+      "Look, I am walking!"
+    ],
+    "correctIndex": 0,
+    "explanation": "usually zeigt eine Gewohnheit. Dafür nimmt man das Simple Present.",
+    "errorTag": "simple-present.use",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.simple-present.k08",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.simple-present",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Er spielt jeden Tag Gitarre.",
+    "tokens": [
+      "He",
+      "plays",
+      "the",
+      "guitar",
+      "every",
+      "day"
+    ],
+    "alternatives": [
+      "Every day he plays the guitar"
+    ],
+    "explanation": "he: plays. Bei Instrumenten steht the.",
+    "errorTag": "simple-present.s",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-progressive.p01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.present-progressive",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Look! The cat ___ on the table.",
+    "options": [
+      "sits",
+      "is sitting",
+      "sitting"
+    ],
+    "correctIndex": 1,
+    "explanation": "Look! zeigt: gerade jetzt. Also is sitting.",
+    "errorTag": "progressive.be",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-progressive.p02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.present-progressive",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "I ___ my homework at the moment.",
+    "options": [
+      "am doing",
+      "is doing",
+      "doing"
+    ],
+    "correctIndex": 0,
+    "explanation": "Zu I gehört am: am doing.",
+    "errorTag": "progressive.be",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-progressive.p03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.present-progressive",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "They ___ football right now.",
+    "options": [
+      "is playing",
+      "are playing",
+      "playing"
+    ],
+    "correctIndex": 1,
+    "explanation": "they: are playing.",
+    "errorTag": "progressive.be",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-progressive.p04",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.present-progressive",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige -ing-Form.",
+    "prompt": "make",
+    "options": [
+      "makeing",
+      "making",
+      "makking"
+    ],
+    "correctIndex": 1,
+    "explanation": "Stummes -e fällt weg: making.",
+    "errorTag": "progressive.ing",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-progressive.p05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-progressive",
+    "difficulty": 2,
+    "instruction": "Schreib die -ing-Form.",
+    "prompt": "swim",
+    "answers": [
+      "swimming"
+    ],
+    "caseSensitive": false,
+    "explanation": "Kurzer Vokal plus ein Konsonant: Der Konsonant wird verdoppelt.",
+    "errorTag": "progressive.ing",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-progressive.p06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-progressive",
+    "difficulty": 2,
+    "instruction": "Schreib die -ing-Form.",
+    "prompt": "write",
+    "answers": [
+      "writing"
+    ],
+    "caseSensitive": false,
+    "explanation": "Stummes -e fällt weg: writing.",
+    "errorTag": "progressive.ing",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-progressive.p07",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-progressive",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Listen! Zara ___ a song. (sing)",
+    "answers": [
+      "is singing"
+    ],
+    "caseSensitive": false,
+    "explanation": "Zara = she: is singing.",
+    "errorTag": "progressive.be",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-progressive.p08",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-progressive",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "We ___ for the bus. (wait)",
+    "answers": [
+      "are waiting"
+    ],
+    "caseSensitive": false,
+    "explanation": "we: are waiting.",
+    "errorTag": "progressive.be",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-progressive.p09",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-progressive",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Mum ___ TV. She is cooking. (not watch)",
+    "answers": [
+      "is not watching",
+      "isn't watching"
+    ],
+    "caseSensitive": false,
+    "explanation": "Verneinung: is not plus -ing.",
+    "errorTag": "progressive.question-negation",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-progressive.p10",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-progressive",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "___ Ben sleeping? (Ist)",
+    "answers": [
+      "is"
+    ],
+    "caseSensitive": false,
+    "explanation": "Frage: Is steht vorn.",
+    "errorTag": "progressive.question-negation",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-progressive.p11",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.present-progressive",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Is it raining? Yes, it ___.",
+    "options": [
+      "is",
+      "does",
+      "raining"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kurzantwort: Yes, it is.",
+    "errorTag": "progressive.question-negation",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-progressive.p12",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.present-progressive",
+    "difficulty": 3,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Was machst du gerade?",
+    "tokens": [
+      "What",
+      "are",
+      "you",
+      "doing"
+    ],
+    "alternatives": [],
+    "explanation": "Fragewort, dann are, dann die Person, dann das Verb mit -ing.",
+    "errorTag": "progressive.question-negation",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-progressive.k01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.present-progressive",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Shh! The baby ___.",
+    "options": [
+      "sleeps",
+      "is sleeping",
+      "sleeping"
+    ],
+    "correctIndex": 1,
+    "explanation": "Shh! zeigt: gerade jetzt.",
+    "errorTag": "progressive.be",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-progressive.k02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.present-progressive",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "My parents ___ in the garden at the moment.",
+    "options": [
+      "are working",
+      "is working",
+      "working"
+    ],
+    "correctIndex": 0,
+    "explanation": "parents = they: are working.",
+    "errorTag": "progressive.be",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-progressive.k03",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-progressive",
+    "difficulty": 2,
+    "instruction": "Schreib die -ing-Form.",
+    "prompt": "run",
+    "answers": [
+      "running"
+    ],
+    "caseSensitive": false,
+    "explanation": "Kurzer Vokal plus ein Konsonant: running.",
+    "errorTag": "progressive.ing",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-progressive.k04",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-progressive",
+    "difficulty": 2,
+    "instruction": "Schreib die -ing-Form.",
+    "prompt": "dance",
+    "answers": [
+      "dancing"
+    ],
+    "caseSensitive": false,
+    "explanation": "Stummes -e fällt weg: dancing.",
+    "errorTag": "progressive.ing",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-progressive.k05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-progressive",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Look! Max ___ his bike. (ride)",
+    "answers": [
+      "is riding"
+    ],
+    "caseSensitive": false,
+    "explanation": "Max = he: is riding. Das stumme -e fällt weg.",
+    "errorTag": "progressive.be",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-progressive.k06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-progressive",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "I ___ a book right now. (not read)",
+    "answers": [
+      "am not reading"
+    ],
+    "caseSensitive": false,
+    "explanation": "Bei I: am not plus -ing.",
+    "errorTag": "progressive.question-negation",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-progressive.k07",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.present-progressive",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Are they having lunch? No, they ___.",
+    "options": [
+      "aren't",
+      "isn't",
+      "don't"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kurzantwort zu they: No, they aren't.",
+    "errorTag": "progressive.question-negation",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-progressive.k08",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.present-progressive",
+    "difficulty": 3,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Liest Tom gerade?",
+    "tokens": [
+      "Is",
+      "Tom",
+      "reading",
+      "now"
+    ],
+    "alternatives": [],
+    "explanation": "Frage: Is nach vorn, dann die Person, dann das Verb mit -ing.",
+    "errorTag": "progressive.question-negation",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-vs-progressive.p01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.present-vs-progressive",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Ella ___ to school every day.",
+    "options": [
+      "walks",
+      "is walking"
+    ],
+    "correctIndex": 0,
+    "explanation": "every day: Gewohnheit, also Simple Present.",
+    "errorTag": "tense.habit",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-vs-progressive.p02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.present-vs-progressive",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Look! Ella ___ to school.",
+    "options": [
+      "walks",
+      "is walking"
+    ],
+    "correctIndex": 1,
+    "explanation": "Look!: gerade jetzt, also Present Progressive.",
+    "errorTag": "tense.now",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-vs-progressive.p03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.present-vs-progressive",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "We ___ pizza on Fridays.",
+    "options": [
+      "eat",
+      "are eating"
+    ],
+    "correctIndex": 0,
+    "explanation": "on Fridays: regelmäßig, also Simple Present.",
+    "errorTag": "tense.habit",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-vs-progressive.p04",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.present-vs-progressive",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Be quiet! I ___ on the phone.",
+    "options": [
+      "talk",
+      "am talking"
+    ],
+    "correctIndex": 1,
+    "explanation": "Be quiet! zeigt: Es passiert gerade.",
+    "errorTag": "tense.now",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-vs-progressive.p05",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.present-vs-progressive",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "I ___ chocolate ice cream.",
+    "options": [
+      "love",
+      "am loving"
+    ],
+    "correctIndex": 0,
+    "explanation": "love steht nicht mit -ing.",
+    "errorTag": "tense.state-verbs",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-vs-progressive.p06",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.present-vs-progressive",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Ravi ___ a new phone.",
+    "options": [
+      "wants",
+      "is wanting"
+    ],
+    "correctIndex": 0,
+    "explanation": "want steht nicht mit -ing.",
+    "errorTag": "tense.state-verbs",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-vs-progressive.p07",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-vs-progressive",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "My brother usually ___ at seven. (get up)",
+    "answers": [
+      "gets up"
+    ],
+    "caseSensitive": false,
+    "explanation": "usually: Simple Present. brother = he: gets up.",
+    "errorTag": "tense.habit",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-vs-progressive.p08",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-vs-progressive",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Listen! Somebody ___ at the door. (knock)",
+    "answers": [
+      "is knocking"
+    ],
+    "caseSensitive": false,
+    "explanation": "Listen!: gerade jetzt.",
+    "errorTag": "tense.now",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-vs-progressive.p09",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-vs-progressive",
+    "difficulty": 3,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "At the moment Zara ___ in the pool. (swim)",
+    "answers": [
+      "is swimming"
+    ],
+    "caseSensitive": false,
+    "explanation": "at the moment: Present Progressive. swim wird zu swimming.",
+    "errorTag": "tense.now",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-vs-progressive.p10",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-vs-progressive",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Noah never ___ coffee. (drink)",
+    "answers": [
+      "drinks"
+    ],
+    "caseSensitive": false,
+    "explanation": "never: Gewohnheit. Noah = he: drinks.",
+    "errorTag": "tense.habit",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-vs-progressive.p11",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-vs-progressive",
+    "difficulty": 3,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "I usually wear jeans, but today I ___ a dress. (wear)",
+    "answers": [
+      "am wearing"
+    ],
+    "caseSensitive": false,
+    "explanation": "today ist eine Ausnahme vom Normalfall. Es passiert jetzt: Present Progressive.",
+    "errorTag": "tense.now",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-vs-progressive.p12",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.present-vs-progressive",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Sie macht gerade ihre Hausaufgaben.",
+    "tokens": [
+      "She",
+      "is",
+      "doing",
+      "her",
+      "homework",
+      "now"
+    ],
+    "alternatives": [],
+    "explanation": "gerade: Present Progressive.",
+    "errorTag": "tense.now",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-vs-progressive.k01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.present-vs-progressive",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "My dad ___ the dishes every evening.",
+    "options": [
+      "washes",
+      "is washing"
+    ],
+    "correctIndex": 0,
+    "explanation": "every evening: Simple Present.",
+    "errorTag": "tense.habit",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-vs-progressive.k02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.present-vs-progressive",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Where's Mia? She ___ in her room.",
+    "options": [
+      "reads",
+      "is reading"
+    ],
+    "correctIndex": 1,
+    "explanation": "Es geht um jetzt: Present Progressive.",
+    "errorTag": "tense.now",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-vs-progressive.k03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.present-vs-progressive",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "I ___ the answer.",
+    "options": [
+      "know",
+      "am knowing"
+    ],
+    "correctIndex": 0,
+    "explanation": "know steht nicht mit -ing.",
+    "errorTag": "tense.state-verbs",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-vs-progressive.k04",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-vs-progressive",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Aisha often ___ her gran. (visit)",
+    "answers": [
+      "visits"
+    ],
+    "caseSensitive": false,
+    "explanation": "often: Simple Present.",
+    "errorTag": "tense.habit",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-vs-progressive.k05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-vs-progressive",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Look! It ___. (snow)",
+    "answers": [
+      "is snowing"
+    ],
+    "caseSensitive": false,
+    "explanation": "Look!: gerade jetzt.",
+    "errorTag": "tense.now",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-vs-progressive.k06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-vs-progressive",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "We ___ maths on Tuesdays. (have)",
+    "answers": [
+      "have"
+    ],
+    "caseSensitive": false,
+    "explanation": "on Tuesdays: regelmäßig, also Simple Present.",
+    "errorTag": "tense.habit",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-vs-progressive.k07",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.present-vs-progressive",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Right now the children ___ in the park. (play)",
+    "answers": [
+      "are playing"
+    ],
+    "caseSensitive": false,
+    "explanation": "right now: Present Progressive.",
+    "errorTag": "tense.now",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.present-vs-progressive.k08",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.present-vs-progressive",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Ben spielt samstags Fußball.",
+    "tokens": [
+      "Ben",
+      "plays",
+      "football",
+      "on",
+      "Saturdays"
+    ],
+    "alternatives": [
+      "On Saturdays Ben plays football"
+    ],
+    "explanation": "samstags heißt regelmäßig: Simple Present.",
+    "errorTag": "tense.habit",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.questions.p01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.questions",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "___ you like football?",
+    "options": [
+      "Do",
+      "Does",
+      "Are"
+    ],
+    "correctIndex": 0,
+    "explanation": "you: Do …?",
+    "errorTag": "questions.do-does",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.questions.p02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.questions",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "___ your sister play the piano?",
+    "options": [
+      "Do",
+      "Does",
+      "Is"
+    ],
+    "correctIndex": 1,
+    "explanation": "sister = she: Does …?",
+    "errorTag": "questions.do-does",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.questions.p03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.questions",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Does Tom ___ in London?",
+    "options": [
+      "live",
+      "lives",
+      "living"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nach does steht die Grundform.",
+    "errorTag": "questions.verb",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.questions.p04",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.questions",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "___ do you live? In Bremen.",
+    "options": [
+      "Where",
+      "Who",
+      "When"
+    ],
+    "correctIndex": 0,
+    "explanation": "Die Antwort ist ein Ort: where.",
+    "errorTag": "questions.question-word",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.questions.p05",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.questions",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "___ is your birthday? In May.",
+    "options": [
+      "What",
+      "When",
+      "Where"
+    ],
+    "correctIndex": 1,
+    "explanation": "Die Antwort ist eine Zeit: when.",
+    "errorTag": "questions.question-word",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.questions.p06",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.questions",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "___ is that girl? She is my cousin.",
+    "options": [
+      "Who",
+      "What",
+      "Where"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nach einer Person fragt man mit who.",
+    "errorTag": "questions.question-word",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.questions.p07",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.questions",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "___ they go to the same school? (do/does)",
+    "answers": [
+      "do"
+    ],
+    "caseSensitive": false,
+    "explanation": "they: do.",
+    "errorTag": "questions.do-does",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.questions.p08",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.questions",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "___ Mia speak French? (do/does)",
+    "answers": [
+      "does"
+    ],
+    "caseSensitive": false,
+    "explanation": "Mia = she: does.",
+    "errorTag": "questions.do-does",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.questions.p09",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.questions",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Does your dog ___ a lot? (bark)",
+    "answers": [
+      "bark"
+    ],
+    "caseSensitive": false,
+    "explanation": "Nach does: Grundform ohne -s.",
+    "errorTag": "questions.verb",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.questions.p10",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.questions",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "___ old are you? (Wie)",
+    "answers": [
+      "how"
+    ],
+    "caseSensitive": false,
+    "explanation": "how old = wie alt.",
+    "errorTag": "questions.question-word",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.questions.p11",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.questions",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Does Ravi like cats? Yes, he ___.",
+    "options": [
+      "does",
+      "do",
+      "likes"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kurzantwort: Yes, he does.",
+    "errorTag": "questions.do-does",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.questions.p12",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.questions",
+    "difficulty": 3,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Wo arbeitet deine Mutter?",
+    "tokens": [
+      "Where",
+      "does",
+      "your",
+      "mum",
+      "work"
+    ],
+    "alternatives": [],
+    "explanation": "Fragewort, does, Person, Verb ohne -s.",
+    "errorTag": "questions.verb",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.questions.k01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.questions",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "___ Ben and Leo play tennis?",
+    "options": [
+      "Do",
+      "Does",
+      "Are"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ben und Leo = they: Do …?",
+    "errorTag": "questions.do-does",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.questions.k02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.questions",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Does she ___ milk?",
+    "options": [
+      "drink",
+      "drinks",
+      "drinking"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nach does: Grundform.",
+    "errorTag": "questions.verb",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.questions.k03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.questions",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "___ are you sad? Because my cat is ill.",
+    "options": [
+      "Why",
+      "Who",
+      "Where"
+    ],
+    "correctIndex": 0,
+    "explanation": "Die Antwort beginnt mit because: why.",
+    "errorTag": "questions.question-word",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.questions.k04",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.questions",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "___ your brother like computer games? (do/does)",
+    "answers": [
+      "does"
+    ],
+    "caseSensitive": false,
+    "explanation": "brother = he: does.",
+    "errorTag": "questions.do-does",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.questions.k05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.questions",
+    "difficulty": 1,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Do you ___ in a flat? (live)",
+    "answers": [
+      "live"
+    ],
+    "caseSensitive": false,
+    "explanation": "Nach do: Grundform.",
+    "errorTag": "questions.verb",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.questions.k06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.questions",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "___ many pets have you got? (Wie)",
+    "answers": [
+      "how"
+    ],
+    "caseSensitive": false,
+    "explanation": "how many = wie viele.",
+    "errorTag": "questions.question-word",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.questions.k07",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.questions",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Do your parents work at home? No, they ___.",
+    "options": [
+      "don't",
+      "doesn't",
+      "aren't"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kurzantwort zu they: No, they don't.",
+    "errorTag": "questions.do-does",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.questions.k08",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.questions",
+    "difficulty": 3,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Wann steht Aisha auf?",
+    "tokens": [
+      "When",
+      "does",
+      "Aisha",
+      "get",
+      "up"
+    ],
+    "alternatives": [],
+    "explanation": "Fragewort, does, Person, Verb ohne -s.",
+    "errorTag": "questions.verb",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.negations.p01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.negations",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "I ___ like spiders.",
+    "options": [
+      "don't",
+      "doesn't",
+      "not"
+    ],
+    "correctIndex": 0,
+    "explanation": "I: don't.",
+    "errorTag": "negation.do-does",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.negations.p02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.negations",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Leo ___ like spiders.",
+    "options": [
+      "don't",
+      "doesn't",
+      "isn't"
+    ],
+    "correctIndex": 1,
+    "explanation": "Leo = he: doesn't.",
+    "errorTag": "negation.do-does",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.negations.p03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.negations",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "She doesn't ___ TV in the morning.",
+    "options": [
+      "watch",
+      "watches",
+      "watching"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nach doesn't: Grundform.",
+    "errorTag": "negation.verb",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.negations.p04",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.negations",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "We ___ at home. We are at school.",
+    "options": [
+      "don't",
+      "aren't",
+      "doesn't"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bei be: aren't.",
+    "errorTag": "negation.be-can",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.negations.p05",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.negations",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "My cat ___ swim.",
+    "options": [
+      "can't",
+      "doesn't can",
+      "don't"
+    ],
+    "correctIndex": 0,
+    "explanation": "Bei can: can't. do brauchst du hier nicht.",
+    "errorTag": "negation.be-can",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.negations.p06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.negations",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "My friends ___ live near me. (nicht)",
+    "answers": [
+      "do not",
+      "don't"
+    ],
+    "caseSensitive": false,
+    "explanation": "friends = they: don't.",
+    "errorTag": "negation.do-does",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.negations.p07",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.negations",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Ravi ___ play the guitar. (nicht)",
+    "answers": [
+      "does not",
+      "doesn't"
+    ],
+    "caseSensitive": false,
+    "explanation": "Ravi = he: doesn't.",
+    "errorTag": "negation.do-does",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.negations.p08",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.negations",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Mia doesn't ___ sugar in her tea. (take)",
+    "answers": [
+      "take"
+    ],
+    "caseSensitive": false,
+    "explanation": "Nach doesn't: Grundform.",
+    "errorTag": "negation.verb",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.negations.p09",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.negations",
+    "difficulty": 3,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Ben doesn't ___ his homework on Sundays. (do)",
+    "answers": [
+      "do"
+    ],
+    "caseSensitive": false,
+    "explanation": "Nach doesn't: Grundform do, nicht does.",
+    "errorTag": "negation.verb",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.negations.p10",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.negations",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "The film ___ funny. (ist nicht)",
+    "answers": [
+      "is not",
+      "isn't"
+    ],
+    "caseSensitive": false,
+    "explanation": "Bei be: isn't.",
+    "errorTag": "negation.be-can",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.negations.p11",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.negations",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "I ___ swim very well. (kann nicht)",
+    "answers": [
+      "cannot",
+      "can't"
+    ],
+    "caseSensitive": false,
+    "explanation": "Bei can: can't oder cannot.",
+    "errorTag": "negation.be-can",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.negations.p12",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.negations",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Sie mag keine Tomaten.",
+    "tokens": [
+      "She",
+      "doesn't",
+      "like",
+      "tomatoes"
+    ],
+    "alternatives": [],
+    "explanation": "she: doesn't plus Grundform.",
+    "errorTag": "negation.verb",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.negations.k01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.negations",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "They ___ eat meat.",
+    "options": [
+      "don't",
+      "doesn't",
+      "not"
+    ],
+    "correctIndex": 0,
+    "explanation": "they: don't.",
+    "errorTag": "negation.do-does",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.negations.k02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.negations",
+    "difficulty": 1,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "My dad ___ drink coffee.",
+    "options": [
+      "don't",
+      "doesn't",
+      "isn't"
+    ],
+    "correctIndex": 1,
+    "explanation": "dad = he: doesn't.",
+    "errorTag": "negation.do-does",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.negations.k03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.negations",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Form für die Lücke.",
+    "prompt": "Noah doesn't ___ in Bremen.",
+    "options": [
+      "live",
+      "lives",
+      "living"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nach doesn't: Grundform.",
+    "errorTag": "negation.verb",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.negations.k04",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.negations",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Aisha ___ like horror films. (nicht)",
+    "answers": [
+      "does not",
+      "doesn't"
+    ],
+    "caseSensitive": false,
+    "explanation": "Aisha = she: doesn't.",
+    "errorTag": "negation.do-does",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.negations.k05",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.negations",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "Tom doesn't ___ the bus to school. (take)",
+    "answers": [
+      "take"
+    ],
+    "caseSensitive": false,
+    "explanation": "Nach doesn't: Grundform.",
+    "errorTag": "negation.verb",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.negations.k06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.negations",
+    "difficulty": 2,
+    "instruction": "Setze die richtige Form ein.",
+    "prompt": "The shops ___ open today. (sind nicht)",
+    "answers": [
+      "are not",
+      "aren't"
+    ],
+    "caseSensitive": false,
+    "explanation": "Bei be: aren't.",
+    "errorTag": "negation.be-can",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.negations.k07",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.negations",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Welcher Satz ist richtig?",
+    "options": [
+      "I not like maths.",
+      "I don't like maths.",
+      "I doesn't like maths."
+    ],
+    "correctIndex": 1,
+    "explanation": "I: don't plus Grundform.",
+    "errorTag": "negation.do-does",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.negations.k08",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.negations",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Mein Bruder kann nicht kochen.",
+    "tokens": [
+      "My",
+      "brother",
+      "can't",
+      "cook"
+    ],
+    "alternatives": [],
+    "explanation": "Bei can: can't plus Grundform, ohne do.",
+    "errorTag": "negation.be-can",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.word-order.p01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.word-order",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Welcher Satz ist richtig?",
+    "options": [
+      "Every day I read a book.",
+      "Every day read I a book.",
+      "Every day a book I read."
+    ],
+    "correctIndex": 0,
+    "explanation": "Auch nach einer Zeitangabe: Subjekt vor Verb.",
+    "errorTag": "word-order.svo",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.word-order.p02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.word-order",
+    "difficulty": 3,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Wo steht always richtig?",
+    "options": [
+      "I always am tired.",
+      "I am always tired.",
+      "Always I tired am."
+    ],
+    "correctIndex": 1,
+    "explanation": "Bei am, is, are steht always dahinter.",
+    "errorTag": "word-order.adverbs",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.word-order.p03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.word-order",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Welche Reihenfolge stimmt?",
+    "options": [
+      "We go to school at eight.",
+      "We go at eight to school.",
+      "At eight to school we go."
+    ],
+    "correctIndex": 0,
+    "explanation": "Ort vor Zeit: erst to school, dann at eight.",
+    "errorTag": "word-order.place-time",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.word-order.p04",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.word-order",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Wo steht often richtig?",
+    "options": [
+      "Leo often plays tennis.",
+      "Leo plays often tennis.",
+      "Often Leo tennis plays."
+    ],
+    "correctIndex": 0,
+    "explanation": "often steht vor dem Verb.",
+    "errorTag": "word-order.adverbs",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.word-order.p05",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.word-order",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Ich spiele Fußball im Park.",
+    "tokens": [
+      "I",
+      "play",
+      "football",
+      "in",
+      "the",
+      "park"
+    ],
+    "alternatives": [],
+    "explanation": "Subjekt, Verb, Objekt, dann der Ort.",
+    "errorTag": "word-order.svo",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.word-order.p06",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.word-order",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Am Samstag besucht Zara ihre Oma.",
+    "tokens": [
+      "On",
+      "Saturday",
+      "Zara",
+      "visits",
+      "her",
+      "gran"
+    ],
+    "alternatives": [
+      "Zara visits her gran on Saturday"
+    ],
+    "explanation": "Auch nach On Saturday steht das Subjekt vor dem Verb.",
+    "errorTag": "word-order.svo",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.word-order.p07",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.word-order",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Wir sind immer glücklich.",
+    "tokens": [
+      "We",
+      "are",
+      "always",
+      "happy"
+    ],
+    "alternatives": [],
+    "explanation": "always steht hinter are.",
+    "errorTag": "word-order.adverbs",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.word-order.p08",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.word-order",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Ben trinkt nie Cola.",
+    "tokens": [
+      "Ben",
+      "never",
+      "drinks",
+      "cola"
+    ],
+    "alternatives": [],
+    "explanation": "never steht vor dem Verb.",
+    "errorTag": "word-order.adverbs",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.word-order.p09",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.word-order",
+    "difficulty": 3,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Sie trifft ihre Freunde um vier im Park.",
+    "tokens": [
+      "She",
+      "meets",
+      "her",
+      "friends",
+      "in",
+      "the",
+      "park",
+      "at",
+      "four"
+    ],
+    "alternatives": [
+      "At four she meets her friends in the park"
+    ],
+    "explanation": "Ort vor Zeit: erst in the park, dann at four.",
+    "errorTag": "word-order.place-time",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.word-order.p10",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.word-order",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Mein Vater kocht jeden Abend Abendessen.",
+    "tokens": [
+      "My",
+      "dad",
+      "cooks",
+      "dinner",
+      "every",
+      "evening"
+    ],
+    "alternatives": [
+      "Every evening my dad cooks dinner"
+    ],
+    "explanation": "Subjekt, Verb, Objekt, dann die Zeit.",
+    "errorTag": "word-order.svo",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.word-order.p11",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.word-order",
+    "difficulty": 2,
+    "instruction": "Setze die Wörter in der richtigen Reihenfolge ein.",
+    "prompt": "I ___ my bike to school. (always, ride)",
+    "answers": [
+      "always ride"
+    ],
+    "caseSensitive": false,
+    "explanation": "always steht vor dem Verb.",
+    "errorTag": "word-order.adverbs",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.word-order.p12",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.word-order",
+    "difficulty": 3,
+    "instruction": "Setze die Wörter in der richtigen Reihenfolge ein.",
+    "prompt": "Lucy ___ late. (is, never)",
+    "answers": [
+      "is never"
+    ],
+    "caseSensitive": false,
+    "explanation": "never steht hinter is.",
+    "errorTag": "word-order.adverbs",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.word-order.k01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.word-order",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Welcher Satz stimmt?",
+    "options": [
+      "In the evening I watch TV.",
+      "In the evening watch I TV.",
+      "In the evening I TV watch."
+    ],
+    "correctIndex": 0,
+    "explanation": "Subjekt vor Verb, Objekt danach.",
+    "errorTag": "word-order.svo",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.word-order.k02",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.word-order",
+    "difficulty": 3,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Wo steht usually richtig?",
+    "options": [
+      "She usually is at home.",
+      "She is usually at home.",
+      "Usually she at home is."
+    ],
+    "correctIndex": 1,
+    "explanation": "Bei am, is, are steht usually dahinter.",
+    "errorTag": "word-order.adverbs",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.word-order.k03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.word-order",
+    "difficulty": 2,
+    "instruction": "Wähle die richtige Antwort.",
+    "prompt": "Welche Reihenfolge ist richtig?",
+    "options": [
+      "I meet my friends at the station at three.",
+      "I meet my friends at three at the station.",
+      "At three I my friends meet at the station."
+    ],
+    "correctIndex": 0,
+    "explanation": "Ort vor Zeit: erst at the station, dann at three.",
+    "errorTag": "word-order.place-time",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.word-order.k04",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.word-order",
+    "difficulty": 3,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Ich lese abends Bücher im Bett.",
+    "tokens": [
+      "I",
+      "read",
+      "books",
+      "in",
+      "bed",
+      "in",
+      "the",
+      "evening"
+    ],
+    "alternatives": [
+      "In the evening I read books in bed"
+    ],
+    "explanation": "Ort vor Zeit: erst in bed, dann in the evening.",
+    "errorTag": "word-order.place-time",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.word-order.k05",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.word-order",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Mia hilft oft ihrer Mutter.",
+    "tokens": [
+      "Mia",
+      "often",
+      "helps",
+      "her",
+      "mum"
+    ],
+    "alternatives": [],
+    "explanation": "often steht vor dem Verb.",
+    "errorTag": "word-order.adverbs",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.word-order.k06",
+    "type": "order",
+    "competency": "grammar",
+    "topic": "grammar.word-order",
+    "difficulty": 2,
+    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+    "prompt": "Nach der Schule spielen wir Fußball.",
+    "tokens": [
+      "After",
+      "school",
+      "we",
+      "play",
+      "football"
+    ],
+    "alternatives": [
+      "We play football after school"
+    ],
+    "explanation": "Subjekt vor Verb, auch nach After school.",
+    "errorTag": "word-order.svo",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.word-order.k07",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.word-order",
+    "difficulty": 2,
+    "instruction": "Setze die Wörter in der richtigen Reihenfolge ein.",
+    "prompt": "My cat ___ on my bed. (sleeps, always)",
+    "answers": [
+      "always sleeps"
+    ],
+    "caseSensitive": false,
+    "explanation": "always steht vor dem Verb.",
+    "errorTag": "word-order.adverbs",
+    "status": "confirmed"
+  },
+  {
+    "id": "g5.word-order.k08",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.word-order",
+    "difficulty": 3,
+    "instruction": "Setze die Wörter in der richtigen Reihenfolge ein.",
+    "prompt": "They ___ tired after PE. (are, often)",
+    "answers": [
+      "are often"
+    ],
+    "caseSensitive": false,
+    "explanation": "often steht hinter are.",
+    "errorTag": "word-order.adverbs",
+    "status": "confirmed"
+  }
+]

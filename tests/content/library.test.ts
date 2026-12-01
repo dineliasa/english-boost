@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { loadLibrary } from '@/content/library'
 import { PLACEMENT_AREAS } from '@/content/schema'
-import { TOPICS } from '@/content/topics'
+import { TOPICS, type TopicInfo } from '@/content/topics'
 import { checkOrder, checkText } from '@/engine/answer'
 import { expand } from '@/content/expand'
 
@@ -97,5 +97,34 @@ describe('Vokabeln', () => {
   it('jede Vokabel besteht ihre eigene Prüfung in allen Schreibweisen', async () => {
     const { checkVocabEnglish } = await import('@/engine/vocab')
     for (const v of lib.vocabulary) for (const a of [v.en, ...v.enAlternatives]) expect(checkVocabEnglish(a, v).verdict, `${v.id}: ${a}`).toBe('correct')
+  })
+})
+
+describe('Grammatikmodule', () => {
+  const byId = new Map(lib.exercises.map((e) => [e.id, e]))
+  it.each(lib.grammar.map((m) => [m.id, m] as const))('%s: 12 Übungen, 8 Kontrollfragen, sauber zugeordnet', (_, m) => {
+    expect(m.practice).toHaveLength(12)
+    expect(m.check).toHaveLength(8)
+    expect(m.practice.filter((id) => m.check.includes(id)), 'Übung und Kontrolle überschneiden sich').toEqual([])
+    const topic = (TOPICS as Record<string, TopicInfo>)[m.topic]
+    expect(topic, `${m.id}: Thema ${m.topic} fehlt`).toBeDefined()
+    expect(topic!.grade, `${m.id}: Klasse von Thema und Modul`).toBe(m.grade)
+    const prompts = new Set<string>()
+    for (const id of [...m.practice, ...m.check]) {
+      const e = byId.get(id)!
+      expect(e.competency, id).toBe('grammar')
+      expect(e.topic, `${id}: Thema wie Modul`).toBe(m.topic)
+      expect(e.errorTag && m.errorTags[e.errorTag], `${id}: Fehlerart ${e.errorTag} ohne Label`).toBeTruthy()
+      expect(prompts.has(e.prompt), `${id}: Aufgabe doppelt im Modul`).toBe(false)
+      prompts.add(e.prompt)
+    }
+  })
+  it('Reihenfolge je Klasse ist eindeutig', () => {
+    const keys = lib.grammar.map((m) => `${m.grade}.${m.order}`)
+    expect(keys.filter((k, i) => keys.indexOf(k) !== i)).toEqual([])
+  })
+  it('Klasse 5 hat alle Wiederholungsthemen', () => {
+    const g5 = Object.entries(TOPICS as Record<string, TopicInfo>).filter(([k, t]) => k.startsWith('grammar.') && t.grade === 5).map(([k]) => k)
+    expect(lib.grammar.filter((m) => m.grade === 5).map((m) => m.topic).sort()).toEqual(g5.sort())
   })
 })

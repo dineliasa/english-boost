@@ -114,13 +114,26 @@ export const ExplanationBlock = z.discriminatedUnion('kind', [
   z.object({ kind: z.literal('warning'), de: z.string() }),
 ])
 
+/** Klassenstufe 5 bis 8 */
+export const Grade = z.number().int().min(5).max(8)
+export type Grade = z.infer<typeof Grade>
+
 export const GrammarModule = z.object({
   id,
+  /** Englischer Fachbegriff, z. B. "Simple Present" */
   title: z.string(),
+  /** Deutscher Titel für die Oberfläche */
   titleDe: z.string(),
+  /** Reihenfolge innerhalb der Klassenstufe */
   order: z.number().int(),
-  group: z.enum(['review', 'year6', 'extra']),
+  /** Klasse, in der das Thema im Unterricht drankommt */
+  grade: Grade,
+  /** Unit im Schulbuch dieser Klasse, falls bekannt. Ohne Unit gilt: ganzes Schuljahr. */
   unit: Unit.optional(),
+  /** Thema aus TOPICS, dem alle Aufgaben des Moduls zugeordnet sind */
+  topic: z.string().min(1),
+  /** Deutsche Namen der Fehlerarten (errorTag der Aufgaben), für die Auswertung der Lernkontrolle */
+  errorTags: z.record(z.string(), z.string().min(1)),
   status: ContentStatus,
   summary: z.string(),
   explanation: z.array(ExplanationBlock).min(1),

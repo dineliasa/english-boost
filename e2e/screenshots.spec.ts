@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test'
-import { answerCurrent, createProfile, loadExercises } from './helpers'
+import { answerCurrent, createProfile, fillCurrent, loadExercises } from './helpers'
 
 /** Erzeugt Screenshots für die Doku. Nur bei SCREENSHOTS=1. */
 const dir = process.env.SCREENSHOT_DIR ?? 'docs/screenshots'
@@ -44,4 +44,24 @@ test('Screenshots', async ({ page }, info) => {
   await page.screenshot({ path: `${dir}/${p}-32-vokabel-feedback.png` })
   await page.goto('/#/vokabeln/thema/vocab.school')
   await page.screenshot({ path: `${dir}/${p}-33-vokabel-thema.png` })
+
+  await page.goto('/#/grammatik')
+  await page.screenshot({ path: `${dir}/${p}-40-grammatik.png`, fullPage: true })
+  await page.goto('/#/grammatik/g5.simple-present')
+  await page.screenshot({ path: `${dir}/${p}-41-grammatik-modul.png`, fullPage: true })
+  await page.goto('/#/grammatik/g5.simple-present/ueben')
+  await page.screenshot({ path: `${dir}/${p}-42-grammatik-frage.png` })
+  await answerCurrent(page, lib, false)
+  await page.screenshot({ path: `${dir}/${p}-43-grammatik-feedback.png` })
+  await page.goto('/#/grammatik/g5.word-order/kontrolle')
+  for (let i = 1; i <= 8; i++) {
+    const form = page.locator('form[data-exercise-id]')
+    const id = await form.getAttribute('data-exercise-id')
+    await fillCurrent(page, lib, i % 3 !== 0)
+    if (i === 4) await page.screenshot({ path: `${dir}/${p}-44-grammatik-kontrolle.png` })
+    await page.getByRole('button', { name: i === 8 ? 'Abgeben' : 'Weiter' }).click()
+    if (i < 8) await expect(form).not.toHaveAttribute('data-exercise-id', id!)
+  }
+  await expect(page.getByRole('heading', { name: 'Noch nicht ganz' })).toBeVisible()
+  await page.screenshot({ path: `${dir}/${p}-45-grammatik-ergebnis.png`, fullPage: true })
 })

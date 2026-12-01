@@ -25,13 +25,23 @@ interface Props {
   promptAddon?: ReactNode
   /** Zusatz in der Rückmeldung, z. B. Beispielsatz */
   feedbackAddon?: ReactNode
+  /**
+   * Lernkontrolle: keine Rückmeldung nach der Antwort. Nach dem Speichern geht es direkt weiter (onNext),
+   * die Auflösung kommt gesammelt am Ende.
+   */
+  deferFeedback?: boolean
+  /**
+   * „Fast richtig“ bei einem Tippfehler erlauben. In der Grammatik aus, weil dort ein Buchstabe
+   * oft der eigentliche Fehler ist (play statt plays) und kein Schreibfehler.
+   */
+  allowAlmost?: boolean
 }
 
 /**
  * Zeigt genau eine Aufgabe: Eingabe → „Antwort prüfen“ → Rückmeldung mit Erklärung → „Weiter“.
  * Unterstützt Auswahl, Texteingabe und Satzbau. Bewertung ausschließlich über src/engine/answer.
  */
-export function ExercisePlayer({ exercise, onAnswered, onNext, nextLabel = 'Weiter', promptLang, promptAddon, feedbackAddon }: Props) {
+export function ExercisePlayer({ exercise, onAnswered, onNext, nextLabel = 'Weiter', promptLang, promptAddon, feedbackAddon, deferFeedback = false, allowAlmost = true }: Props) {
   const startedAt = useRef(Date.now())
   const [result, setResult] = useState<{ verdict: Verdict; solution: string; given: string } | null>(null)
   const [busy, setBusy] = useState(false)
@@ -63,7 +73,7 @@ export function ExercisePlayer({ exercise, onAnswered, onNext, nextLabel = 'Weit
       given = exercise.options[choice!]!
       solution = exercise.options[exercise.correctIndex]!
     } else if (exercise.type === 'text') {
-      const r = checkText(text, exercise.answers, { caseSensitive: exercise.caseSensitive })
+      const r = checkText(text, exercise.answers, { caseSensitive: exercise.caseSensitive, allowAlmost })
       verdict = r.verdict
       given = text.trim()
       solution = verdict === 'correct' ? given : (exercise.bookForm ?? (r.verdict === 'almost' ? r.closest : exercise.answers[0]!))
@@ -76,6 +86,10 @@ export function ExercisePlayer({ exercise, onAnswered, onNext, nextLabel = 'Weit
     setBusy(true)
     try {
       await onAnswered({ answer: given, verdict, durationMs: Date.now() - startedAt.current })
+      if (deferFeedback) {
+        onNext()
+        return
+      }
       setResult({ verdict, solution, given })
     } finally {
       setBusy(false)
@@ -111,8 +125,9 @@ export function ExercisePlayer({ exercise, onAnswered, onNext, nextLabel = 'Weit
               <span key={i}>
                 {p}
                 {i < parts.length - 1 && (
-                  <span className="mx-1 inline-block min-w-16 border-b-4 border-line-brand align-baseline" aria-label="Lücke">
-                    &nbsp;
+                  <span className="mx-1 inline-block min-w-16 border-b-4 border-line-brand align-baseline">
+                    <span className="sr-only" lang="de">Lücke</span>
+                    <span aria-hidden>&nbsp;</span>
                   </span>
                 )}
               </span>
@@ -243,7 +258,7 @@ export function ExercisePlayer({ exercise, onAnswered, onNext, nextLabel = 'Weit
         </div>
         {!result ? (
           <Button type="submit" size="lg" block disabled={!ready || busy}>
-            Antwort prüfen
+            {deferFeedback ? nextLabel : 'Antwort prüfen'}
           </Button>
         ) : (
           <>
