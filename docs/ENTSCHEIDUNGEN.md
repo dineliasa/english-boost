@@ -19,7 +19,7 @@ Eine echte Korrektur freier Texte ist ohne KI nicht möglich. Geführte Schreiba
 
 ## 004 Inhalte an Green Line 2 ausgerichtet
 **Entscheidung:** Themenreihenfolge nach Green Line 2 (Bundesausgabe ab 2014), Klasse 6.
-**Bestätigt durch Material der Familie:** Simple Past (inkl. Fragen, who/what ohne did), Past Progressive,
+**Bestätigt durch Schulmaterial:** Simple Past (inkl. Fragen, who/what ohne did), Past Progressive,
 Steigerung von Adjektiven, Vergleich (than, as … as), Adverbien der Art und Weise.
 **Nicht bestätigt (status provisional):** Grammatik der Units 4 und 5 (Present Perfect, Modalverben, if-Sätze).
 **Urheberrecht:** Nur Themen und Regeln übernommen, keine Texte oder Beispielsätze.
