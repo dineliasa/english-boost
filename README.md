@@ -70,3 +70,7 @@ Hauptverzeichnis, vor dem Build `BASE_PATH=/unterordner/` setzen.
 - [Designsystem](DESIGN.md)
 - [Entscheidungen](docs/ENTSCHEIDUNGEN.md)
 - [Aufgabenbibliothek](src/content/README.md)
+
+## Hinweis
+
+Green Line ist eine Marke der Ernst Klett Verlag GmbH. English Boost ist ein privates Lernprojekt und hat keine Verbindung zu Klett. Aus dem Lehrwerk stammen nur Themen und Reihenfolge, alle Aufgaben und Beispielsätze sind selbst geschrieben.

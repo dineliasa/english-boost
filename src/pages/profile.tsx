@@ -35,6 +35,9 @@ export function ProfilePage() {
           <Button size="lg" variant="ghost" onClick={() => navigate(-1)}>Abbrechen</Button>
         </div>
       </form>
+      <p className="mt-10 text-caption text-fg-muted">
+        Green Line ist eine Marke der Ernst Klett Verlag GmbH. English Boost ist ein privates Lernprojekt und hat keine Verbindung zu Klett.
+      </p>
     </>
   )
 }
