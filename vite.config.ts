@@ -48,5 +48,7 @@ export default defineConfig({
     environment: 'jsdom',
     setupFiles: ['tests/setup.ts'],
     include: ['tests/**/*.test.{ts,tsx}'],
+    // Inhaltstests prüfen alle Vokabeln und Aufgaben, auf GitHub Actions dauert das länger als 5 s
+    testTimeout: 30_000,
   },
 })
