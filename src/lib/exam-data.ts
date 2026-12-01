@@ -30,6 +30,8 @@ export interface ExamState {
   probe?: ProbeResult
   submissions: WritingSubmission[]
   vocabSessions: LearningSession[]
+  /** Beendete Lese-Einheiten (refId = Lesetext-ID) */
+  readingSessions: LearningSession[]
 }
 
 /** Probearbeit-Ergebnis (letzte beendete Runde), Schreib-Abgaben und Vokabel-Einheiten zur Arbeit. Alles live aus der Datenbank. */
@@ -54,7 +56,8 @@ export function useExamState(exam: Exam): ExamState | undefined {
     }
     const submissions = (await db.writing.where('taskId').equals(exam.writingTaskId).toArray()).sort((a, b) => b.createdAt - a.createdAt)
     const vocabSessions = sessions.filter((s) => s.kind === 'vocabulary' && s.refId?.startsWith('unit:') && s.endedAt)
-    return { probe, submissions, vocabSessions }
+    const readingSessions = sessions.filter((s) => s.kind === 'reading' && s.endedAt)
+    return { probe, submissions, vocabSessions, readingSessions }
   }, [exam.id])
 }
 
@@ -73,6 +76,8 @@ export function useStepDone(exam: Exam) {
           return !!state.probe
         case 'writing':
           return state.submissions.length > 0
+        case 'reading':
+          return state.readingSessions.some((s) => s.refId === step.text)
         case 'vocab': {
           // Vokabel-Einheit zu genau diesen Units, beendet an diesem Plan-Tag oder später
           const ref = vocabRef(step.units ?? [])

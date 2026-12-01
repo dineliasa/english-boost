@@ -106,3 +106,7 @@ Am Ende gibt es die Auflösung und eine Auswertung nach Fehlerart.
 ## 024 Üben zeigt vorerst die Klassenarbeit
 **Entscheidung:** Solange eine Arbeit läuft, stehen unter „Üben“ Probearbeit, Schreibaufgabe und Vokabeln der Arbeit, dazu der Link zum Lernplan. Ohne Arbeit bleibt nur der Hinweis, dass Lesen und Hören noch kommen.
 **Grund:** Dionysos (01.12.2026): „Üben ist nicht drin“. Der Reiter war bis Phase 7 leer, obwohl es mit Probearbeit und Schreibaufgabe schon echte Übungen gibt.
+
+## 025 Lernpaket nach Mail der Lehrerin, Lesetexte zur Arbeit
+**Entscheidung:** Die Arbeit am 04.12. folgt der Mail der Lehrerin (01.12.2026): Hören, Lesen, Schreiben, Grammatik mit Relativpronomen, Relativsätzen, Contact clauses und Past Progressive mit Simple Past. Steigerung fliegt aus Plan und Probearbeit (4 Aufgaben ersetzt durch 3 Contact clauses und 1 Past Progressive mit Simple Past). Neu sind zwei eigene Lesetexte mit je 8 Fragen unter `/arbeit/lesen/:id`, mit sofortiger Rückmeldung und Haken im Plan (Session-Art `reading`). Hören bleibt Phase 7, weil die Sprachausgabe auf dem iPhone ungetestet ist.
+**Grund:** Die Mail nennt die Teile der Arbeit genau. Lesen lässt sich mit vorhandenen Bausteinen (ReadingText, ExercisePlayer) schnell und sicher bauen.

@@ -1,6 +1,6 @@
 import { expect, test, type Page } from '@playwright/test'
 import { readFileSync } from 'node:fs'
-import { createProfile, expectNoA11yViolations, fillCurrent, loadExercises } from './helpers'
+import { answerCurrent, createProfile, expectNoA11yViolations, fillCurrent, loadExercises } from './helpers'
 import type { VocabularyItem } from '../src/content/schema'
 
 const lib = loadExercises()
@@ -121,7 +121,8 @@ test('Klassenarbeit: Üben zeigt Probearbeit, Schreibaufgabe und Vokabeln', asyn
   await expect(card.getByRole('link', { name: /Probearbeit.*30 Aufgaben/ })).toBeVisible()
   await expect(card.getByRole('link', { name: /Schreibaufgabe: My adventure weekend/ })).toBeVisible()
   await expect(card.getByRole('link', { name: /Vokabeln Unit 1 und 2/ })).toBeVisible()
-  await expect(page.getByText('Lesen und Hören kommen noch.')).toBeVisible()
+  await expect(card.getByRole('link', { name: /Lesen: A new girl in our class/ })).toBeVisible()
+  await expect(page.getByText('Hören kommt noch.')).toBeVisible()
   await expectNoA11yViolations(page)
   await card.getByRole('link', { name: /Probearbeit/ }).click()
   await expect(page).toHaveURL(/#\/arbeit\/probe$/)
@@ -132,4 +133,22 @@ test('Klassenarbeit: Üben zeigt Probearbeit, Schreibaufgabe und Vokabeln', asyn
   await page.reload()
   await expect(page.getByText('Lesen und Hören kommen noch.')).toBeVisible()
   await expect(page.getByText('Für die Arbeit üben')).toHaveCount(0)
+})
+
+test('Klassenarbeit: Lesetext mit Fragen, danach Haken im Plan', async ({ page }) => {
+  await page.clock.setFixedTime(WED)
+  await createProfile(page)
+  await page.goto('/#/arbeit/lesen/ka1lesen.t1')
+  await expect(page.getByRole('heading', { name: 'A new girl in our class' })).toBeVisible()
+  await expectNoA11yViolations(page)
+  for (let i = 0; i < 8; i++) {
+    await answerCurrent(page, lib, i !== 2)
+    await page.getByRole('button', { name: /Nächste Frage|Fertig/ }).click()
+  }
+  await expect(page.getByRole('heading', { name: 'Geschafft!' })).toBeVisible()
+  await expect(page.getByText('7 von 8 richtig.', { exact: false })).toBeVisible()
+  await expectNoA11yViolations(page)
+  await page.getByRole('link', { name: /Fertig/ }).click()
+  await expect(page).toHaveURL(/#\/arbeit$/)
+  await expect(page.getByRole('link', { name: /Lesen: A new girl in our class/ })).toContainText('Erledigt')
 })

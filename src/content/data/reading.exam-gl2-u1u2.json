@@ -1,0 +1,81 @@
+[
+  {
+    "id": "ka1lesen.t1",
+    "title": "A new girl in our class",
+    "level": 2,
+    "topic": "reading.detail",
+    "unit": 1,
+    "body": [
+      "Last Monday something exciting happened at our school. We were sitting in our classroom and Mr Clark was writing the new words on the board when someone knocked at the door. A girl with long red hair came in. “This is Holly,” said Mr Clark. “She's the girl who moved here from Scotland last week.”",
+      "Holly sat down next to me. At first she was very quiet. In the break I was eating my sandwich while my friends were playing football. Holly was standing alone near the gate, so I went over and asked her a question. “What do you like doing?” She smiled. “I love climbing. My dad is a teacher who works at a climbing centre.”",
+      "On Saturday we went to the climbing centre together. Holly's dad showed us the wall which the children use. It was really high! While I was climbing, I looked down and felt a bit scared, but Holly helped me. Now she's one of the friends I trust most."
+    ],
+    "glossary": [
+      {
+        "en": "to knock",
+        "de": "klopfen"
+      },
+      {
+        "en": "gate",
+        "de": "Tor"
+      },
+      {
+        "en": "climbing centre",
+        "de": "Kletterhalle"
+      }
+    ],
+    "questions": [
+      "ka1lesen.t1.q1",
+      "ka1lesen.t1.q2",
+      "ka1lesen.t1.q3",
+      "ka1lesen.t1.q4",
+      "ka1lesen.t1.q5",
+      "ka1lesen.t1.q6",
+      "ka1lesen.t1.q7",
+      "ka1lesen.t1.q8"
+    ],
+    "audio": "tts"
+  },
+  {
+    "id": "ka1lesen.t2",
+    "title": "A wet weekend in Wales",
+    "level": 2,
+    "topic": "reading.detail",
+    "unit": 2,
+    "body": [
+      "In October my family spent a weekend in a small cottage in Wales. The cottage, which was next to a lake, belonged to my aunt.",
+      "On Saturday morning the sun was shining, so we went on a long walk up a hill. My little brother Ben, who never likes walking, complained the whole time. While we were having a picnic at the top, dark clouds came over the hill. Suddenly it started to rain. We ran back down, but we got very wet.",
+      "In the afternoon we were drying our clothes in front of the fire when my aunt came in with a big surprise: a canoe! “Look, the rain is over,” she said. “Who wants to go out on the lake?” Ben was the first person who jumped into the canoe. We paddled for an hour and saw two swans.",
+      "It was the best weekend I can remember, even with all that rain."
+    ],
+    "glossary": [
+      {
+        "en": "cottage",
+        "de": "kleines Ferienhaus"
+      },
+      {
+        "en": "to belong to",
+        "de": "gehören"
+      },
+      {
+        "en": "to paddle",
+        "de": "paddeln"
+      },
+      {
+        "en": "swan",
+        "de": "Schwan"
+      }
+    ],
+    "questions": [
+      "ka1lesen.t2.q1",
+      "ka1lesen.t2.q2",
+      "ka1lesen.t2.q3",
+      "ka1lesen.t2.q4",
+      "ka1lesen.t2.q5",
+      "ka1lesen.t2.q6",
+      "ka1lesen.t2.q7",
+      "ka1lesen.t2.q8"
+    ],
+    "audio": "tts"
+  }
+]

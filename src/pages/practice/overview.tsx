@@ -2,14 +2,14 @@ import { ArrowRight, Construction } from 'lucide-react'
 import { Link } from 'react-router'
 import { PageHeader } from '@/components/layout/page-header'
 import { Card, CardTitle } from '@/components/ui/card'
-import { activeExam, type Exam } from '@/content/exams'
+import { activeExam, readTo, type Exam } from '@/content/exams'
 import { library } from '@/content/library'
 import { useExamState } from '@/lib/exam-data'
 import { examDateLabel } from '@/pages/exam/overview'
 
 /**
  * Üben: Solange eine Klassenarbeit läuft, stehen hier Probearbeit, Schreibaufgabe und Vokabeln dazu.
- * Lesen und Hören folgen in Phase 7 (ADR 024).
+ * Lesetexte zur Arbeit gibt es schon (ADR 025), Hören folgt in Phase 7 (ADR 024).
  */
 export function PracticePage() {
   const active = activeExam(Date.now())
@@ -21,7 +21,7 @@ export function PracticePage() {
         <Card className="flex items-start gap-4">
           <Construction className="mt-0.5 size-6 shrink-0 text-fg-muted" aria-hidden />
           <div>
-            <p className="font-semibold">Lesen und Hören kommen noch.</p>
+            <p className="font-semibold">{active ? 'Hören kommt noch.' : 'Lesen und Hören kommen noch.'}</p>
             <p className="text-small text-fg-muted">Geplant für Phase 7.</p>
           </div>
         </Card>
@@ -44,6 +44,10 @@ function ExamPractice({ exam }: { exam: Exam }) {
       to: '/arbeit/schreiben',
       hint: state?.submissions.length ? 'Schon abgegeben, du kannst weiter schreiben' : task ? `${task.minWords} bis ${task.maxWords} Wörter, etwa 20 Min.` : 'etwa 20 Min.',
     },
+    ...exam.readingTexts.flatMap((id) => {
+      const text = library.reading.find((t) => t.id === id)
+      return text ? [{ label: `Lesen: ${text.title}`, to: `${readTo(id)}?zurueck=ueben`, hint: `${text.questions.length} Fragen, etwa 10 Min.` }] : []
+    }),
     {
       label: `Vokabeln Unit ${exam.units.join(' und ')}`,
       to: `/vokabeln/lernen?unit=${exam.units.join(',')}&zurueck=arbeit`,

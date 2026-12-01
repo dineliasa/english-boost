@@ -10,10 +10,11 @@ import type { Exercise } from './schema'
 export interface ExamStep {
   label: string
   to: string
-  kind: 'vocab' | 'grammar' | 'probe' | 'writing'
-  /** Units (Vokabeln) oder Modul-ID (Grammatik) für den Erledigt-Haken */
+  kind: 'vocab' | 'grammar' | 'probe' | 'writing' | 'reading'
+  /** Units (Vokabeln), Modul-ID (Grammatik) oder Lesetext-ID für den Erledigt-Haken */
   units?: number[]
   module?: string
+  text?: string
   /** Geschätzte Minuten */
   minutes: number
 }
@@ -48,12 +49,15 @@ export interface Exam {
   sections: ExamSection[]
   probePrefix: string
   writingTaskId: string
+  /** Lesetexte zur Arbeit (IDs aus reading) */
+  readingTexts: string[]
   plan: ExamDay[]
   showFromDays: number
   afterDays: number
 }
 
 const vocabTo = (units: number[]) => `/vokabeln/lernen?unit=${units.join(',')}&zurueck=arbeit`
+export const readTo = (textId: string) => `/arbeit/lesen/${textId}`
 const topicIn = (...topics: string[]) => (e: Exercise) => topics.includes(e.topic)
 
 export const EXAMS: Exam[] = [
@@ -61,18 +65,20 @@ export const EXAMS: Exam[] = [
     id: 'ka-2026-12-04',
     date: '2026-12-04',
     title: 'Englischarbeit Unit 1 und 2',
-    focusDe: 'Vokabeln Unit 1 und 2. Grammatik: Simple Past, Steigerung, Relativsätze, Past Progressive.',
+    focusDe: 'Hören, Lesen, Schreiben und Grammatik: Relativpronomen, Relativsätze, Contact clauses, Past Progressive mit Simple Past. Dazu Vokabeln Unit 1 und 2.',
     units: [1, 2],
-    grammar: ['g6.simple-past', 'g6.simple-past-questions', 'g6.comparison', 'g6.relative-clauses', 'g6.past-progressive'],
+    // Laut Mail der Lehrerin (01.12.2026), Steigerung kommt nicht dran
+    grammar: ['g6.relative-clauses', 'g6.contact-clauses', 'g6.past-progressive', 'g6.simple-past', 'g6.simple-past-questions'],
     sections: [
       { id: 'vocab', label: 'Wortschatz', match: (e) => e.competency === 'vocabulary', practiceTo: vocabTo([1, 2]) },
       { id: 'past', label: 'Simple Past', match: topicIn('grammar.simple-past', 'grammar.simple-past-questions'), practiceTo: '/grammatik/g6.simple-past' },
-      { id: 'comparison', label: 'Steigerung', match: topicIn('grammar.comparison'), practiceTo: '/grammatik/g6.comparison' },
-      { id: 'relative', label: 'Relativsätze', match: topicIn('grammar.relative-clauses', 'grammar.contact-clauses'), practiceTo: '/grammatik/g6.relative-clauses' },
+      { id: 'relative', label: 'Relativsätze', match: topicIn('grammar.relative-clauses'), practiceTo: '/grammatik/g6.relative-clauses' },
+      { id: 'contact', label: 'Contact clauses', match: topicIn('grammar.contact-clauses'), practiceTo: '/grammatik/g6.contact-clauses' },
       { id: 'past-prog', label: 'Past Progressive', match: topicIn('grammar.past-progressive'), practiceTo: '/grammatik/g6.past-progressive' },
     ],
     probePrefix: 'ka1.',
     writingTaskId: 'ka1.writing',
+    readingTexts: ['ka1lesen.t1', 'ka1lesen.t2'],
     plan: [
       {
         date: '2026-12-01',
@@ -88,7 +94,7 @@ export const EXAMS: Exam[] = [
         title: 'Probearbeit',
         steps: [
           { label: 'Vokabeln Unit 2', to: vocabTo([2]), kind: 'vocab', units: [2], minutes: 10 },
-          { label: 'Steigerung und Vergleich', to: '/grammatik/g6.comparison', kind: 'grammar', module: 'g6.comparison', minutes: 10 },
+          { label: 'Relativsätze mit who, which, that, whose', to: '/grammatik/g6.relative-clauses', kind: 'grammar', module: 'g6.relative-clauses', minutes: 10 },
           { label: 'Probearbeit schreiben', to: '/arbeit/probe', kind: 'probe', minutes: 30 },
         ],
         note: 'Die Probearbeit zeigt dir, was schon sitzt. Was noch hakt, übst du morgen.',
@@ -97,10 +103,11 @@ export const EXAMS: Exam[] = [
         date: '2026-12-03',
         title: 'Lücken schließen',
         steps: [
-          { label: 'Relativsätze', to: '/grammatik/g6.relative-clauses', kind: 'grammar', module: 'g6.relative-clauses', minutes: 10 },
-          { label: 'Past Progressive', to: '/grammatik/g6.past-progressive', kind: 'grammar', module: 'g6.past-progressive', minutes: 10 },
+          { label: 'Contact clauses (ohne who, which, that)', to: '/grammatik/g6.contact-clauses', kind: 'grammar', module: 'g6.contact-clauses', minutes: 10 },
+          { label: 'Past Progressive und Simple Past', to: '/grammatik/g6.past-progressive', kind: 'grammar', module: 'g6.past-progressive', minutes: 10 },
+          { label: 'Lesen: A new girl in our class', to: readTo('ka1lesen.t1'), kind: 'reading', text: 'ka1lesen.t1', minutes: 10 },
+          { label: 'Lesen: A wet weekend in Wales', to: readTo('ka1lesen.t2'), kind: 'reading', text: 'ka1lesen.t2', minutes: 10 },
           { label: 'Schreibaufgabe: Abenteuer-Wochenende', to: '/arbeit/schreiben', kind: 'writing', minutes: 20 },
-          { label: 'Vokabeln Unit 1 und 2 wiederholen', to: vocabTo([1, 2]), kind: 'vocab', units: [1, 2], minutes: 10 },
         ],
       },
       {

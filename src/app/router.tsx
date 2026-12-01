@@ -10,6 +10,7 @@ import { PlacementResultPage } from '@/pages/placement/result'
 import { PlacementRunPage } from '@/pages/placement/run'
 import { Placeholder } from '@/pages/placeholder'
 import { PracticePage } from '@/pages/practice/overview'
+import { ExamReadingPage } from '@/pages/exam/reading'
 import { ProfilePage } from '@/pages/profile'
 import { WelcomePage } from '@/pages/welcome'
 import { GrammarModulePage } from '@/pages/grammar/module'
@@ -33,6 +34,7 @@ export const router = createHashRouter([
       { path: 'einstufung/test', element: <PlacementRunPage /> },
       { path: 'vokabeln/lernen', element: <VocabularySessionPage /> },
       { path: 'arbeit/probe', element: <ExamProbePage /> },
+      { path: 'arbeit/lesen/:id', element: <ExamReadingPage /> },
       { path: 'grammatik/:id/ueben', element: <GrammarSessionPage mode="practice" /> },
       { path: 'grammatik/:id/kontrolle', element: <GrammarSessionPage mode="check" /> },
       {

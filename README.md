@@ -8,7 +8,7 @@ Englisch lernen für Klasse 5 bis 8. Erst einmal für die 6. Klasse, passend zu 
 - Alle Lerndaten bleiben auf dem Gerät.
 
 > Stand: **Phase 6**. Einrichtung, Startseite, Einstufungstest, Vokabeltrainer und Grammatik funktionieren.
-> Neu: Klassenarbeits-Modus. Die Startseite zeigt einen Countdown bis zur Arbeit, unter „Lernplan“ steht für jeden Tag, was dran ist. Unter „Üben“ stehen Probearbeit, Schreibaufgabe und Vokabeln zur Arbeit. Dazu eine Probearbeit mit 30 Aufgaben und Auswertung nach Bereich, eine Schreibaufgabe mit Beispieltext und nach der Arbeit die Frage „Was war schwer?“. Erste Arbeit: Unit 1 und 2, Freitag 04.12.2026.
+> Neu: Klassenarbeits-Modus. Die Startseite zeigt einen Countdown bis zur Arbeit, unter „Lernplan“ steht für jeden Tag, was dran ist. Unter „Üben“ stehen Probearbeit, Schreibaufgabe, zwei Lesetexte und Vokabeln zur Arbeit. Dazu eine Probearbeit mit 30 Aufgaben und Auswertung nach Bereich, eine Schreibaufgabe mit Beispieltext und nach der Arbeit die Frage „Was war schwer?“. Erste Arbeit: Unit 1 und 2, Freitag 04.12.2026.
 > Grammatik Klasse 6 mit allen 16 Themen aus Green Line 2 in Buchreihenfolge, dazu die 10 Wiederholungsthemen aus Klasse 5. Jedes Thema: Regel, 12 Übungen, Lernkontrolle mit 8 Fragen.
 > Klasse 6 bis 8, Lesen, Hören und Schreiben folgen in den nächsten Schritten.
 

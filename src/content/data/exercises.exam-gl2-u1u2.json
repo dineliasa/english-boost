@@ -289,74 +289,6 @@
     "status": "confirmed"
   },
   {
-    "id": "ka1.c01",
-    "type": "text",
-    "competency": "grammar",
-    "topic": "grammar.comparison",
-    "unit": 1,
-    "difficulty": 1,
-    "instruction": "Setze die richtige Steigerungsform ein.",
-    "prompt": "My brother is ___ than me. (tall)",
-    "explanation": "Kurze Adjektive: -er. tall, taller, tallest.",
-    "errorTag": "comp.er-est",
-    "answers": [
-      "taller"
-    ],
-    "status": "confirmed"
-  },
-  {
-    "id": "ka1.c02",
-    "type": "text",
-    "competency": "grammar",
-    "topic": "grammar.comparison",
-    "unit": 1,
-    "difficulty": 2,
-    "instruction": "Setze die richtige Steigerungsform ein.",
-    "prompt": "It was the ___ day of the whole trip. (exciting)",
-    "explanation": "Lange Adjektive: the most + Adjektiv.",
-    "errorTag": "comp.more-most",
-    "answers": [
-      "most exciting"
-    ],
-    "status": "confirmed"
-  },
-  {
-    "id": "ka1.c03",
-    "type": "choice",
-    "competency": "grammar",
-    "topic": "grammar.comparison",
-    "unit": 1,
-    "difficulty": 2,
-    "instruction": "Wähle die richtige Form für die Lücke.",
-    "prompt": "The weather today is ___ than yesterday.",
-    "explanation": "bad ist unregelmäßig: bad, worse, worst.",
-    "errorTag": "comp.irregular",
-    "options": [
-      "worse",
-      "badder",
-      "more bad",
-      "worst"
-    ],
-    "correctIndex": 0,
-    "status": "confirmed"
-  },
-  {
-    "id": "ka1.c04",
-    "type": "text",
-    "competency": "grammar",
-    "topic": "grammar.comparison",
-    "unit": 1,
-    "difficulty": 3,
-    "instruction": "Setze das Adjektiv in der richtigen Form ein.",
-    "prompt": "The new film is as ___ as the first one. (good)",
-    "explanation": "Bei as … as steht die Grundform: as good as.",
-    "errorTag": "comp.than-as",
-    "answers": [
-      "good"
-    ],
-    "status": "confirmed"
-  },
-  {
     "id": "ka1.r01",
     "type": "choice",
     "competency": "grammar",
@@ -453,6 +385,61 @@
     "status": "confirmed"
   },
   {
+    "id": "ka1.k01",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.contact-clauses",
+    "unit": 2,
+    "difficulty": 2,
+    "instruction": "In welchem Satz kannst du who, which oder that weglassen?",
+    "prompt": "Which sentence also works without who, which or that?",
+    "options": [
+      "The cake that Tom made was great.",
+      "The boy who lives next door is ten.",
+      "The dog that barked all night was hungry.",
+      "The girl who won the race is my sister."
+    ],
+    "correctIndex": 0,
+    "explanation": "Weglassen geht nur, wenn nach dem Pronomen ein neues Subjekt kommt: that Tom made. Kommt direkt ein Verb (who lives), muss das Pronomen bleiben.",
+    "errorTag": "rel.contact-when",
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1.k02",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.contact-clauses",
+    "unit": 2,
+    "difficulty": 2,
+    "instruction": "Verbinde die beiden Sätze ohne who, which oder that. Schreib nur, was in die Lücke gehört.",
+    "prompt": "The film was boring. We watched it yesterday. → The film ___ was boring.",
+    "answers": [
+      "we watched yesterday"
+    ],
+    "explanation": "Contact clause: The film we watched yesterday was boring. Das it fällt weg, weil the film schon vorne steht.",
+    "errorTag": "rel.contact-form",
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1.k03",
+    "type": "choice",
+    "competency": "grammar",
+    "topic": "grammar.contact-clauses",
+    "unit": 2,
+    "difficulty": 3,
+    "instruction": "Ist der Satz richtig?",
+    "prompt": "The girl lives next door is my best friend.",
+    "options": [
+      "Nein, hier muss which stehen.",
+      "Nein, hier muss who oder that stehen.",
+      "Ja, der Satz ist richtig."
+    ],
+    "correctIndex": 1,
+    "explanation": "Nach the girl kommt direkt ein Verb (lives). Dann darf das Pronomen nicht wegfallen: The girl who lives next door … Bei Personen who oder that, nicht which.",
+    "errorTag": "rel.contact-when",
+    "status": "confirmed"
+  },
+  {
     "id": "ka1.g01",
     "type": "text",
     "competency": "grammar",
@@ -542,6 +529,22 @@
     "alternatives": [
       "When the storm started we were sleeping"
     ],
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1.g06",
+    "type": "text",
+    "competency": "grammar",
+    "topic": "grammar.past-progressive",
+    "unit": 2,
+    "difficulty": 2,
+    "instruction": "Setze das Verb in der richtigen Zeitform ein.",
+    "prompt": "We were watching a film when Dad ___ home. (come)",
+    "answers": [
+      "came"
+    ],
+    "explanation": "Die lange Handlung läuft schon (were watching, Past Progressive). Die kurze Handlung, die dazwischenkommt, steht im Simple Past: came.",
+    "errorTag": "pp.interrupt",
     "status": "confirmed"
   }
 ]

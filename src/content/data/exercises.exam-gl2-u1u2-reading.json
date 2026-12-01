@@ -1,0 +1,298 @@
+[
+  {
+    "id": "ka1lesen.t1.q1",
+    "type": "choice",
+    "competency": "reading",
+    "topic": "reading.gist",
+    "unit": 1,
+    "difficulty": 1,
+    "instruction": "Lies den Text und wähle die richtige Antwort.",
+    "prompt": "What is the text mainly about?",
+    "options": [
+      "How you build a climbing wall",
+      "How the writer and a new girl became friends",
+      "A football match at school",
+      "A school trip to Scotland"
+    ],
+    "correctIndex": 1,
+    "explanation": "Es geht darum, wie Holly neu in die Klasse kommt und beide Freundinnen werden.",
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1lesen.t1.q2",
+    "type": "choice",
+    "competency": "reading",
+    "topic": "reading.detail",
+    "unit": 1,
+    "difficulty": 1,
+    "instruction": "Lies den Text und wähle die richtige Antwort.",
+    "prompt": "Where did Holly live before?",
+    "options": [
+      "in Scotland",
+      "in Wales",
+      "in London",
+      "in Ireland"
+    ],
+    "correctIndex": 0,
+    "explanation": "Im Text steht: „the girl who moved here from Scotland“.",
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1lesen.t1.q3",
+    "type": "choice",
+    "competency": "reading",
+    "topic": "reading.detail",
+    "unit": 1,
+    "difficulty": 1,
+    "instruction": "Lies den Text und wähle die richtige Antwort.",
+    "prompt": "What was Mr Clark doing when someone knocked at the door?",
+    "options": [
+      "He was reading a story.",
+      "He was eating a sandwich.",
+      "He was playing football.",
+      "He was writing words on the board."
+    ],
+    "correctIndex": 3,
+    "explanation": "„Mr Clark was writing the new words on the board when someone knocked at the door.“",
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1lesen.t1.q4",
+    "type": "choice",
+    "competency": "reading",
+    "topic": "reading.detail",
+    "unit": 1,
+    "difficulty": 1,
+    "instruction": "Lies den Text und wähle die richtige Antwort.",
+    "prompt": "What was Holly doing in the break?",
+    "options": [
+      "She was eating a sandwich.",
+      "She was climbing.",
+      "She was standing alone near the gate.",
+      "She was playing football."
+    ],
+    "correctIndex": 2,
+    "explanation": "„Holly was standing alone near the gate.“",
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1lesen.t1.q5",
+    "type": "choice",
+    "competency": "reading",
+    "topic": "reading.detail",
+    "unit": 1,
+    "difficulty": 1,
+    "instruction": "Richtig oder falsch? Lies genau nach.",
+    "prompt": "Holly's dad works at a climbing centre.",
+    "options": [
+      "Richtig",
+      "Falsch"
+    ],
+    "correctIndex": 0,
+    "explanation": "Richtig: „My dad is a teacher who works at a climbing centre.“",
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1lesen.t1.q6",
+    "type": "choice",
+    "competency": "reading",
+    "topic": "reading.detail",
+    "unit": 1,
+    "difficulty": 2,
+    "instruction": "Richtig oder falsch? Lies genau nach.",
+    "prompt": "The writer and Holly went climbing on Sunday.",
+    "options": [
+      "Richtig",
+      "Falsch"
+    ],
+    "correctIndex": 1,
+    "explanation": "Falsch: Sie waren am Samstag (on Saturday) in der Kletterhalle.",
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1lesen.t1.q7",
+    "type": "choice",
+    "competency": "reading",
+    "topic": "reading.inference",
+    "unit": 1,
+    "difficulty": 2,
+    "instruction": "Lies den Text und wähle die richtige Antwort.",
+    "prompt": "How did the writer feel on the climbing wall?",
+    "options": [
+      "bored",
+      "angry",
+      "very tired",
+      "a bit scared"
+    ],
+    "correctIndex": 3,
+    "explanation": "„I looked down and felt a bit scared.“",
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1lesen.t1.q8",
+    "type": "choice",
+    "competency": "reading",
+    "topic": "reading.words",
+    "unit": 1,
+    "difficulty": 2,
+    "instruction": "Was bedeutet das Wort aus dem Text?",
+    "prompt": "What does „trust“ mean in the last sentence?",
+    "options": [
+      "trösten",
+      "tragen",
+      "vertrauen",
+      "treffen"
+    ],
+    "correctIndex": 2,
+    "explanation": "to trust = jemandem vertrauen.",
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1lesen.t2.q1",
+    "type": "choice",
+    "competency": "reading",
+    "topic": "reading.detail",
+    "unit": 2,
+    "difficulty": 1,
+    "instruction": "Lies den Text und wähle die richtige Antwort.",
+    "prompt": "Who did the cottage belong to?",
+    "options": [
+      "a farmer",
+      "the writer's aunt",
+      "the writer's parents",
+      "Ben"
+    ],
+    "correctIndex": 1,
+    "explanation": "„The cottage … belonged to my aunt.“",
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1lesen.t2.q2",
+    "type": "choice",
+    "competency": "reading",
+    "topic": "reading.detail",
+    "unit": 2,
+    "difficulty": 1,
+    "instruction": "Lies den Text und wähle die richtige Antwort.",
+    "prompt": "What were they doing when it started to rain?",
+    "options": [
+      "They were having a picnic.",
+      "They were walking up the hill.",
+      "They were sitting by the fire.",
+      "They were on the lake."
+    ],
+    "correctIndex": 0,
+    "explanation": "„While we were having a picnic at the top, dark clouds came over the hill. Suddenly it started to rain.“",
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1lesen.t2.q3",
+    "type": "choice",
+    "competency": "reading",
+    "topic": "reading.inference",
+    "unit": 2,
+    "difficulty": 2,
+    "instruction": "Lies den Text und wähle die richtige Antwort.",
+    "prompt": "What do we learn about Ben?",
+    "options": [
+      "He is older than the writer.",
+      "He can't swim.",
+      "He was scared of the swans.",
+      "He doesn't like walking."
+    ],
+    "correctIndex": 3,
+    "explanation": "„My little brother Ben, who never likes walking, complained the whole time.“",
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1lesen.t2.q4",
+    "type": "choice",
+    "competency": "reading",
+    "topic": "reading.detail",
+    "unit": 2,
+    "difficulty": 1,
+    "instruction": "Lies den Text und wähle die richtige Antwort.",
+    "prompt": "What was the aunt's surprise?",
+    "options": [
+      "new clothes",
+      "a new cottage",
+      "a canoe",
+      "a picnic"
+    ],
+    "correctIndex": 2,
+    "explanation": "„my aunt came in with a big surprise: a canoe!“",
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1lesen.t2.q5",
+    "type": "choice",
+    "competency": "reading",
+    "topic": "reading.detail",
+    "unit": 2,
+    "difficulty": 1,
+    "instruction": "Richtig oder falsch? Lies genau nach.",
+    "prompt": "The sun was shining all weekend.",
+    "options": [
+      "Richtig",
+      "Falsch"
+    ],
+    "correctIndex": 1,
+    "explanation": "Falsch: Am Samstag fing es an zu regnen.",
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1lesen.t2.q6",
+    "type": "choice",
+    "competency": "reading",
+    "topic": "reading.detail",
+    "unit": 2,
+    "difficulty": 2,
+    "instruction": "Richtig oder falsch? Lies genau nach.",
+    "prompt": "Ben was the first person in the canoe.",
+    "options": [
+      "Richtig",
+      "Falsch"
+    ],
+    "correctIndex": 0,
+    "explanation": "Richtig: „Ben was the first person who jumped into the canoe.“",
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1lesen.t2.q7",
+    "type": "choice",
+    "competency": "reading",
+    "topic": "reading.words",
+    "unit": 2,
+    "difficulty": 2,
+    "instruction": "Was bedeutet das Wort aus dem Text?",
+    "prompt": "What does „complained“ mean?",
+    "options": [
+      "gelacht",
+      "gerannt",
+      "geschlafen",
+      "sich beschwert, gemeckert"
+    ],
+    "correctIndex": 3,
+    "explanation": "to complain = sich beschweren, meckern.",
+    "status": "confirmed"
+  },
+  {
+    "id": "ka1lesen.t2.q8",
+    "type": "choice",
+    "competency": "reading",
+    "topic": "reading.gist",
+    "unit": 2,
+    "difficulty": 2,
+    "instruction": "Lies den Text und wähle die richtige Antwort.",
+    "prompt": "Which title fits the text best?",
+    "options": [
+      "A day at the zoo",
+      "How to cook a picnic",
+      "Rain, a hill and a canoe",
+      "My new school"
+    ],
+    "correctIndex": 2,
+    "explanation": "Der Text erzählt von Wanderung, Regen und Kanufahrt.",
+    "status": "confirmed"
+  }
+]

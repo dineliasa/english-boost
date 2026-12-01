@@ -138,7 +138,7 @@ function ActiveExamView({ active }: { active: ActiveExam }) {
   )
 }
 
-const HARD_OPTIONS = ['Vokabeln', 'Simple Past', 'Steigerung', 'Relativsätze', 'Past Progressive', 'Text schreiben', 'Zeit hat nicht gereicht']
+const HARD_OPTIONS = ['Vokabeln', 'Relativsätze', 'Contact clauses', 'Past Progressive', 'Simple Past', 'Lesen', 'Hören', 'Text schreiben', 'Zeit hat nicht gereicht']
 
 interface Feedback {
   hard: string[]
